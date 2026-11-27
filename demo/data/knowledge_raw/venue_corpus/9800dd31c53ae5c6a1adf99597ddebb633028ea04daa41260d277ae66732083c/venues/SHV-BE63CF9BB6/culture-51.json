@@ -1,0 +1,78 @@
+{
+  "document": {
+    "id": "VCORP-SHV-BE63CF9BB6-51be6d13f6",
+    "venue_id": "SHV-BE63CF9BB6",
+    "project_id": "",
+    "title": "上海市非物质文化遗产保护中心：文化背景资料",
+    "url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E7%BE%A4%E4%BC%97%E8%89%BA%E6%9C%AF%E9%A6%86/8489536?fromtitle=%E4%B8%8A%E6%B5%B7%E5%B8%82%E9%9D%9E%E7%89%A9%E8%B4%A8%E6%96%87%E5%8C%96%E9%81%97%E4%BA%A7%E4%BF%9D%E6%8A%A4%E4%B8%AD%E5%BF%83&fromid=69151635",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.049992+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面记载，上海市群众艺术馆于1956年12月30日成立，是上海市政府设立的全民所有制文化事业机构。\n2019年，该馆被文化和旅游部认定为传统音乐“江南丝竹”项目的保护单位。",
+    "sha256": "da2fd51de10000757160084538e5fe4f63ae5452bbb5c9ef91b6ba2f0a75bc2d",
+    "source_sha256": "1a1c838309b5a4005e9505cbecdcd8bc47d6c0af34cd1bec5076dd1dda7d8aa7",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 51,
+      "original_url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E7%BE%A4%E4%BC%97%E8%89%BA%E6%9C%AF%E9%A6%86/8489536?fromtitle=%E4%B8%8A%E6%B5%B7%E5%B8%82%E9%9D%9E%E7%89%A9%E8%B4%A8%E6%96%87%E5%8C%96%E9%81%97%E4%BA%A7%E4%BF%9D%E6%8A%A4%E4%B8%AD%E5%BF%83&fromid=69151635",
+      "content_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E7%BE%A4%E4%BC%97%E8%89%BA%E6%9C%AF%E9%A6%86/8489536?fromtitle=%E4%B8%8A%E6%B5%B7%E5%B8%82%E9%9D%9E%E7%89%A9%E8%B4%A8%E6%96%87%E5%8C%96%E9%81%97%E4%BA%A7%E4%BF%9D%E6%8A%A4%E4%B8%AD%E5%BF%83&fromid=69151635",
+      "original_title": "上海市群众艺术馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "上海市群众艺术馆（简称市群艺馆）于1956年12月30日成立 [12]，是上海市政府设立的全民所有制文化事业机构 [9]",
+        "2019年11月12日，《国家级非物质文化遗产代表性项目保护单位名单》公布，上海市群众艺术馆被文化和旅游部认定为传统音乐“江南丝竹”项目的保护单位"
+      ],
+      "identity_evidence": "同义词上海市非物质文化遗产保护中心（上海市级非物质文化遗产保护机构）一般指上海市群众艺术馆"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-BE63CF9BB6-51be6d13f6",
+    "venue_id": "SHV-BE63CF9BB6",
+    "project_id": "",
+    "title": "Cultural background: 上海市非物质文化遗产保护中心",
+    "url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E7%BE%A4%E4%BC%97%E8%89%BA%E6%9C%AF%E9%A6%86/8489536?fromtitle=%E4%B8%8A%E6%B5%B7%E5%B8%82%E9%9D%9E%E7%89%A9%E8%B4%A8%E6%96%87%E5%8C%96%E9%81%97%E4%BA%A7%E4%BF%9D%E6%8A%A4%E4%B8%AD%E5%BF%83&fromid=69151635",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.049992+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that the Shanghai Mass Art Center was established on December 30, 1956, as a publicly owned cultural institution set up by the Shanghai municipal government.\nIn 2019, it was designated by the Ministry of Culture and Tourism as the protection unit for the traditional music genre Jiangnan Sizhu.",
+    "sha256": "da2fd51de10000757160084538e5fe4f63ae5452bbb5c9ef91b6ba2f0a75bc2d",
+    "source_sha256": "1a1c838309b5a4005e9505cbecdcd8bc47d6c0af34cd1bec5076dd1dda7d8aa7",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 51,
+      "original_url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E7%BE%A4%E4%BC%97%E8%89%BA%E6%9C%AF%E9%A6%86/8489536?fromtitle=%E4%B8%8A%E6%B5%B7%E5%B8%82%E9%9D%9E%E7%89%A9%E8%B4%A8%E6%96%87%E5%8C%96%E9%81%97%E4%BA%A7%E4%BF%9D%E6%8A%A4%E4%B8%AD%E5%BF%83&fromid=69151635",
+      "content_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E7%BE%A4%E4%BC%97%E8%89%BA%E6%9C%AF%E9%A6%86/8489536?fromtitle=%E4%B8%8A%E6%B5%B7%E5%B8%82%E9%9D%9E%E7%89%A9%E8%B4%A8%E6%96%87%E5%8C%96%E9%81%97%E4%BA%A7%E4%BF%9D%E6%8A%A4%E4%B8%AD%E5%BF%83&fromid=69151635",
+      "original_title": "上海市群众艺术馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "上海市群众艺术馆（简称市群艺馆）于1956年12月30日成立 [12]，是上海市政府设立的全民所有制文化事业机构 [9]",
+        "2019年11月12日，《国家级非物质文化遗产代表性项目保护单位名单》公布，上海市群众艺术馆被文化和旅游部认定为传统音乐“江南丝竹”项目的保护单位"
+      ],
+      "identity_evidence": "同义词上海市非物质文化遗产保护中心（上海市级非物质文化遗产保护机构）一般指上海市群众艺术馆"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面记载，上海市群众艺术馆于1956年12月30日成立，是上海市政府设立的全民所有制文化事业机构。",
+      "en": "The page records that the Shanghai Mass Art Center was established on December 30, 1956, as a publicly owned cultural institution set up by the Shanghai municipal government.",
+      "support": "上海市群众艺术馆（简称市群艺馆）于1956年12月30日成立 [12]，是上海市政府设立的全民所有制文化事业机构 [9]",
+      "support_note": ""
+    },
+    {
+      "zh": "2019年，该馆被文化和旅游部认定为传统音乐“江南丝竹”项目的保护单位。",
+      "en": "In 2019, it was designated by the Ministry of Culture and Tourism as the protection unit for the traditional music genre Jiangnan Sizhu.",
+      "support": "2019年11月12日，《国家级非物质文化遗产代表性项目保护单位名单》公布，上海市群众艺术馆被文化和旅游部认定为传统音乐“江南丝竹”项目的保护单位"
+    }
+  ]
+}

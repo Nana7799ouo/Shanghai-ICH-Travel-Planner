@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-BA80F592AF-68d5fdba39",
+    "venue_id": "SHV-BA80F592AF",
+    "project_id": "",
+    "title": "上海市普陀区文化馆：文化背景资料",
+    "url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%99%AE%E9%99%80%E5%8C%BA%E6%96%87%E5%8C%96%E9%A6%86/59245306",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.977399+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面记载，普陀区非物质文化遗产馆于2026年2月在普陀区文化馆五楼、六楼开馆。\n网页记载2026年2月至3月，文化馆一楼展厅举办“我们一起过大年——江南春节民俗展”，分三大板块呈现江南春节民俗。",
+    "sha256": "e134cc26eb4f1c65d545a65eb204c1f12fa281bcf8fc765b73e77af0d218872c",
+    "source_sha256": "08d14df8f4da11742c382ae8fe1aec95f47a96ff9661594e72c95d7b1d0809e4",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 15,
+      "original_url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%99%AE%E9%99%80%E5%8C%BA%E6%96%87%E5%8C%96%E9%A6%86/59245306",
+      "content_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%99%AE%E9%99%80%E5%8C%BA%E6%96%87%E5%8C%96%E9%A6%86/59245306",
+      "original_title": "上海市普陀区文化馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2026年2月10日，位于馆内5-6楼的普陀区非物质文化遗产馆正式开馆",
+        "2026年2月10日至3月22日，“我们一起过大年——江南春节民俗展”在普陀区文化馆一楼城市创艺空间展厅举办"
+      ],
+      "identity_evidence": "普陀区非物质文化遗产馆于2026年2月10日开馆，位于普陀区文化馆5-6楼。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-BA80F592AF-68d5fdba39",
+    "venue_id": "SHV-BA80F592AF",
+    "project_id": "",
+    "title": "Cultural background: 上海市普陀区文化馆",
+    "url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%99%AE%E9%99%80%E5%8C%BA%E6%96%87%E5%8C%96%E9%A6%86/59245306",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.977399+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that the Putuo District intangible heritage hall opened in February 2026 on the fifth and sixth floors of the Putuo District Cultural Center.\nThe page records a Jiangnan Spring Festival folk-custom exhibition held at the venue's first-floor gallery from February to March 2026, arranged in three sections.",
+    "sha256": "e134cc26eb4f1c65d545a65eb204c1f12fa281bcf8fc765b73e77af0d218872c",
+    "source_sha256": "08d14df8f4da11742c382ae8fe1aec95f47a96ff9661594e72c95d7b1d0809e4",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 15,
+      "original_url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%99%AE%E9%99%80%E5%8C%BA%E6%96%87%E5%8C%96%E9%A6%86/59245306",
+      "content_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%99%AE%E9%99%80%E5%8C%BA%E6%96%87%E5%8C%96%E9%A6%86/59245306",
+      "original_title": "上海市普陀区文化馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2026年2月10日，位于馆内5-6楼的普陀区非物质文化遗产馆正式开馆",
+        "2026年2月10日至3月22日，“我们一起过大年——江南春节民俗展”在普陀区文化馆一楼城市创艺空间展厅举办"
+      ],
+      "identity_evidence": "普陀区非物质文化遗产馆于2026年2月10日开馆，位于普陀区文化馆5-6楼。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面记载，普陀区非物质文化遗产馆于2026年2月在普陀区文化馆五楼、六楼开馆。",
+      "en": "The page records that the Putuo District intangible heritage hall opened in February 2026 on the fifth and sixth floors of the Putuo District Cultural Center.",
+      "support": "2026年2月10日，位于馆内5-6楼的普陀区非物质文化遗产馆正式开馆"
+    },
+    {
+      "zh": "网页记载2026年2月至3月，文化馆一楼展厅举办“我们一起过大年——江南春节民俗展”，分三大板块呈现江南春节民俗。",
+      "en": "The page records a Jiangnan Spring Festival folk-custom exhibition held at the venue's first-floor gallery from February to March 2026, arranged in three sections.",
+      "support": "2026年2月10日至3月22日，“我们一起过大年——江南春节民俗展”在普陀区文化馆一楼城市创艺空间展厅举办"
+    }
+  ]
+}

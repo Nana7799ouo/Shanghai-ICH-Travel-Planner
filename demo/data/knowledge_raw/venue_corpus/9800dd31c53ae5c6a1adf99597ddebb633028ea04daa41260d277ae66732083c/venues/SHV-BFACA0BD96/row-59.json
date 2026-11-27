@@ -1,0 +1,26 @@
+{
+  "row": 59,
+  "name": "金山嘴渔村渔民老宅渔具馆",
+  "url": "https://www.thepaper.cn/newsDetail_forward_8332711",
+  "link_cell": "https://www.thepaper.cn/newsDetail_forward_8332711",
+  "note": "",
+  "venue_id": "SHV-BFACA0BD96",
+  "canonical_name": "金山嘴渔村渔民老宅渔具馆",
+  "status": "candidate",
+  "final_url": "https://www.thepaper.cn/newsDetail_forward_8332711",
+  "title": "上海最后的一个渔村，有条渔趣老街，还有个乘风破浪的老爷爷_澎湃号·湃客_澎湃新闻-The Paper",
+  "source_sha256": "31442c1aaa13f3cd5dbba1df413e9e20796a52ca7aa73d1dd3477ee543fabc56",
+  "attempted_at": "2026-11-07T14:41:45.819235+00:00",
+  "context": "“我们先去渔民老宅看看吧！”90后小潘带着记者走入一栋老房子。虽然已经被打造成展示馆，但整体空间仍保留了渔民生活的真实样貌。灶间里的柴火、每日出海捕鱼时的用具和衣物，还有接待用的客堂，足以令人想象渔户大家昔日勤劳忙碌的样子。\n紧挨着老宅的是渔具馆，里面有近百件渔民用的实物展示，大到十多米长、几吨重的渔船部件大玉箍，小到只有无名指般窄的网箐。更为特别是根据实物1:10的比例打造的金山舢板船模型，从船头的龙门桩、头帆、舵杆，到罗盘、缆绳，每个局部都精巧细致。\n这件模型船的制作者姜品云是村内人人皆知的“云师傅”，他是目前渔村唯一掌握手工造船技艺的人，通过他的精湛手艺，人们能认识舢板船这一上海特有的交通工具，也能领略“木船制作”这一项金山区非物质文化遗产的风采。\n小潘说很多好奇渔村历史的游客会再到妈祖文化馆、海·渔文化馆去看看。",
+  "retry_attempts": [
+    {
+      "status": "read",
+      "url": "https://www.thepaper.cn/newsDetail_forward_8332711",
+      "final_url": "https://www.thepaper.cn/newsDetail_forward_8332711",
+      "title": "上海最后的一个渔村，有条渔趣老街，还有个乘风破浪的老爷爷_澎湃号·湃客_澎湃新闻-The Paper",
+      "source_sha256": "31442c1aaa13f3cd5dbba1df413e9e20796a52ca7aa73d1dd3477ee543fabc56",
+      "attempted_at": "2026-11-07T14:41:45.819235+00:00"
+    }
+  ],
+  "content_url": "https://www.thepaper.cn/newsDetail_forward_8332711"
+}

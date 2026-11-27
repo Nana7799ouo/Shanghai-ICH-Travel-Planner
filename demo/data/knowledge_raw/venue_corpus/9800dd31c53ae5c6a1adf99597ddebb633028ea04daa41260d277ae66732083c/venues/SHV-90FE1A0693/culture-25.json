@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-90FE1A0693-b21d3394f2",
+    "venue_id": "SHV-90FE1A0693",
+    "project_id": "",
+    "title": "金山嘴渔村：文化背景资料",
+    "url": "https://baike.baidu.com/item/%E9%87%91%E5%B1%B1%E5%98%B4%E6%B8%94%E6%9D%91/1177658",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.997405+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面记载乾隆十六年（1751年）金山嘴正式成为渔港，清末民初渔港商贸繁荣，出现商店、作坊和渔行。\n页面记载金山嘴渔村生活习俗于2019年列入第六批上海市非物质文化遗产代表性项目名录，涵盖信仰、渔事、饮食等。",
+    "sha256": "96f6aa9d04da8d9e7de552c980d31c76929da9f3c440baa58baef8a91e4a409f",
+    "source_sha256": "a98a8d73aa4cff291210b052e0dada4329f530ae6501258811cd7ccb0ed2fac4",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 25,
+      "original_url": "https://baike.baidu.com/item/%E9%87%91%E5%B1%B1%E5%98%B4%E6%B8%94%E6%9D%91/1177658",
+      "content_url": "https://bkso.baidu.com/item/%E9%87%91%E5%B1%B1%E5%98%B4%E6%B8%94%E6%9D%91/1177658",
+      "original_title": "金山嘴渔村_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "乾隆十六年（1751年），金山嘴正式成为渔港。清末民初，渔港商贸繁荣，小镇上有商店、作坊36家，渔行10多家",
+        "金山嘴渔村生活习俗于2019年被列入第六批上海市非物质文化遗产代表性项目名录，其内容涵盖信仰、祭祀、渔事、饮食、语言、艺术、婚丧、节庆、服饰等六大板块"
+      ],
+      "identity_evidence": "金山嘴渔村位于上海市金山区杭州湾畔"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-90FE1A0693-b21d3394f2",
+    "venue_id": "SHV-90FE1A0693",
+    "project_id": "",
+    "title": "Cultural background: 金山嘴渔村",
+    "url": "https://baike.baidu.com/item/%E9%87%91%E5%B1%B1%E5%98%B4%E6%B8%94%E6%9D%91/1177658",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.997405+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that Jinshanzui became an official fishing port in 1751 and that in the late Qing and early Republic the port flourished with shops, workshops and fish firms.\nThe page records that Jinshanzui fishing village customs entered the sixth batch of Shanghai municipal intangible cultural heritage in 2019, covering beliefs, rituals, fishing, food, language, arts, weddings, festivals and dress.",
+    "sha256": "96f6aa9d04da8d9e7de552c980d31c76929da9f3c440baa58baef8a91e4a409f",
+    "source_sha256": "a98a8d73aa4cff291210b052e0dada4329f530ae6501258811cd7ccb0ed2fac4",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 25,
+      "original_url": "https://baike.baidu.com/item/%E9%87%91%E5%B1%B1%E5%98%B4%E6%B8%94%E6%9D%91/1177658",
+      "content_url": "https://bkso.baidu.com/item/%E9%87%91%E5%B1%B1%E5%98%B4%E6%B8%94%E6%9D%91/1177658",
+      "original_title": "金山嘴渔村_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "乾隆十六年（1751年），金山嘴正式成为渔港。清末民初，渔港商贸繁荣，小镇上有商店、作坊36家，渔行10多家",
+        "金山嘴渔村生活习俗于2019年被列入第六批上海市非物质文化遗产代表性项目名录，其内容涵盖信仰、祭祀、渔事、饮食、语言、艺术、婚丧、节庆、服饰等六大板块"
+      ],
+      "identity_evidence": "金山嘴渔村位于上海市金山区杭州湾畔"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面记载乾隆十六年（1751年）金山嘴正式成为渔港，清末民初渔港商贸繁荣，出现商店、作坊和渔行。",
+      "en": "The page records that Jinshanzui became an official fishing port in 1751 and that in the late Qing and early Republic the port flourished with shops, workshops and fish firms.",
+      "support": "乾隆十六年（1751年），金山嘴正式成为渔港。清末民初，渔港商贸繁荣，小镇上有商店、作坊36家，渔行10多家"
+    },
+    {
+      "zh": "页面记载金山嘴渔村生活习俗于2019年列入第六批上海市非物质文化遗产代表性项目名录，涵盖信仰、渔事、饮食等。",
+      "en": "The page records that Jinshanzui fishing village customs entered the sixth batch of Shanghai municipal intangible cultural heritage in 2019, covering beliefs, rituals, fishing, food, language, arts, weddings, festivals and dress.",
+      "support": "金山嘴渔村生活习俗于2019年被列入第六批上海市非物质文化遗产代表性项目名录，其内容涵盖信仰、祭祀、渔事、饮食、语言、艺术、婚丧、节庆、服饰等六大板块"
+    }
+  ]
+}

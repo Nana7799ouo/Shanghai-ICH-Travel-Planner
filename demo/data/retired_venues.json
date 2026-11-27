@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "retired_at": "2026-10-25T14:42:36.633797+00:00",
+  "reason": "Explicit user-requested removal of four unsupported venues",
+  "venues": [
+    {
+      "id": "SHV-FE0636D891",
+      "name": "盈浦街道绿舟社区（非遗传承点）",
+      "reason": "user_requested_retirement"
+    },
+    {
+      "id": "SHV-9C50FFF73A",
+      "name": "金山卫镇社区党群服务中心三楼非遗室",
+      "reason": "user_requested_retirement"
+    },
+    {
+      "id": "SHV-72F30D9D3E",
+      "name": "嘉有好店·马陆葡萄艺术村店",
+      "reason": "user_requested_retirement"
+    },
+    {
+      "id": "SHV-198F728771",
+      "name": "嘉有好店·江南书局疁城之瞳店",
+      "reason": "user_requested_retirement"
+    },
+    {
+      "id": "SHV-2A8DB07516",
+      "name": "淞发路党群服务中心（非遗陶艺教学点）",
+      "reason": "user_requested_identity_merge",
+      "canonical_id": "SHV-5B0EBC476F",
+      "retired_at": "2026-11-07T14:48:59.147689+00:00"
+    }
+  ]
+}

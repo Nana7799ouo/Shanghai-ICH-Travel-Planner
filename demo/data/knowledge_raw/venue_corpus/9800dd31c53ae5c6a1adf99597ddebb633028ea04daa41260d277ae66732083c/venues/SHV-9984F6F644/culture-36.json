@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-9984F6F644-b86f92c629",
+    "venue_id": "SHV-9984F6F644",
+    "project_id": "",
+    "title": "上海枫泾艺术体验中心：文化背景资料",
+    "url": "https://www.sohu.com/a/614328176_121123704",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.020936+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面记载上海枫泾艺术体验中心一层空间展示枫泾本土的金山区非遗项目金山农民画、金山丝毯等。\n页面记载中心内用乐高玩具搭建枫泾牌楼、枫泾三桥等古镇小景，形成别具韵味的展示。",
+    "sha256": "a91ee773e9f7134998e62df8df290771f6d53b0a497e4eeacfe8be14a9b58a4b",
+    "source_sha256": "a6a405b5d0692704ee547ba916287b1e6c7953c9b31299e6b299b5d68a1ac71c",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 36,
+      "original_url": "https://www.sohu.com/a/614328176_121123704",
+      "content_url": "https://www.sohu.com/a/614328176_121123704",
+      "original_title": "长三角老品牌文化博物馆、上海枫泾艺术体验中心开放预约_检测_老字号_场馆",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "上海枫泾艺术体验中心位于南大街27号，开放的一层空间内布置有枫泾本土的金山区非物质文化遗产项目金山农民画、金山丝毯等",
+        "用乐高玩具搭建起的枫泾牌楼、枫泾三桥等古镇小景，别有一番韵味"
+      ],
+      "identity_evidence": "上海枫泾艺术体验中心位于南大街27号，开放的一层空间内布置有枫泾本土的金山区非物质文化遗产项目金山农民画、金山丝毯等"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-9984F6F644-b86f92c629",
+    "venue_id": "SHV-9984F6F644",
+    "project_id": "",
+    "title": "Cultural background: 上海枫泾艺术体验中心",
+    "url": "https://www.sohu.com/a/614328176_121123704",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.020936+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that the first-floor space of the Shanghai Fengjing Art Experience Center displays local Jinshan District heritage items such as Jinshan peasant paintings and Jinshan silk carpets.\nThe page records that LEGO bricks are used there to build miniature Fengjing archways, the Three Bridges, and other old-town scenes with a distinctive charm.",
+    "sha256": "a91ee773e9f7134998e62df8df290771f6d53b0a497e4eeacfe8be14a9b58a4b",
+    "source_sha256": "a6a405b5d0692704ee547ba916287b1e6c7953c9b31299e6b299b5d68a1ac71c",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 36,
+      "original_url": "https://www.sohu.com/a/614328176_121123704",
+      "content_url": "https://www.sohu.com/a/614328176_121123704",
+      "original_title": "长三角老品牌文化博物馆、上海枫泾艺术体验中心开放预约_检测_老字号_场馆",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "上海枫泾艺术体验中心位于南大街27号，开放的一层空间内布置有枫泾本土的金山区非物质文化遗产项目金山农民画、金山丝毯等",
+        "用乐高玩具搭建起的枫泾牌楼、枫泾三桥等古镇小景，别有一番韵味"
+      ],
+      "identity_evidence": "上海枫泾艺术体验中心位于南大街27号，开放的一层空间内布置有枫泾本土的金山区非物质文化遗产项目金山农民画、金山丝毯等"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面记载上海枫泾艺术体验中心一层空间展示枫泾本土的金山区非遗项目金山农民画、金山丝毯等。",
+      "en": "The page records that the first-floor space of the Shanghai Fengjing Art Experience Center displays local Jinshan District heritage items such as Jinshan peasant paintings and Jinshan silk carpets.",
+      "support": "上海枫泾艺术体验中心位于南大街27号，开放的一层空间内布置有枫泾本土的金山区非物质文化遗产项目金山农民画、金山丝毯等"
+    },
+    {
+      "zh": "页面记载中心内用乐高玩具搭建枫泾牌楼、枫泾三桥等古镇小景，形成别具韵味的展示。",
+      "en": "The page records that LEGO bricks are used there to build miniature Fengjing archways, the Three Bridges, and other old-town scenes with a distinctive charm.",
+      "support": "用乐高玩具搭建起的枫泾牌楼、枫泾三桥等古镇小景，别有一番韵味"
+    }
+  ]
+}

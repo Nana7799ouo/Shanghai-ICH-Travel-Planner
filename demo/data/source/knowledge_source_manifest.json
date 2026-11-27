@@ -1,0 +1,53 @@
+{
+  "imported_at": "2026-11-27T15:55:35.266781+00:00",
+  "files": [
+    {
+      "file": "final_address_version.json",
+      "sha256": "a96fba9e5dd8d82f3606feab2e8cb2aa3422c2f495532dfde290a03fb4f302b3"
+    },
+    {
+      "file": "hotels_clean.csv",
+      "sha256": "097d7e89fbb63b963a9ae69f2f5000d18d9ebd9ab9e10ad1060616405c2d95fb"
+    },
+    {
+      "file": "public_client_protocol.json",
+      "sha256": "20a57217bfda8e26d5ddae33a568c38267cce3c817fcf9abfdec8442f8118864"
+    },
+    {
+      "file": "rooms_live_sample.json",
+      "sha256": "55609bd6048d8cca20dc880a220c6c8c846397b9d49babc92f65af2c5a8194ba"
+    },
+    {
+      "file": "ShangHai_Browser.geolibre.json",
+      "sha256": "07975374de8c1071322f5dacdf6e3a55904a86e7199daab8669c3362791fc25b"
+    },
+    {
+      "file": "shanghai_ich_2026_units_research.csv",
+      "sha256": "438520ece67c234e98367db5c5168fd1069608095e3a3c1fbc30adb55e046231"
+    },
+    {
+      "file": "shanghai_ich_venues_app.json",
+      "sha256": "4f7354deae75deb8d2ef9e5bee46233382f64d987d53e6dc058bf679f681a8a2"
+    },
+    {
+      "file": "shanghai_ich_venue_projects.csv",
+      "sha256": "2f686047ef038ac5c132ba41e3ca5ac74dc120f92dfe39b8810713d12b33181e"
+    },
+    {
+      "file": "source_assets.json",
+      "sha256": "df08ff38c8498799b1c7b75d9d358003bc25dcabc3f2f1180431732c68a13c74"
+    },
+    {
+      "file": "venues_clean.csv",
+      "sha256": "848a671590a663ebb4de431fd59af3a101aaf3e3c495a5334ce89cc4c69e7dd1"
+    },
+    {
+      "file": "knowledge_seed_20261022\\venue_knowledge_cards.json",
+      "sha256": "cec06bafe173afa50a377a507b95fb5a0f5b9d35a71750634bc7348ca9601579"
+    },
+    {
+      "file": "knowledge_seed_20261022\\venue_knowledge_cards_expansion.json",
+      "sha256": "5b50a9ee464abba9b932bfb18aa9fda22ac354c213e1a075471b38609462d9b6"
+    }
+  ]
+}

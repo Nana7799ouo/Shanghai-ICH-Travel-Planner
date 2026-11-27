@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-B145793786-943493d63b",
+    "venue_id": "SHV-B145793786",
+    "project_id": "",
+    "title": "宝山有礼文创集合店：文化背景资料",
+    "url": "https://www.sohu.com/a/943464574_121124760",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.039003+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面介绍，“宝山有礼”首店是集非遗文创展售、互动体验与文化传播于一体的多元空间。\n页面记载，店内特设非遗互动体验区，定期邀请非遗传承人现场展演，观众可参与彩灯制作、绒花编织等手工活动。",
+    "sha256": "8759a6a6e251f32e923865433dbb12643078891e0eb1beacaba5664d95b7c289",
+    "source_sha256": "99be2eac604ed72dd40cc65be2fc7328a9ad06a0ec31c5896005adc85dd61042",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 45,
+      "original_url": "https://www.sohu.com/a/943464574_121124760",
+      "content_url": "https://www.sohu.com/a/943464574_121124760",
+      "original_title": "“宝山有礼”首店焕新开幕，携手PACC共谱宝山文创发展新篇章_非遗_文化_项目",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "打造集非遗文创展售、互动体验与文化传播于一体的多元空间",
+        "店内特设非遗互动体验区，定期邀请非遗传承人现场展演，观众可亲身参与彩灯制作、绒花编织等手工活动"
+      ],
+      "identity_evidence": "“宝山有礼”首店于10月10日正式焕新开幕"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-B145793786-943493d63b",
+    "venue_id": "SHV-B145793786",
+    "project_id": "",
+    "title": "Cultural background: 宝山有礼文创集合店",
+    "url": "https://www.sohu.com/a/943464574_121124760",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.039003+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page introduces the Baoshan Gifts first store as a multi-purpose space integrating intangible cultural heritage creative retail, interactive experiences and cultural communication.\nThe page records that the store has a heritage interactive area where inheritors are invited to demonstrate on site and visitors can join crafts such as lantern making and velvet flower weaving.",
+    "sha256": "8759a6a6e251f32e923865433dbb12643078891e0eb1beacaba5664d95b7c289",
+    "source_sha256": "99be2eac604ed72dd40cc65be2fc7328a9ad06a0ec31c5896005adc85dd61042",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 45,
+      "original_url": "https://www.sohu.com/a/943464574_121124760",
+      "content_url": "https://www.sohu.com/a/943464574_121124760",
+      "original_title": "“宝山有礼”首店焕新开幕，携手PACC共谱宝山文创发展新篇章_非遗_文化_项目",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "打造集非遗文创展售、互动体验与文化传播于一体的多元空间",
+        "店内特设非遗互动体验区，定期邀请非遗传承人现场展演，观众可亲身参与彩灯制作、绒花编织等手工活动"
+      ],
+      "identity_evidence": "“宝山有礼”首店于10月10日正式焕新开幕"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面介绍，“宝山有礼”首店是集非遗文创展售、互动体验与文化传播于一体的多元空间。",
+      "en": "The page introduces the Baoshan Gifts first store as a multi-purpose space integrating intangible cultural heritage creative retail, interactive experiences and cultural communication.",
+      "support": "打造集非遗文创展售、互动体验与文化传播于一体的多元空间"
+    },
+    {
+      "zh": "页面记载，店内特设非遗互动体验区，定期邀请非遗传承人现场展演，观众可参与彩灯制作、绒花编织等手工活动。",
+      "en": "The page records that the store has a heritage interactive area where inheritors are invited to demonstrate on site and visitors can join crafts such as lantern making and velvet flower weaving.",
+      "support": "店内特设非遗互动体验区，定期邀请非遗传承人现场展演，观众可亲身参与彩灯制作、绒花编织等手工活动"
+    }
+  ]
+}

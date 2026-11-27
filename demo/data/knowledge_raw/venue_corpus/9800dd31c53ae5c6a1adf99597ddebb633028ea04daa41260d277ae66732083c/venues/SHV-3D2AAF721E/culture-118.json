@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-3D2AAF721E-7bd282c6ac",
+    "venue_id": "SHV-3D2AAF721E",
+    "project_id": "",
+    "title": "丝韵非遗工坊（海上丝韵旗舰店）：文化背景资料",
+    "url": "https://m.thepaper.cn/baijiahao_7110206",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.172081+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页记载，海上丝韵旗袍馆致力于推广中国旗袍文化，并期望更多女性拥有专属于自己的手工旗袍。\n页面介绍，经典旗袍采用手工立领；文中称立领旗袍穿上去有种和谐感，体现东方美学智慧。",
+    "sha256": "23e34206443b8ddead4ca3c69b9e05f30b388a93a335788317bc2d9aeeb0dc85",
+    "source_sha256": "1215bdd6cbb8161208be9f197c8d30a80d1fb1806677d91ec38c46dd3d4bf681",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 118,
+      "original_url": "https://m.thepaper.cn/baijiahao_7110206",
+      "content_url": "https://m.thepaper.cn/baijiahao_7110206",
+      "original_title": "海上丝韵，传承匠心",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "海上丝韵旗袍馆致力于推广中国的旗袍文化\n希望更多的女性拥有专属于自己的手工旗袍",
+        "经典旗袍领型为手工立领，不管什么脸型，立领的旗袍穿上去总是有种和谐感，充满着东方美学的智慧"
+      ],
+      "identity_evidence": "海上丝韵旗袍馆致力于推广中国的旗袍文化"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-3D2AAF721E-7bd282c6ac",
+    "venue_id": "SHV-3D2AAF721E",
+    "project_id": "",
+    "title": "Cultural background: 丝韵非遗工坊（海上丝韵旗舰店）",
+    "url": "https://m.thepaper.cn/baijiahao_7110206",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.172081+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that Haishang Siyun Qipao Hall is dedicated to promoting Chinese qipao culture and hopes more women can own handmade qipao of their own.\nThe page introduces that classic qipao uses handmade stand collars; it says such collars give a harmonious look and reflect Eastern aesthetic wisdom.",
+    "sha256": "23e34206443b8ddead4ca3c69b9e05f30b388a93a335788317bc2d9aeeb0dc85",
+    "source_sha256": "1215bdd6cbb8161208be9f197c8d30a80d1fb1806677d91ec38c46dd3d4bf681",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 118,
+      "original_url": "https://m.thepaper.cn/baijiahao_7110206",
+      "content_url": "https://m.thepaper.cn/baijiahao_7110206",
+      "original_title": "海上丝韵，传承匠心",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "海上丝韵旗袍馆致力于推广中国的旗袍文化\n希望更多的女性拥有专属于自己的手工旗袍",
+        "经典旗袍领型为手工立领，不管什么脸型，立领的旗袍穿上去总是有种和谐感，充满着东方美学的智慧"
+      ],
+      "identity_evidence": "海上丝韵旗袍馆致力于推广中国的旗袍文化"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页记载，海上丝韵旗袍馆致力于推广中国旗袍文化，并期望更多女性拥有专属于自己的手工旗袍。",
+      "en": "The page records that Haishang Siyun Qipao Hall is dedicated to promoting Chinese qipao culture and hopes more women can own handmade qipao of their own.",
+      "support": "海上丝韵旗袍馆致力于推广中国的旗袍文化\n希望更多的女性拥有专属于自己的手工旗袍"
+    },
+    {
+      "zh": "页面介绍，经典旗袍采用手工立领；文中称立领旗袍穿上去有种和谐感，体现东方美学智慧。",
+      "en": "The page introduces that classic qipao uses handmade stand collars; it says such collars give a harmonious look and reflect Eastern aesthetic wisdom.",
+      "support": "经典旗袍领型为手工立领，不管什么脸型，立领的旗袍穿上去总是有种和谐感，充满着东方美学的智慧"
+    }
+  ]
+}

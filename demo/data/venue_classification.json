@@ -1,0 +1,3112 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-11-07T14:48:59.147689+00:00",
+  "categories": [
+    {
+      "id": "literature",
+      "name": "民间文学",
+      "order": 1
+    },
+    {
+      "id": "music",
+      "name": "传统音乐",
+      "order": 2
+    },
+    {
+      "id": "dance",
+      "name": "传统舞蹈",
+      "order": 3
+    },
+    {
+      "id": "opera",
+      "name": "传统戏剧",
+      "order": 4
+    },
+    {
+      "id": "quyi",
+      "name": "曲艺",
+      "order": 5
+    },
+    {
+      "id": "sports",
+      "name": "传统体育、游艺与杂技",
+      "order": 6
+    },
+    {
+      "id": "fine_arts",
+      "name": "传统美术",
+      "order": 7
+    },
+    {
+      "id": "crafts",
+      "name": "传统技艺",
+      "order": 8
+    },
+    {
+      "id": "medicine",
+      "name": "传统医药",
+      "order": 9
+    },
+    {
+      "id": "customs",
+      "name": "民俗",
+      "order": 10
+    }
+  ],
+  "venues": [
+    {
+      "venue_id": "SHV-193419E40C",
+      "category_ids": [
+        "opera"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上海市政府：浦东元宵活动",
+          "url": "https://www.shanghai.gov.cn/nw17239/20250212/d855ed820819412f859fe9bec5a994ae.html",
+          "excerpt": "2025年元宵川沙戏曲艺术展示中心安排沪剧专场公益演出。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=49&status=end",
+          "excerpt": "沪剧；项目类别：传统戏剧；编号：Ⅲ-4"
+        }
+      ],
+      "project_codes": [
+        "Ⅲ-4"
+      ]
+    },
+    {
+      "venue_id": "SHV-F09FCF2E46",
+      "category_ids": [
+        "fine_arts"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 绒绣; reviewed_local_venue_paragraph",
+      "evidence": [
+        {
+          "title": "name_inference: 绒绣",
+          "url": "https://www.meet-in-shanghai.net/cn/news/these-treasure-venues-the-main-focus-is-a-knowledge--a-new-experience-of-intangible-cultural-heritage-424069/",
+          "excerpt": "高桥绒绣馆 非遗专题馆"
+        },
+        {
+          "title": "这些宝藏场馆，主打的就是一个涨知识 | 非遗新体验-上海市文旅推广网",
+          "url": "https://www.meet-in-shanghai.net/cn/news/these-treasure-venues-the-main-focus-is-a-knowledge--a-new-experience-of-intangible-cultural-heritage-424069/",
+          "excerpt": "高桥绒绣馆 高桥绒绣馆坐落在黄氏民宅内，建于20世纪初，是一栋仿徽式砖木结构民居，建筑面积约1000平方米。绒绣是国家级非物质文化遗产，馆内主要展示了上海绒绣的历史渊源，代表性人物、工艺流程以及所获得荣誉等，陈列的作品惟妙惟肖，远看与油画无异。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=149&status=end",
+          "excerpt": "上海绒绣；项目类别：传统美术；编号：Ⅶ-18"
+        }
+      ],
+      "project_codes": [
+        "Ⅶ-18"
+      ]
+    },
+    {
+      "venue_id": "SHV-89A0F32DF1",
+      "category_ids": [
+        "fine_arts",
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上观/浦东发布：浦东绒绣工坊上新",
+          "url": "https://www.shobserver.com/wx/detail.do?id=699610",
+          "excerpt": "浦东馆设上海绒绣工坊，并展示销售绒绣、三林刺绣包袋与土布文创。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=149&status=end",
+          "excerpt": "上海绒绣；项目类别：传统美术；编号：Ⅶ-18"
+        }
+      ],
+      "project_codes": [
+        "Ⅶ-18"
+      ]
+    },
+    {
+      "venue_id": "SHV-E58F562167",
+      "category_ids": [
+        "fine_arts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上海文旅局：2025年8月学子行",
+          "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+          "excerpt": "官方安排五谷杂粮工艺画与青田石雕展览，属于该中心历史展示与课程内容。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-E360D92864",
+      "category_ids": [
+        "fine_arts",
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上海市群众艺术馆账号：10月学子行",
+          "url": "https://www.sohu.com/a/1083043832_121106832",
+          "excerpt": "皓古馆为人物面塑、五谷杂粮工艺画、拼布艺术等区级项目保护单位。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-9685786A97",
+      "category_ids": [
+        "medicine"
+      ],
+      "status": "verified",
+      "basis": "reviewed_local_venue_paragraph",
+      "evidence": [
+        {
+          "title": "8月，“上海非遗展馆学子行”活动精彩不断_文博资讯_上海市文化和旅游局",
+          "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+          "excerpt": "上海市中医文献馆 上海市中医文献馆成立于1956年，是上海市卫生健康委员会直属单位，是全国唯一独立建制的中医文献研究专门机构。拥有“蔡氏妇科”、“方氏针灸”两个上海市非物质文化遗产项目。是“上海市名老中医学术之家”，是汇聚海上名医、荟萃名家经验、培养中医后学、传承鲜活文献的中医药学术平台。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-FF56161693",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上海文旅局：8月上海非遗展馆学子行活动",
+          "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+          "excerpt": "2025年暑期会客厅所在文化馆开展传统点心、茶及香文化亲子课程。历史活动范围。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-C39A20C371",
+      "category_ids": [
+        "crafts",
+        "medicine"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上海文旅局：2025年8月学子行",
+          "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+          "excerpt": "非遗街活动涉及传统中医香疗与个人体质香囊制作，仅证明该阶段内容。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=281&status=end",
+          "excerpt": "香囊制作技艺；项目类别：传统技艺；编号：Ⅷ-75"
+        }
+      ],
+      "project_codes": [
+        "Ⅷ-75"
+      ]
+    },
+    {
+      "venue_id": "SHV-CE4E5F23A3",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_local_venue_paragraph",
+      "evidence": [
+        {
+          "title": "【虹口非遗】2025-2027年度上海非遗展馆学子行名单发布！新展馆、新活动等你来探营！_黄浦区_文化",
+          "url": "https://www.sohu.com/a/904448769_121124749",
+          "excerpt": "黄道婆纪念公园 黄道婆纪念公园由黄道婆墓、黄道婆纪念馆和棉纺实践基地组成。纪念馆于2003年开馆，通过丝路女儿、技术革新、先棉鼻祖三大板块宣扬黄道婆精神的现实意义和当代价值；棉纺实践基地是乌泥泾手工棉纺织技艺研究、传承及体验中心。黄道婆纪念馆被列为上海市科普教育基地，国家级非遗项目乌泥泾（黄道婆）手工棉纺织技艺传承基地。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=177&status=end",
+          "excerpt": "乌泥泾手工棉纺织技艺；项目类别：传统技艺；编号：Ⅷ-1"
+        }
+      ],
+      "project_codes": [
+        "Ⅷ-1"
+      ]
+    },
+    {
+      "venue_id": "SHV-F7493CCDE0",
+      "category_ids": [
+        "fine_arts",
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_local_venue_paragraph",
+      "evidence": [
+        {
+          "title": "四月下旬，非遗展馆学子行还有这些活动可以参加_文博资讯_上海市文化和旅游局",
+          "url": "https://whlyj.sh.gov.cn/wbzx/20240423/dae4a800256a410bbe7e6c19bdf32f15.html",
+          "excerpt": "上海工艺美术有限公司工艺美术研究所 上海工艺美术有限公司工艺美术研究所建立于1956年，是全国率先成立的省市级工艺美术研究机构，在国内外享有盛誉。研究所现有的面塑、灯彩、剪纸和黄杨木雕是国家级非物质文化遗产保护项目，还有绒绣和绒线编结、砚刻为上海市级的非物质文化遗产保护项目。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=113&status=end",
+          "excerpt": "黄杨木雕；项目类别：传统美术；编号：Ⅶ-3"
+        }
+      ],
+      "project_codes": [
+        "Ⅶ-3"
+      ]
+    },
+    {
+      "venue_id": "SHV-BB0887A7E2",
+      "category_ids": [
+        "fine_arts",
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_local_venue_paragraph; reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "8月，“上海非遗展馆学子行”活动精彩不断_文博资讯_上海市文化和旅游局",
+          "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+          "excerpt": "上海市徐汇区土山湾博物馆 土山湾是中国西洋画的摇篮、近代海派艺术发展的渊源，是走出国门，走向世界的先导。上海市徐汇区土山湾博物馆，位于土山湾孤儿院旧址，今蒲汇塘路55-1号，展厅面积近九百平方米。展品不仅有世界雕塑大师张充仁、海派黄杨木雕创始人徐宝庆等弥足珍贵的艺术菁华，更有参加过世博会历经沧桑、荣归故里的土山湾牌楼、木塔、彩绘玻璃雕花橱柜等文化瑰宝。"
+        },
+        {
+          "title": "上海文旅局：8月上海非遗展馆学子行活动",
+          "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+          "excerpt": "2025年8月土山湾博物馆活动含黄道婆棉纺织技艺制作土布包。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=113&status=end",
+          "excerpt": "黄杨木雕；项目类别：传统美术；编号：Ⅶ-3"
+        }
+      ],
+      "project_codes": [
+        "Ⅶ-3"
+      ]
+    },
+    {
+      "venue_id": "SHV-5EC3EBB954",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 木版水印",
+      "evidence": [
+        {
+          "title": "name_inference: 木版水印",
+          "url": "https://whlyj.sh.gov.cn/cmsres/7b/7bd1abea0c974303ab6060e60f21572a/2cf9205f6a86ca69da849d9415b8a23f.pdf",
+          "excerpt": "朵云轩艺术中心木版水印展厅 非遗技艺展示厅"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=178&status=end",
+          "excerpt": "朵云轩木版水印技艺；项目类别：传统技艺；编号：Ⅷ-2"
+        }
+      ],
+      "project_codes": [
+        "Ⅷ-2"
+      ],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "crafts"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-3077B24DF0",
+      "category_ids": [
+        "music",
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "长宁政府：亲子家庭探寻秋日浪漫",
+          "url": "https://www.shcn.gov.cn/col6991/20251111/1301338.html",
+          "excerpt": "在长宁传承体验中心参观非遗展厅时，讲解了法华牡丹嫁接技艺与江南丝竹。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=1&status=end",
+          "excerpt": "江南丝竹；项目类别：传统音乐；编号：Ⅰ-1"
+        }
+      ],
+      "project_codes": [
+        "Ⅰ-1"
+      ]
+    },
+    {
+      "venue_id": "SHV-BA80F592AF",
+      "category_ids": [
+        "music",
+        "quyi",
+        "sports",
+        "fine_arts",
+        "crafts",
+        "medicine",
+        "customs"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上海市政府：普陀区2026年4月文化活动预告",
+          "url": "https://www.shanghai.gov.cn/nw17239/20260420/fd3726c6ea1f4d46abebed2ddfa219e6.html",
+          "excerpt": "普陀文化馆五六楼非遗展官方明确列出七个门类：技艺、美术、体育游艺杂技、音乐、曲艺、医药、民俗。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-48728C1716",
+      "category_ids": [
+        "fine_arts",
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上海市群众艺术馆账号：2026年3月学子行",
+          "url": "https://m.sohu.com/a/991673284_121106832",
+          "excerpt": "孙佳沐容生活馆汇聚灯彩、剪纸、麦秆画，并开展传统澡豆制作；转载页面，来源等级为机构发布。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=114&status=end",
+          "excerpt": "上海剪纸；项目类别：传统美术；编号：Ⅶ-4"
+        }
+      ],
+      "project_codes": [
+        "Ⅶ-4"
+      ]
+    },
+    {
+      "venue_id": "SHV-8762613D4E",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_local_venue_paragraph",
+      "evidence": [
+        {
+          "title": "笔墨宫坊：笔墨技艺观摩、拓印与描金体验候选",
+          "url": "https://www.shanghai.gov.cn/yangpu/index.html",
+          "excerpt": "官方介绍列出周虎臣制笔、曹素功制墨技艺，记载可观摩制作，并有拓印、描金和墨锭制作体验。具体可预约内容另核。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-AC391F2E75",
+      "category_ids": [
+        "music",
+        "opera",
+        "fine_arts",
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上海市政府：杨浦中心1月非遗手作",
+          "url": "https://www.shanghai.gov.cn/nw17239/20250113/751bd776bcab457797ab292c810eb46c.html",
+          "excerpt": "杨浦文化艺术中心非遗展厅手工坊开展面塑、香囊、盘扣制作。"
+        },
+        {
+          "title": "上海市政府：杨浦城市美育日",
+          "url": "https://www.shanghai.gov.cn/nw15343/20250401/3d45d68dfe444122b258ad798f618c71.html",
+          "excerpt": "杨浦中心2025年美育日安排昆曲导赏与古琴音乐会。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=24&status=end",
+          "excerpt": "古琴艺术；项目类别：传统音乐；编号：Ⅰ-11"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=45&status=end",
+          "excerpt": "昆曲；项目类别：传统戏剧；编号：Ⅲ-1"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=229&status=end",
+          "excerpt": "中式服装盘扣制作技艺；项目类别：传统技艺；编号：Ⅷ-42"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=281&status=end",
+          "excerpt": "香囊制作技艺；项目类别：传统技艺；编号：Ⅷ-75"
+        }
+      ],
+      "project_codes": [
+        "Ⅰ-11",
+        "Ⅲ-1",
+        "Ⅷ-42",
+        "Ⅷ-75"
+      ]
+    },
+    {
+      "venue_id": "SHV-B93B3E8A24",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上海文旅局：8月上海非遗展馆学子行活动",
+          "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+          "excerpt": "2025年8月该馆安排了土布纺织流程介绍与布艺制作活动。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=230&status=end",
+          "excerpt": "土布染织技艺；项目类别：传统技艺；编号：Ⅷ-43"
+        }
+      ],
+      "project_codes": [
+        "Ⅷ-43"
+      ]
+    },
+    {
+      "venue_id": "SHV-6BC1DBB1E7",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "name_subject_inference_pending_manual_verification",
+      "evidence": [
+        {
+          "title": "场馆名录名称（待核实主题推断）",
+          "url": "https://www.meet-in-shanghai.net/cn/museums/shanghai-museum-of-ethnic-musical-instruments-993770/",
+          "excerpt": "上海民族乐器一厂有限公司民族乐器陈列馆"
+        }
+      ],
+      "project_codes": [],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "crafts"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-18F73AE9D5",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 香囊; reviewed_local_venue_paragraph",
+      "evidence": [
+        {
+          "title": "name_inference: 香囊",
+          "url": "https://www.jfdaily.com/sgh/detail?id=4041017",
+          "excerpt": "锦囊妙馆 香囊非遗体验馆"
+        },
+        {
+          "title": "我天，不早说！今天原来可以这么玩？_上观新闻",
+          "url": "https://www.jfdaily.com/sgh/detail?id=4041017",
+          "excerpt": "新虹街道非遗传承基地“锦囊妙馆”，是闵行首个以香囊文化和技艺传承为主题的特色场馆。场馆按功能划分为展示区和体验区。展示区用于展示香囊文化历史、产品和制作工艺，根据香囊的功能又细分为“观”（观赏）、“闻”（闻香）、“佩”（佩饰）、“颐”（养生）、“情”（情思）五个部分，体验区用于开展香囊制作技艺传习和传统文化学习交流活动。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=281&status=end",
+          "excerpt": "香囊制作技艺；项目类别：传统技艺；编号：Ⅷ-75"
+        }
+      ],
+      "project_codes": [
+        "Ⅷ-75"
+      ]
+    },
+    {
+      "venue_id": "SHV-72D4DED885",
+      "category_ids": [
+        "fine_arts"
+      ],
+      "status": "verified",
+      "basis": "name_subject_inference_pending_manual_verification",
+      "evidence": [
+        {
+          "title": "场馆名录名称（待核实主题推断）",
+          "url": "https://www.meet-in-shanghai.net/cn/news/these-treasure-venues-the-main-focus-is-a-knowledge--a-new-experience-of-intangible-cultural-heritage-424069/",
+          "excerpt": "草编文创馆"
+        }
+      ],
+      "project_codes": [],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "fine_arts"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-5FD7C76918",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_local_venue_paragraph",
+      "evidence": [
+        {
+          "title": "食在四季！嘉定这家新开的非遗传承馆“四季可品”_上海嘉定_新民网",
+          "url": "https://news.xinmin.cn/2023/10/04/32488210.html",
+          "excerpt": "心娄塘塌饼。日前，位于娄塘中大街56号的嘉定工业区娄塘塌饼非遗传承馆开馆，将围绕嘉定区非遗项目“娄塘塌饼制作技艺”，在增强公共文化服务吸引力的同时，打造优秀传统文化的保护传承空间。 “金罗店，银南翔，教化嘉定食娄塘，武举出在徐家行……”娄塘古镇“食”文化源远流长。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-84FA31C879",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_local_venue_paragraph",
+      "evidence": [
+        {
+          "title": "8月，“上海非遗展馆学子行”活动精彩不断_文博资讯_上海市文化和旅游局",
+          "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+          "excerpt": "正缘红木非遗艺术馆 正缘红木非遇艺术馆含四大板块:传统家具复刻展示区：复刻明清、宋代家具及修复老旧家具，此技艺已入第十三批嘉定区非物质文化遗产名录；原材料展示区：直观呈现红木原材；自主文创区：展示结合传统榫卯工艺与现代美学的文创产品；"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-90FE1A0693",
+      "category_ids": [
+        "customs"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上观/上海三农：上海最后一个渔村",
+          "url": "https://m.jfdaily.com/sgh/detail?id=1412556",
+          "excerpt": "金山嘴渔村延续的渔民生活习俗已进入上海市第六批名录。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-11F2A7F666",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 丝毯; reviewed_local_venue_paragraph",
+      "evidence": [
+        {
+          "title": "name_inference: 丝毯",
+          "url": "https://whlyj.sh.gov.cn/wbzx/20240423/dae4a800256a410bbe7e6c19bdf32f15.html",
+          "excerpt": "上海美华丝毯创意工作室 丝毯技艺体验工作室"
+        },
+        {
+          "title": "四月下旬，非遗展馆学子行还有这些活动可以参加_文博资讯_上海市文化和旅游局",
+          "url": "https://whlyj.sh.gov.cn/wbzx/20240423/dae4a800256a410bbe7e6c19bdf32f15.html",
+          "excerpt": "上海美华丝毯创意工作室 上海美华丝毯创意工作室由中国地毯专家、中国工艺美术大师、“上海工匠”程美华亲自创办。金山丝毯在继承和发扬传统工艺的基础上，博采众长、兼容并蓄，成功地创造出凹凸素配艺术新风格，在国内独树一帜, 连续获得中国工艺美术大师“百花杯”金奖。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=307&status=end",
+          "excerpt": "丝毯织造技艺；项目类别：传统技艺；编号：Ⅷ-99"
+        }
+      ],
+      "project_codes": [
+        "Ⅷ-99"
+      ]
+    },
+    {
+      "venue_id": "SHV-3672CB913D",
+      "category_ids": [
+        "crafts",
+        "customs"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上海文旅局：8月上海非遗展馆学子行活动",
+          "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+          "excerpt": "2025年8月活动包括土布染织、花灯会文化及盘扣制作。仅证明历史活动承载。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=229&status=end",
+          "excerpt": "中式服装盘扣制作技艺；项目类别：传统技艺；编号：Ⅷ-42"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=230&status=end",
+          "excerpt": "土布染织技艺；项目类别：传统技艺；编号：Ⅷ-43"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=368&status=end",
+          "excerpt": "朱泾花灯会；项目类别：民俗；编号：Ⅹ-18"
+        }
+      ],
+      "project_codes": [
+        "Ⅷ-42",
+        "Ⅷ-43",
+        "Ⅹ-18"
+      ]
+    },
+    {
+      "venue_id": "SHV-ADB1400B15",
+      "category_ids": [
+        "music",
+        "opera",
+        "fine_arts",
+        "crafts",
+        "medicine"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上海文旅局：8月上海非遗展馆学子行活动",
+          "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+          "excerpt": "2025年8月该基地活动涉及古陶瓷修复、皮影戏、顾绣、中药文化、丝竹与钩针编织。仅证明历史活动承载。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=1&status=end",
+          "excerpt": "江南丝竹；项目类别：传统音乐；编号：Ⅰ-1"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=55&status=end",
+          "excerpt": "皮影戏；项目类别：传统戏剧；编号：Ⅲ-6"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=111&status=end",
+          "excerpt": "顾绣；项目类别：传统美术；编号：Ⅶ-1"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=192&status=end",
+          "excerpt": "钩针编织技艺；项目类别：传统技艺；编号：Ⅷ-14"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=319&status=end",
+          "excerpt": "余天成堂传统中药文化；项目类别：传统医药；编号：Ⅸ-3"
+        }
+      ],
+      "project_codes": [
+        "Ⅰ-1",
+        "Ⅲ-6",
+        "Ⅶ-1",
+        "Ⅷ-14",
+        "Ⅸ-3"
+      ]
+    },
+    {
+      "venue_id": "SHV-994330BB76",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "青浦文旅局：工业非遗探秘",
+          "url": "https://www.shqp.gov.cn/tv/gzdt/20250829/1317724.html",
+          "excerpt": "中华印刷博物馆研学活动展示传统印刷发展，并组织非遗石版印刷体验。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-CC17088CED",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "name_subject_inference_pending_manual_verification",
+      "evidence": [
+        {
+          "title": "场馆名录名称（待核实主题推断）",
+          "url": "https://www.meet-in-shanghai.net/cn/museum/shanghai-zhenjing-traditional-wood-museum-586966/",
+          "excerpt": "上海真静传统木作博物馆"
+        }
+      ],
+      "project_codes": [],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "crafts"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-AEE2619567",
+      "category_ids": [
+        "dance",
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上海市农业农村委：农业非遗产业化交流",
+          "url": "https://nyncw.sh.gov.cn/zfkfy/20260902/3ff8ddc5ba5242efa113d7a88e35aa87.html",
+          "excerpt": "海上贤韵场馆聚合了奉贤滚灯、土布染织、庄行织带等项目。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=31&status=end",
+          "excerpt": "奉贤滚灯；项目类别：传统舞蹈；编号：Ⅱ-1"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=230&status=end",
+          "excerpt": "土布染织技艺；项目类别：传统技艺；编号：Ⅷ-43"
+        }
+      ],
+      "project_codes": [
+        "Ⅱ-1",
+        "Ⅷ-43"
+      ]
+    },
+    {
+      "venue_id": "SHV-4984746804",
+      "category_ids": [
+        "quyi"
+      ],
+      "status": "verified",
+      "basis": "reviewed_local_venue_paragraph",
+      "evidence": [
+        {
+          "title": "【虹口非遗】2025-2027年度上海非遗展馆学子行名单发布！新展馆、新活动等你来探营！_黄浦区_文化",
+          "url": "https://www.sohu.com/a/904448769_121124749",
+          "excerpt": "东兴楼 东兴楼,又名望月楼,位于毓秀桥旁,是幢有着150多年历史的古老茶楼。“一座东兴楼，半部庄行史”，建筑以明清建筑风格。以往是品茶聊天听书看戏的娱乐场所,现已成为非物质文化遗产保护项目的展示厅。是庄行冷江雨巷文化天天演及非遗《奉贤清音》宣传展示教育重要场所，收到了市民游客热烈欢迎。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-4ADA4DB7B6",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_local_venue_paragraph",
+      "evidence": [
+        {
+          "title": "【虹口非遗】2025-2027年度上海非遗展馆学子行名单发布！新展馆、新活动等你来探营！_黄浦区_文化",
+          "url": "https://www.sohu.com/a/904448769_121124749",
+          "excerpt": "布布瀛非遗传承基地 布布瀛非遗传承基地集土布文创设计、手工制作体验、土布纺纱织布展示、文创陈列、以及染色体验室为一体的崇明土布非遗传承基地。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-95400FACA7",
+      "category_ids": [
+        "music",
+        "quyi",
+        "sports",
+        "fine_arts",
+        "crafts",
+        "medicine",
+        "customs"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上海市政府：普陀区2026年4月文化活动预告",
+          "url": "https://www.shanghai.gov.cn/nw17239/20260420/fd3726c6ea1f4d46abebed2ddfa219e6.html",
+          "excerpt": "普陀文化馆五六楼非遗展官方明确列出七个门类：技艺、美术、体育游艺杂技、音乐、曲艺、医药、民俗。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-1487FDD02A",
+      "category_ids": [
+        "fine_arts",
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_local_venue_paragraph",
+      "evidence": [
+        {
+          "title": "这些宝藏场馆，主打的就是一个涨知识 | 非遗新体验-上海市文旅推广网",
+          "url": "https://www.meet-in-shanghai.net/cn/news/these-treasure-venues-the-main-focus-is-a-knowledge--a-new-experience-of-intangible-cultural-heritage-424069/",
+          "excerpt": "三林非遗体验馆 三林非遗体验馆将三林本帮菜、三林刺绣、海派盆景技艺等12个非遗项目融入时尚元素，分为时叙（交流创作空间）、时创（非遗文创展销空间）、时间（非遗手工坊）等区域，通过非遗体验、展演展示、文创销售等，赋予非遗新的生命力。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=388&status=end",
+          "excerpt": "海派盆景技艺；项目类别：传统美术；编号：Ⅶ-33"
+        }
+      ],
+      "project_codes": [
+        "Ⅶ-33"
+      ]
+    },
+    {
+      "venue_id": "SHV-9984F6F644",
+      "category_ids": [
+        "fine_arts",
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上海文旅推广网：枫泾场馆",
+          "url": "https://www.meet-in-shanghai.net/cn/guide/its-new-this-ancient-town-can-still-play-like-this-the-museum-is-enough-936804/",
+          "excerpt": "枫泾艺术体验中心一层陈列金山农民画和丝毯非遗产品。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=130&status=end",
+          "excerpt": "农民画（金山农民画）；项目类别：传统美术；编号：Ⅶ-8"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=307&status=end",
+          "excerpt": "丝毯织造技艺；项目类别：传统技艺；编号：Ⅷ-99"
+        }
+      ],
+      "project_codes": [
+        "Ⅶ-8",
+        "Ⅷ-99"
+      ]
+    },
+    {
+      "venue_id": "SHV-009963E5F0",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_local_venue_paragraph",
+      "evidence": [
+        {
+          "title": "这些宝藏场馆，主打的就是一个涨知识 | 非遗新体验-上海市文旅推广网",
+          "url": "https://www.meet-in-shanghai.net/cn/news/these-treasure-venues-the-main-focus-is-a-knowledge--a-new-experience-of-intangible-cultural-heritage-424069/",
+          "excerpt": "丁蹄非遗文化展示馆 “丁蹄”全名叫枫泾丁义兴蹄膀，始创于咸丰二年（公元1852年），成品汤卤浓厚、肉质细嫩、甜而不腻、肥而不油，深受人们的欢迎。丁蹄非遗文化展示馆一楼展区以蜡像模型再现了枫泾丁蹄古法制作技艺主要八道工序的全过程，二楼展区通过漫画的形式展现了枫泾丁蹄的开创及历史发展过程。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-A285862389",
+      "category_ids": [
+        "medicine"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上海文旅局：8月上海非遗展馆学子行活动",
+          "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+          "excerpt": "新场基地有常设中医药展陈，并开展手作与健康咨询。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-083F0DB65D",
+      "category_ids": [
+        "dance",
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_local_venue_paragraph",
+      "evidence": [
+        {
+          "title": "这些宝藏场馆，主打的就是一个涨知识 | 非遗新体验-上海市文旅推广网",
+          "url": "https://www.meet-in-shanghai.net/cn/news/these-treasure-venues-the-main-focus-is-a-knowledge--a-new-experience-of-intangible-cultural-heritage-424069/",
+          "excerpt": "叶榭镇非物质文化遗产体验馆 叶榭镇的非遗资源丰富，现有龙舞·舞草龙为国家级保护名录，上海米糕制作技艺为市级保护名录及叶榭竹编工艺、张泽羊肉制作技艺等6个为区级保护名录。叶榭镇非物质文化遗产体验馆则是体验这些非遗的不二之选。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=44&status=end",
+          "excerpt": "舞草龙；项目类别：传统舞蹈；编号：Ⅹ-6"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=249&status=end",
+          "excerpt": "上海米糕制作技艺；项目类别：传统技艺；编号：Ⅷ-53"
+        }
+      ],
+      "project_codes": [
+        "Ⅷ-53",
+        "Ⅹ-6"
+      ]
+    },
+    {
+      "venue_id": "SHV-302A3337DD",
+      "category_ids": [
+        "fine_arts"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 剪纸; reviewed_local_venue_paragraph",
+      "evidence": [
+        {
+          "title": "name_inference: 剪纸",
+          "url": "https://www.meet-in-shanghai.net/cn/news/these-treasure-venues-the-main-focus-is-a-knowledge--a-new-experience-of-intangible-cultural-heritage-424069/",
+          "excerpt": "林曦明现代剪纸艺术馆 剪纸艺术馆"
+        },
+        {
+          "title": "这些宝藏场馆，主打的就是一个涨知识 | 非遗新体验-上海市文旅推广网",
+          "url": "https://www.meet-in-shanghai.net/cn/news/these-treasure-venues-the-main-focus-is-a-knowledge--a-new-experience-of-intangible-cultural-heritage-424069/",
+          "excerpt": "林曦明现代剪纸艺术馆 林曦明现代剪纸艺术馆占地近千平米，林曦明是海派剪纸代表性人物。馆内收藏有林曦明先生的剪纸和书画作品以及其他非遗作品逾百件，通过作品展示、文献陈列、工具介绍及影像放映等方式，全面展现海派剪纸的与众不同。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=114&status=end",
+          "excerpt": "上海剪纸；项目类别：传统美术；编号：Ⅶ-4"
+        }
+      ],
+      "project_codes": [
+        "Ⅶ-4"
+      ]
+    },
+    {
+      "venue_id": "SHV-5B0EBC476F",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "name_subject_inference_pending_manual_verification",
+      "evidence": [
+        {
+          "title": "场馆名录名称（待核实主题推断）",
+          "url": "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html",
+          "excerpt": "上海陶瓷科技艺术馆"
+        }
+      ],
+      "project_codes": [],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "crafts"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-942EDAA13E",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上海市政府：乐游宝山清凉遗夏",
+          "url": "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html",
+          "excerpt": "木文化博物馆展示传统榫卯，设置匠作教室开展木艺制作。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-7CAAC0C899",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_local_venue_paragraph",
+      "evidence": [
+        {
+          "title": "顾村结艺非遗工坊：结艺与串珠手作候选",
+          "url": "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html",
+          "excerpt": "资料介绍顾村结艺的编结技法，并记载工坊可串珠成链，需提前预约。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-D145522A96",
+      "category_ids": [
+        "music",
+        "fine_arts",
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_local_venue_paragraph",
+      "evidence": [
+        {
+          "title": "大场非物质文化遗产传习所：大场棕编与非遗技艺展示候选",
+          "url": "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html",
+          "excerpt": "资料列出棕编、金属画、绒绣、剪纸等常设项目，涉及榫卯结构与棕榈叶造型技艺；可体验项目须先确认。"
+        },
+        {
+          "title": "乐游宝山，清凉“遗”夏，来宝山邂逅非遗好时光",
+          "url": "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html",
+          "excerpt": "【大场非物质文化遗产传习所】 上海市首家街镇级非遗传习所。常设“大场棕编”“金属画”“上海绒绣”“海派剪纸”“中国结艺”等11个非遗项目，其中“江南丝竹”“花格榫卯制作技艺”是上海市级非遗。在这里可以深度了解一块木料如何不费一钉一铆严丝合缝，看棕榈叶在指尖翻飞成灵动的鸟兽。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=1&status=end",
+          "excerpt": "江南丝竹；项目类别：传统音乐；编号：Ⅰ-1"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=149&status=end",
+          "excerpt": "上海绒绣；项目类别：传统美术；编号：Ⅶ-18"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=303&status=end",
+          "excerpt": "花格榫卯制作技艺；项目类别：传统技艺；编号：Ⅷ-95"
+        }
+      ],
+      "project_codes": [
+        "Ⅰ-1",
+        "Ⅶ-18",
+        "Ⅷ-95"
+      ]
+    },
+    {
+      "venue_id": "SHV-B145793786",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上海市政府：乐游宝山清凉遗夏",
+          "url": "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html",
+          "excerpt": "宝山有礼店售百草山香囊等非遗衍生商品，并有手作体验区。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=281&status=end",
+          "excerpt": "香囊制作技艺；项目类别：传统技艺；编号：Ⅷ-75"
+        }
+      ],
+      "project_codes": [
+        "Ⅷ-75"
+      ]
+    },
+    {
+      "venue_id": "SHV-6037D81621",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上海市政府：静安时光非遗与烟火申活",
+          "url": "https://www.shanghai.gov.cn/nw17239/20260727/914bb8373be9470cba60fc9359097ab3.html",
+          "excerpt": "华山263品牌馆常态美育课程涉及珐琅、盘扣及冷香丸手作。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=229&status=end",
+          "excerpt": "中式服装盘扣制作技艺；项目类别：传统技艺；编号：Ⅷ-42"
+        }
+      ],
+      "project_codes": [
+        "Ⅷ-42"
+      ]
+    },
+    {
+      "venue_id": "SHV-9FBEA099AC",
+      "category_ids": [
+        "medicine"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上海市政府：静安时光非遗与烟火申活",
+          "url": "https://www.shanghai.gov.cn/nw17239/20260727/914bb8373be9470cba60fc9359097ab3.html",
+          "excerpt": "雷允上医药健康馆展示中医药、本草手作及膏方工艺。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-BBBC935FAE",
+      "category_ids": [
+        "customs"
+      ],
+      "status": "verified",
+      "basis": "source_backed_theme_pending_project_verification",
+      "evidence": [
+        {
+          "title": "长宁政府：新页非遗主题馆阅读空间",
+          "url": "https://www.shcn.gov.cn/col7583/20250115/1276592.html",
+          "excerpt": "书房设置上海民俗主题馆藏和少儿民俗读本，暂按实际民俗阅读内容检索；未找到对应保护项目，保持待核实。"
+        }
+      ],
+      "project_codes": [],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "customs"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-63BBD48D6D",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 丝毯",
+      "evidence": [
+        {
+          "title": "name_inference: 丝毯",
+          "url": "https://www.shanghai.gov.cn/nw17239/20260430/ac1c9a5190f74f2694f8e199c3a29cbe.html",
+          "excerpt": "上海金山丝毯织造技艺体验坊 非遗技艺体验坊"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=307&status=end",
+          "excerpt": "丝毯织造技艺；项目类别：传统技艺；编号：Ⅷ-99"
+        }
+      ],
+      "project_codes": [
+        "Ⅷ-99"
+      ],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "crafts"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-70CC66123B",
+      "category_ids": [
+        "fine_arts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "长宁政府：博乐展堂蛋雕展",
+          "url": "https://www.shcn.gov.cn/col6991/20251218/1303023.html",
+          "excerpt": "博乐展堂2025年举办蛋雕光影师徒展，展出传承人李亚非与学生作品。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=383&status=end",
+          "excerpt": "蛋雕；项目类别：传统美术；编号：Ⅶ-39"
+        }
+      ],
+      "project_codes": [
+        "Ⅶ-39"
+      ]
+    },
+    {
+      "venue_id": "SHV-BE63CF9BB6",
+      "category_ids": [
+        "fine_arts",
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "中国非遗网/中国非遗保护中心：专访上海非遗保护中心",
+          "url": "https://www.ihchina.cn/Article/Index/detail?id=15772",
+          "excerpt": "市非遗保护中心依托市群艺馆设非遗图书馆和上海故事展厅；2017年在馆内举办剪纸、面塑、香囊手工作坊。属历史场地活动证据。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=114&status=end",
+          "excerpt": "上海剪纸；项目类别：传统美术；编号：Ⅶ-4"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=281&status=end",
+          "excerpt": "香囊制作技艺；项目类别：传统技艺；编号：Ⅷ-75"
+        }
+      ],
+      "project_codes": [
+        "Ⅶ-4",
+        "Ⅷ-75"
+      ]
+    },
+    {
+      "venue_id": "SHV-DC2625B281",
+      "category_ids": [
+        "fine_arts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上海文旅局：新春文旅消费",
+          "url": "https://whlyj.sh.gov.cn/cysc/20240220/d7e5f664632445779d31e8dff00757e7.html",
+          "excerpt": "市群艺馆非遗会客厅的2024春节活动有海派面塑制作。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-2525E4E371",
+      "category_ids": [
+        "opera",
+        "fine_arts",
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "文汇报：职业教育文化传习",
+          "url": "https://dzb.whb.cn/images/2017-03/31/8/80331.pdf",
+          "excerpt": "上海大世界传习教室开设版画、盘扣、剪纸体验及戏曲身段、京剧男旦艺术课程。历史活动记录。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=46&status=end",
+          "excerpt": "京剧；项目类别：传统戏剧；编号：Ⅲ-2"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=114&status=end",
+          "excerpt": "上海剪纸；项目类别：传统美术；编号：Ⅶ-4"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=229&status=end",
+          "excerpt": "中式服装盘扣制作技艺；项目类别：传统技艺；编号：Ⅷ-42"
+        }
+      ],
+      "project_codes": [
+        "Ⅲ-2",
+        "Ⅶ-4",
+        "Ⅷ-42"
+      ]
+    },
+    {
+      "venue_id": "SHV-D1A2C074A7",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 南翔小笼",
+      "evidence": [
+        {
+          "title": "name_inference: 南翔小笼",
+          "url": "https://www.meet-in-shanghai.net/tc/news/meet-shanghai-ancient-townnanxiang-ancient-town-753878/",
+          "excerpt": "南翔小笼馒头文化体验馆 非遗食品制作体验馆"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=184&status=end",
+          "excerpt": "南翔小笼馒头制作技艺；项目类别：传统技艺；编号：Ⅷ-8"
+        }
+      ],
+      "project_codes": [
+        "Ⅷ-8"
+      ],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "crafts"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-0D6B61A0FC",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 搪瓷",
+      "evidence": [
+        {
+          "title": "name_inference: 搪瓷",
+          "url": "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=f43f7fb0675a4cf08dade3398d42e7e4",
+          "excerpt": "八分园·中国百年搪瓷展览馆 搪瓷展示/技艺体验馆"
+        }
+      ],
+      "project_codes": [],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "crafts"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-21E9ECB575",
+      "category_ids": [
+        "fine_arts"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 苏绣",
+      "evidence": [
+        {
+          "title": "name_inference: 苏绣",
+          "url": "https://www.jfdaily.com/sgh/detail?id=1711591",
+          "excerpt": "嘉定苏绣非遗实践基地 社区非遗实践基地"
+        }
+      ],
+      "project_codes": [],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "fine_arts"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-93185FC6DD",
+      "category_ids": [
+        "music"
+      ],
+      "status": "verified",
+      "basis": "name_subject_inference_pending_manual_verification",
+      "evidence": [
+        {
+          "title": "场馆名录名称（待核实主题推断）",
+          "url": "https://whlyj.sh.gov.cn/cmsres/0a/0a407bb0ac1340dc84f0a88759c7ad2a/15057a322a2cdcb92bf5149fc722fb7e.pdf",
+          "excerpt": "上海阳刚民间音乐馆"
+        }
+      ],
+      "project_codes": [],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "music"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-93A0F326D4",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上海文旅官微转载：2026第二批非遗工坊",
+          "url": "https://news.10jqka.com.cn/20260909/c679748392.shtml",
+          "excerpt": "米丈堂透明工坊展示榫卯结构及选材雕刻工序。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-BFACA0BD96",
+      "category_ids": [
+        "customs"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "澎湃政务：金山嘴渔村玩法",
+          "url": "https://www.thepaper.cn/newsDetail_forward_10720040",
+          "excerpt": "渔具馆、渔民老宅作为渔村习俗探访点，展示渔民生产器具与传统服饰。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-67542788F8",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "name_subject_inference_pending_manual_verification",
+      "evidence": [
+        {
+          "title": "场馆名录名称（待核实主题推断）",
+          "url": "https://www.jingan.gov.cn/rmtzx/003008/003008006/20230609/0bf2976e-b6e0-45aa-976e-b89f122dcdb4.html",
+          "excerpt": "国宝鲁庵印泥制作技艺传习所"
+        }
+      ],
+      "project_codes": [],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "crafts"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-244D32AC98",
+      "category_ids": [
+        "sports"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 船拳",
+      "evidence": [
+        {
+          "title": "source_table_recorded: 船拳",
+          "url": "https://www.shqp.gov.cn/tv/wlzwgk/fwzwh/sfdxm/20221209/1062943.html",
+          "excerpt": "船拳"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=99&status=end",
+          "excerpt": "船拳；项目类别：传统体育、游艺与杂技；编号：Ⅵ-11"
+        }
+      ],
+      "project_codes": [
+        "Ⅵ-11"
+      ]
+    },
+    {
+      "venue_id": "SHV-C4E4836C6C",
+      "category_ids": [
+        "literature"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 吴歌",
+      "evidence": [
+        {
+          "title": "source_table_recorded: 吴歌",
+          "url": "https://www.shqp.gov.cn/tv/wlzwgk/fwzwh/sfdxm/20221209/1062943.html",
+          "excerpt": "吴歌"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=88&status=end",
+          "excerpt": "吴歌；项目类别：民间文学；编号：Ⅰ-2"
+        }
+      ],
+      "project_codes": [
+        "Ⅰ-2"
+      ]
+    },
+    {
+      "venue_id": "SHV-95F5D0A68B",
+      "category_ids": [
+        "fine_arts"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 烙画",
+      "evidence": [
+        {
+          "title": "source_table_recorded: 烙画",
+          "url": "https://www.shqp.gov.cn/tv/wlzwgk/fwzwh/sfdxm/20221209/1062943.html",
+          "excerpt": "烙画"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=156&status=end",
+          "excerpt": "烙画；项目类别：传统美术；编号：Ⅶ-22"
+        }
+      ],
+      "project_codes": [
+        "Ⅶ-22"
+      ]
+    },
+    {
+      "venue_id": "SHV-C5498A124A",
+      "category_ids": [
+        "music",
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 徐泾江南丝竹; source_table_recorded: 徐泾汤炒制作技艺; reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "source_table_recorded: 徐泾江南丝竹",
+          "url": "https://www.shqp.gov.cn/tv/wlzwgk/fwzwh/sfdxm/20221209/1062943.html",
+          "excerpt": "徐泾江南丝竹；徐泾汤炒制作技艺"
+        },
+        {
+          "title": "source_table_recorded: 徐泾汤炒制作技艺",
+          "url": "https://www.shqp.gov.cn/tv/wlzwgk/fwzwh/sfdxm/20221209/1062943.html",
+          "excerpt": "徐泾江南丝竹；徐泾汤炒制作技艺"
+        },
+        {
+          "title": "青浦区非遗在社区点位和项目一览表",
+          "url": "https://www.shqp.gov.cn/tv/wlzwgk/fwzwh/sfdxm/20221209/1062943.html",
+          "excerpt": "徐泾点位表并列记录当地丝竹与汤炒制作。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=1&status=end",
+          "excerpt": "江南丝竹；项目类别：传统音乐；编号：Ⅰ-1"
+        }
+      ],
+      "project_codes": [
+        "Ⅰ-1"
+      ]
+    },
+    {
+      "venue_id": "SHV-BB0F28D3D0",
+      "category_ids": [
+        "literature"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 吴歌",
+      "evidence": [
+        {
+          "title": "source_table_recorded: 吴歌",
+          "url": "https://www.shqp.gov.cn/tv/wlzwgk/fwzwh/sfdxm/20221209/1062943.html",
+          "excerpt": "吴歌"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=88&status=end",
+          "excerpt": "吴歌；项目类别：民间文学；编号：Ⅰ-2"
+        }
+      ],
+      "project_codes": [
+        "Ⅰ-2"
+      ]
+    },
+    {
+      "venue_id": "SHV-B68F0E7C9D",
+      "category_ids": [
+        "sports"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 船拳",
+      "evidence": [
+        {
+          "title": "source_table_recorded: 船拳",
+          "url": "https://www.shqp.gov.cn/tv/wlzwgk/fwzwh/sfdxm/20221209/1062943.html",
+          "excerpt": "船拳"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=99&status=end",
+          "excerpt": "船拳；项目类别：传统体育、游艺与杂技；编号：Ⅵ-11"
+        }
+      ],
+      "project_codes": [
+        "Ⅵ-11"
+      ]
+    },
+    {
+      "venue_id": "SHV-AF9E849BE2",
+      "category_ids": [
+        "quyi"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 宣卷",
+      "evidence": [
+        {
+          "title": "source_table_recorded: 宣卷",
+          "url": "https://www.shqp.gov.cn/tv/wlzwgk/fwzwh/sfdxm/20221209/1062943.html",
+          "excerpt": "宣卷"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=68&status=end",
+          "excerpt": "宣卷；项目类别：曲艺；编号：Ⅳ-5"
+        }
+      ],
+      "project_codes": [
+        "Ⅳ-5"
+      ]
+    },
+    {
+      "venue_id": "SHV-B7C06EA17C",
+      "category_ids": [
+        "fine_arts",
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "普陀文旅账号：2023遗产日活动",
+          "url": "https://www.sohu.com/a/683329839_121106854",
+          "excerpt": "宜川路社区文化中心一楼大厅非遗市集展示剪纸、扎染和手工编织。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=114&status=end",
+          "excerpt": "上海剪纸；项目类别：传统美术；编号：Ⅶ-4"
+        }
+      ],
+      "project_codes": [
+        "Ⅶ-4"
+      ]
+    },
+    {
+      "venue_id": "SHV-B0202D9066",
+      "category_ids": [
+        "sports"
+      ],
+      "status": "verified",
+      "basis": "name_subject_inference_pending_manual_verification",
+      "evidence": [
+        {
+          "title": "场馆名录名称（待核实主题推断）",
+          "url": "https://www.shpt.gov.cn/zhengwu/jyta-cyxcjdzhzw/2026/91/202952/86c6014c76fc40bba9564bb6c57a6653.pdf",
+          "excerpt": "曹杨社区文化活动中心（卢氏心意拳传承点）"
+        }
+      ],
+      "project_codes": [],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "sports"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-2B9E6F8B9F",
+      "category_ids": [
+        "music"
+      ],
+      "status": "verified",
+      "basis": "registered_protection_unit_association_exhibition_pending_verification",
+      "evidence": [
+        {
+          "title": "崇明政府：走进崇明/非遗风物",
+          "url": "https://www.shcm.gov.cn/zjcm/006001/enterto.html",
+          "excerpt": "官方明确崇明山歌国家级项目保护单位为区文化馆。仅证明保护单位项目关联，尚未确认展厅具体陈列，暂按音乐检索。"
+        }
+      ],
+      "project_codes": [],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "music"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-CA4DF9A6BE",
+      "category_ids": [
+        "music"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 古琴",
+      "evidence": [
+        {
+          "title": "name_inference: 古琴",
+          "url": "https://www.sohu.com/a/790386296_121286085",
+          "excerpt": "静朴坊古琴斫制非遗传承基地 非遗古琴制作/研学工坊"
+        }
+      ],
+      "project_codes": [],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "music"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-E81F5661FC",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 药斑布",
+      "evidence": [
+        {
+          "title": "name_inference: 药斑布",
+          "url": "https://www.cnr.cn/shanghai/qqlb/20220201/t20220201_525731989.shtml",
+          "excerpt": "安亭药斑布非遗传承基地（安亭农业生态园） 非遗蓝染展示体验基地"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=235&status=end",
+          "excerpt": "药斑布印染技艺；项目类别：传统技艺；编号：Ⅷ-44"
+        }
+      ],
+      "project_codes": [
+        "Ⅷ-44"
+      ],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "crafts"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-8474884EC6",
+      "category_ids": [
+        "fine_arts"
+      ],
+      "status": "verified",
+      "basis": "name_subject_inference_pending_manual_verification",
+      "evidence": [
+        {
+          "title": "场馆名录名称（待核实主题推断）",
+          "url": "https://whlyj.sh.gov.cn/bwg/20260106/265b828de4394054bdc2e61e1599ed4c.html",
+          "excerpt": "嘉定竹刻博物馆"
+        }
+      ],
+      "project_codes": [],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "fine_arts"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-427D1AD3E9",
+      "category_ids": [
+        "fine_arts"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 农民画",
+      "evidence": [
+        {
+          "title": "catalogue_recorded: 农民画",
+          "url": "https://whlyj.sh.gov.cn/cmsres/0a/0a407bb0ac1340dc84f0a88759c7ad2a/15057a322a2cdcb92bf5149fc722fb7e.pdf",
+          "excerpt": "农民画传承学习"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=130&status=end",
+          "excerpt": "农民画（金山农民画）；项目类别：传统美术；编号：Ⅶ-8"
+        }
+      ],
+      "project_codes": [
+        "Ⅶ-8"
+      ]
+    },
+    {
+      "venue_id": "SHV-894C051583",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 吕巷土布纺织技艺",
+      "evidence": [
+        {
+          "title": "catalogue_recorded: 吕巷土布纺织技艺",
+          "url": "https://www.shanghai.gov.cn/nw17239/20260728/5ae7f27adac549be9ecd6aaec8b07f23.html",
+          "excerpt": "非遗页证实吕巷土布纺织技艺"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-89A358D7C1",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 松江棉布技艺",
+      "evidence": [
+        {
+          "title": "catalogue_recorded: 松江棉布技艺",
+          "url": "https://whlyj.sh.gov.cn/cmsres/fc/fc3eaf97a9784e588e24fb8d64cee960/c271cdd34a5e0e8cb32cec5909978088.pdf",
+          "excerpt": "菜单载明非遗松江棉布技艺展"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-E5B91FE100",
+      "category_ids": [
+        "music"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 古琴",
+      "evidence": [
+        {
+          "title": "name_inference: 古琴",
+          "url": "https://whlyj.sh.gov.cn/cmsres/fc/fc3eaf97a9784e588e24fb8d64cee960/c271cdd34a5e0e8cb32cec5909978088.pdf",
+          "excerpt": "上海松江区云辰文化艺术交流中心（素园古琴） 古琴非遗传习/体验空间"
+        }
+      ],
+      "project_codes": [],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "music"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-F777FE324A",
+      "category_ids": [
+        "music"
+      ],
+      "status": "verified",
+      "basis": "name_subject_inference_pending_manual_verification",
+      "evidence": [
+        {
+          "title": "场馆名录名称（待核实主题推断）",
+          "url": "https://sh.people.com.cn/n2/2022/0228/c134768-35152806.html",
+          "excerpt": "上海港码头号子非遗展示区（秦皇岛路码头）"
+        }
+      ],
+      "project_codes": [],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "music"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-EA643AE368",
+      "category_ids": [
+        "customs"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "长宁政府：江南传统文人香事",
+          "url": "https://www.shcn.gov.cn/col7982/20250428/1284397.html",
+          "excerpt": "官方传承基地表将虹桥香事馆与江南传统文人香事、吴清关联。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=427&status=end",
+          "excerpt": "文人香道；项目类别：民俗；编号：Ⅹ-21"
+        }
+      ],
+      "project_codes": [
+        "Ⅹ-21"
+      ]
+    },
+    {
+      "venue_id": "SHV-0CDF7C35A5",
+      "category_ids": [
+        "fine_arts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "长宁政府：民间美术项目展示基地",
+          "url": "https://www.shcn.gov.cn/col7982/20250428/1284400.html",
+          "excerpt": "长宁文化艺术中心展厅被列为民间美术项目展示基地。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-C2BE98A17D",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 土布",
+      "evidence": [
+        {
+          "title": "name_inference: 土布",
+          "url": "https://whlyj.sh.gov.cn/cmsres/2c/2c00d2133659495295073707ad540ff1/99ba8a49d95de307baa8fe575cc717e3.pdf",
+          "excerpt": "江南三民文化村崇明土布馆 非遗土布专题馆"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=230&status=end",
+          "excerpt": "土布染织技艺；项目类别：传统技艺；编号：Ⅷ-43"
+        }
+      ],
+      "project_codes": [
+        "Ⅷ-43"
+      ],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "crafts"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-3EE92C9AB1",
+      "category_ids": [
+        "quyi"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 锣鼓书",
+      "evidence": [
+        {
+          "title": "catalogue_recorded: 锣鼓书",
+          "url": "https://www.meet-in-shanghai.net/cn/news/the-first-batch-of-7-innovative-experiential-and-immersive-red-landmarks-in-pudong-will-be-open-from-march-16-428858/",
+          "excerpt": "介绍锣鼓书展示"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=63&status=end",
+          "excerpt": "锣鼓书；项目类别：曲艺；编号：Ⅳ-1"
+        }
+      ],
+      "project_codes": [
+        "Ⅳ-1"
+      ]
+    },
+    {
+      "venue_id": "SHV-320FACE189",
+      "category_ids": [
+        "fine_arts",
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "浦东发布账号：印象大理落户新场",
+          "url": "https://sh.sina.cn/zw/2020-10-19/detail-iiznctkc6427166.d.html",
+          "excerpt": "新场印象大理体验中心开馆展示剑川木雕、白族扎染、鹤庆银器、白族刺绣。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-26E4CAB78A",
+      "category_ids": [
+        "fine_arts",
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "文汇报：虹馆开馆",
+          "url": "https://www.whb.cn/zhuzhan/cs/20230830/536986.html",
+          "excerpt": "虹馆首展包括篆刻、剪纸、面塑、香囊、编织，并合作开展朵云轩木版水印课程。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=114&status=end",
+          "excerpt": "上海剪纸；项目类别：传统美术；编号：Ⅶ-4"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=178&status=end",
+          "excerpt": "朵云轩木版水印技艺；项目类别：传统技艺；编号：Ⅷ-2"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=281&status=end",
+          "excerpt": "香囊制作技艺；项目类别：传统技艺；编号：Ⅷ-75"
+        }
+      ],
+      "project_codes": [
+        "Ⅶ-4",
+        "Ⅷ-2",
+        "Ⅷ-75"
+      ]
+    },
+    {
+      "venue_id": "SHV-73B3B6B160",
+      "category_ids": [
+        "opera"
+      ],
+      "status": "verified",
+      "basis": "name_subject_inference_pending_manual_verification",
+      "evidence": [
+        {
+          "title": "场馆名录名称（待核实主题推断）",
+          "url": "https://www.jingan.gov.cn/main/20cd1058-1d5b-415c-8c52-5c3d494f8f7c/bbcbd46f-d43d-4157-b409-eddbe7716ab2/2024%E5%B9%B4%E9%9D%99%E5%AE%89%E5%8C%BA%E6%9C%AA%E6%88%90%E5%B9%B4%E4%BA%BA%E6%9A%91%E6%9C%9F%E6%B4%BB%E5%8A%A8%E9%A1%B9%E7%9B%AE%E6%B1%87%E6%80%BB.pdf",
+          "excerpt": "北站京昆文化体验馆"
+        }
+      ],
+      "project_codes": [],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "opera"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-6384F90522",
+      "category_ids": [
+        "opera"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 京剧",
+      "evidence": [
+        {
+          "title": "name_inference: 京剧",
+          "url": "https://whlyj.sh.gov.cn/gqfc/20260417/60c0fdc9b9f8481ab6be378451285604.html",
+          "excerpt": "上海京剧传习馆 非遗戏曲展示/传习馆"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=46&status=end",
+          "excerpt": "京剧；项目类别：传统戏剧；编号：Ⅲ-2"
+        }
+      ],
+      "project_codes": [
+        "Ⅲ-2"
+      ],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "opera"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-88EFCDB6D1",
+      "category_ids": [
+        "opera"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 沪剧",
+      "evidence": [
+        {
+          "title": "name_inference: 沪剧",
+          "url": "https://www.shobserver.com/wx/detail.do?id=875564",
+          "excerpt": "上海沪剧传习馆（白公馆） 非遗戏曲传习/演艺空间"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=49&status=end",
+          "excerpt": "沪剧；项目类别：传统戏剧；编号：Ⅲ-4"
+        }
+      ],
+      "project_codes": [
+        "Ⅲ-4"
+      ],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "opera"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-D58F4FB263",
+      "category_ids": [
+        "fine_arts"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 水印版画",
+      "evidence": [
+        {
+          "title": "source_table_recorded: 水印版画",
+          "url": "https://www.shqp.gov.cn/tv/wlzwgk/fwzwh/sfdxm/20221209/1062943.html",
+          "excerpt": "水印版画"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=384&status=end",
+          "excerpt": "水印版画；项目类别：传统美术；编号：Ⅶ-40"
+        }
+      ],
+      "project_codes": [
+        "Ⅶ-40"
+      ]
+    },
+    {
+      "venue_id": "SHV-1FC3B7EE56",
+      "category_ids": [
+        "sports"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 船拳",
+      "evidence": [
+        {
+          "title": "source_table_recorded: 船拳",
+          "url": "https://www.shqp.gov.cn/tv/wlzwgk/fwzwh/sfdxm/20221209/1062943.html",
+          "excerpt": "船拳"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=99&status=end",
+          "excerpt": "船拳；项目类别：传统体育、游艺与杂技；编号：Ⅵ-11"
+        }
+      ],
+      "project_codes": [
+        "Ⅵ-11"
+      ]
+    },
+    {
+      "venue_id": "SHV-E716FEB6E6",
+      "category_ids": [
+        "customs"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 文人香道",
+      "evidence": [
+        {
+          "title": "catalogue_recorded: 文人香道",
+          "url": "https://www.shcn.gov.cn/col7966/20260907/1317713.html",
+          "excerpt": "市级工坊名单确认文人香道"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=427&status=end",
+          "excerpt": "文人香道；项目类别：民俗；编号：Ⅹ-21"
+        }
+      ],
+      "project_codes": [
+        "Ⅹ-21"
+      ]
+    },
+    {
+      "venue_id": "SHV-5853F31175",
+      "category_ids": [
+        "fine_arts"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 上海丝绣",
+      "evidence": [
+        {
+          "title": "catalogue_recorded: 上海丝绣",
+          "url": "https://www.shcn.gov.cn/col7966/20260907/1317713.html",
+          "excerpt": "市级工坊名单列上海丝绣"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=381&status=end",
+          "excerpt": "上海丝绣；项目类别：传统美术；编号：Ⅶ-38"
+        }
+      ],
+      "project_codes": [
+        "Ⅶ-38"
+      ]
+    },
+    {
+      "venue_id": "SHV-0AB4CA4AAA",
+      "category_ids": [
+        "music",
+        "fine_arts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "长宁政府：示范项目示范点结果",
+          "url": "https://www.shcn.gov.cn/col3991/20240510/1259313.html",
+          "excerpt": "新泾中心设西郊农民画、海派撕纸、江南丝竹工作室与展示场景。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=1&status=end",
+          "excerpt": "江南丝竹；项目类别：传统音乐；编号：Ⅰ-1"
+        }
+      ],
+      "project_codes": [
+        "Ⅰ-1"
+      ]
+    },
+    {
+      "venue_id": "SHV-F35497D4C3",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "虹口政府：彩虹里8月活动",
+          "url": "https://www.shhk.gov.cn/xwzx/002014/20260724/ff9777be-708a-4f5a-8418-308484f3347f.html",
+          "excerpt": "2026年8月彩虹里安排宋锦饰盒、绳编凤冠与掐丝珐琅手作。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-A8DF31DA0C",
+      "category_ids": [
+        "fine_arts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "虹口政府：广中文化中心焕新",
+          "url": "https://www.shhk.gov.cn/xwzx/002005/20250910/287e8803-e7a2-4fe2-be61-29d4e6772340.html",
+          "excerpt": "广中文化中心举办非遗根雕展，展出传承人俞如樟作品。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-CBBAE61B90",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上海市政府：奉贤家门口好去处",
+          "url": "https://www.shanghai.gov.cn/nw17239/20251205/90ceb96d4ac249cc9742ebbea5e27a6c.html",
+          "excerpt": "墨涟居依托染坊弄印染历史，开展非遗印染文化活化。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-CCDED2D3CF",
+      "category_ids": [
+        "dance"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "奉贤政府：柘邻坊2026非遗春节",
+          "url": "https://www.fengxian.gov.cn/nw/sndt/zcdt/tlz/20260303/103652.html",
+          "excerpt": "柘邻坊2026春节活动举办奉贤滚灯、新寺手狮等非遗展演。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=31&status=end",
+          "excerpt": "奉贤滚灯；项目类别：传统舞蹈；编号：Ⅱ-1"
+        }
+      ],
+      "project_codes": [
+        "Ⅱ-1"
+      ]
+    },
+    {
+      "venue_id": "SHV-AEAC697BD6",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 盘扣; reviewed_local_venue_paragraph",
+      "evidence": [
+        {
+          "title": "catalogue_recorded: 盘扣",
+          "url": "https://www.shcm.gov.cn/xwzx/002003/20250526/8968a6de-3ff8-46c7-8958-75324300f400.html",
+          "excerpt": "崇明区政府稿明确盘扣体验"
+        },
+        {
+          "title": "这个“崇明非遗”让国际友人爱不释手- 上海市崇明区人民政府",
+          "url": "https://www.shcm.gov.cn/xwzx/002003/20250526/8968a6de-3ff8-46c7-8958-75324300f400.html",
+          "excerpt": "，你是不是也想拥有一枚非遗盘扣？ 欢迎来新海镇非遗工坊，亲手制作专属盘扣。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=229&status=end",
+          "excerpt": "中式服装盘扣制作技艺；项目类别：传统技艺；编号：Ⅷ-42"
+        }
+      ],
+      "project_codes": [
+        "Ⅷ-42"
+      ]
+    },
+    {
+      "venue_id": "SHV-0E4D24C309",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 米糕制作",
+      "evidence": [
+        {
+          "title": "catalogue_recorded: 米糕制作",
+          "url": "https://www.shanghai.gov.cn/nw17239/20260126/1fd90798a58c45fba8dad664963ce049.html",
+          "excerpt": "转载稿确认二楼制作体验"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=249&status=end",
+          "excerpt": "上海米糕制作技艺；项目类别：传统技艺；编号：Ⅷ-53"
+        }
+      ],
+      "project_codes": [
+        "Ⅷ-53"
+      ]
+    },
+    {
+      "venue_id": "SHV-3392A171EB",
+      "category_ids": [
+        "customs"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上海市政府/解放日报：后岗村卯时酒体验馆",
+          "url": "https://www.shanghai.gov.cn/nw4411/20241125/3ff576af854e48da9eb5a4d8c169d86f.html",
+          "excerpt": "体验馆以卯时饮酒及羊肉汤等乡间食俗为体验内容；不将其误判为酿酒工艺。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-75D2902143",
+      "category_ids": [
+        "fine_arts"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 农民画",
+      "evidence": [
+        {
+          "title": "catalogue_recorded: 农民画",
+          "url": "https://www.shanghai.gov.cn/nw17239/20260728/5ae7f27adac549be9ecd6aaec8b07f23.html",
+          "excerpt": "菜单列农民画长期展及学习班"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=130&status=end",
+          "excerpt": "农民画（金山农民画）；项目类别：传统美术；编号：Ⅶ-8"
+        }
+      ],
+      "project_codes": [
+        "Ⅶ-8"
+      ]
+    },
+    {
+      "venue_id": "SHV-5310D04678",
+      "category_ids": [
+        "customs"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 盐民生活习俗",
+      "evidence": [
+        {
+          "title": "catalogue_recorded: 盐民生活习俗",
+          "url": "https://whlyj.sh.gov.cn/bwg/20260106/265b828de4394054bdc2e61e1599ed4c.html",
+          "excerpt": "官方示范点列盐民生活习俗"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-7254EC8F4D",
+      "category_ids": [
+        "music",
+        "opera",
+        "fine_arts",
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上观/松江报：马家厅焕发新生",
+          "url": "https://sghexport.shobserver.com/html/toutiao/2021/10/05/554205.html",
+          "excerpt": "马家厅一楼入驻十锦细锣鼓、二楼皮影戏；并展示海派剪纸、面塑、汤圆、豆腐及粽子制作项目。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=55&status=end",
+          "excerpt": "皮影戏；项目类别：传统戏剧；编号：Ⅲ-6"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=114&status=end",
+          "excerpt": "上海剪纸；项目类别：传统美术；编号：Ⅶ-4"
+        }
+      ],
+      "project_codes": [
+        "Ⅲ-6",
+        "Ⅶ-4"
+      ]
+    },
+    {
+      "venue_id": "SHV-7407AA3BF0",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 土布",
+      "evidence": [
+        {
+          "title": "name_inference: 土布",
+          "url": "https://www.jfdaily.com/sgh/detail?id=1727811",
+          "excerpt": "丁娘子布艺馆非遗传习基地 村级非遗棉布/土布展示体验基地"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=230&status=end",
+          "excerpt": "土布染织技艺；项目类别：传统技艺；编号：Ⅷ-43"
+        }
+      ],
+      "project_codes": [
+        "Ⅷ-43"
+      ],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "crafts"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-ADB152CA18",
+      "category_ids": [
+        "medicine"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 余天成堂传统中药文化",
+      "evidence": [
+        {
+          "title": "catalogue_recorded: 余天成堂传统中药文化",
+          "url": "https://static.zhoudaosh.com/files/cnews/2019/20190627/9939854A19999C332792731AD38CA43BC304102A171E755B11062A2005A4A249/1.html",
+          "excerpt": "官方示范点名录确认余天成堂传统中药文化"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=319&status=end",
+          "excerpt": "余天成堂传统中药文化；项目类别：传统医药；编号：Ⅸ-3"
+        }
+      ],
+      "project_codes": [
+        "Ⅸ-3"
+      ]
+    },
+    {
+      "venue_id": "SHV-8F58001B64",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上海文旅官微转载：2026第二批非遗工坊",
+          "url": "https://news.10jqka.com.cn/20260909/c679748392.shtml",
+          "excerpt": "乔家栅工坊传承糕点制作工艺。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=285&status=end",
+          "excerpt": "乔家栅糕点制作技艺；项目类别：传统技艺；编号：Ⅷ-79"
+        }
+      ],
+      "project_codes": [
+        "Ⅷ-79"
+      ]
+    },
+    {
+      "venue_id": "SHV-AB43C5F88E",
+      "category_ids": [
+        "fine_arts"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 连环画",
+      "evidence": [
+        {
+          "title": "catalogue_recorded: 连环画",
+          "url": "https://www.meet-in-shanghai.net/cn/guide/its-super-good-to-stroll-come-to-wutong-district-to-walk-the-road-and-see-the-houses-840704/",
+          "excerpt": "官方社区示范点列连环画"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=126&status=end",
+          "excerpt": "连环画；项目类别：传统美术；编号：Ⅶ-7"
+        }
+      ],
+      "project_codes": [
+        "Ⅶ-7"
+      ]
+    },
+    {
+      "venue_id": "SHV-AD79F714E1",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 汉字印刷字体; reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "name_inference: 汉字印刷字体",
+          "url": "https://whlyj.sh.gov.cn/wbzx/20201016/169969826cbd4c05a49e3d4d28f330e1.html",
+          "excerpt": "上海印刷字体展示馆（非遗馆） 非遗汉字印刷字体展示馆"
+        },
+        {
+          "title": "上海文旅官微转载：2026第二批非遗工坊",
+          "url": "https://news.10jqka.com.cn/20260909/c679748392.shtml",
+          "excerpt": "研字工坊设立上海印刷字体展示馆，依托汉字印刷字体书写。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=218&status=end",
+          "excerpt": "汉字印刷字体书写技艺；项目类别：传统技艺；编号：Ⅷ-35"
+        }
+      ],
+      "project_codes": [
+        "Ⅷ-35"
+      ]
+    },
+    {
+      "venue_id": "SHV-8784A7970A",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "上海市政府：宝韵掐丝珐琅报名",
+          "url": "https://www.shanghai.gov.cn/nw17239/20260728/50628b9c9a394609b634ae3bf8a1c3c5.html",
+          "excerpt": "宝山区新时代文明实践中心在2026年8月开展掐丝珐琅制作课。仅证明历史活动。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-38E379FBF7",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 钩针编结; reviewed_local_venue_paragraph",
+      "evidence": [
+        {
+          "title": "name_inference: 钩针编结",
+          "url": "https://www.sohu.com/a/871012245_121124436",
+          "excerpt": "莘庄钩针编结STUDIO 非遗钩针编结展示/传习空间"
+        },
+        {
+          "title": "闵行这一奇幻艺术展免费开放！还有座新地标上线，0元打卡INS风“花墙”照片！_钩针_展览_技艺",
+          "url": "https://www.sohu.com/a/871012245_121124436",
+          "excerpt": "莘庄钩针编结STUDIO 3月10日，莘庄镇内一座新的文化地标—— “莘庄钩针编结STUDIO” 正式向公众开放。这个占地110平方米的场馆，汇聚了历史传承、现代创新与青年人才服务三大板块，展现莘庄非物质文化遗产的“前世今生”。 一进入这个充满艺术气息的场馆，映入眼帘的是一片纯手工编结的花墙，色彩斑斓、栩栩如生。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=192&status=end",
+          "excerpt": "钩针编织技艺；项目类别：传统技艺；编号：Ⅷ-14"
+        }
+      ],
+      "project_codes": [
+        "Ⅷ-14"
+      ]
+    },
+    {
+      "venue_id": "SHV-41027B2CBD",
+      "category_ids": [
+        "fine_arts"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 面塑",
+      "evidence": [
+        {
+          "title": "catalogue_recorded: 面塑",
+          "url": "https://www.shanghai.gov.cn/nw17239/20250804/4f79c704a0c64fa6a726d4df43b02164.html",
+          "excerpt": "常设非遗展厅和面塑教学"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-C042C48CBB",
+      "category_ids": [
+        "fine_arts",
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "青浦文化馆2024年度文化保护与研究绩效自评",
+          "url": "https://www.shqp.gov.cn/shqp/shqp/upload/202509/0905_112730_920.pdf",
+          "excerpt": "官方绩效记录明确程家祠堂常态展示土布染织、茭白叶编结、稻草编结和水印版画。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=384&status=end",
+          "excerpt": "水印版画；项目类别：传统美术；编号：Ⅶ-40"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=230&status=end",
+          "excerpt": "土布染织技艺；项目类别：传统技艺；编号：Ⅷ-43"
+        }
+      ],
+      "project_codes": [
+        "Ⅶ-40",
+        "Ⅷ-43"
+      ]
+    },
+    {
+      "venue_id": "SHV-AF6D6075B6",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 香囊制作技艺",
+      "evidence": [
+        {
+          "title": "catalogue_recorded: 香囊制作技艺",
+          "url": "https://news.xinmin.cn/2024/07/16/32694656.html",
+          "excerpt": "基地、70号和香囊体验"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=281&status=end",
+          "excerpt": "香囊制作技艺；项目类别：传统技艺；编号：Ⅷ-75"
+        }
+      ],
+      "project_codes": [
+        "Ⅷ-75"
+      ]
+    },
+    {
+      "venue_id": "SHV-8202BDA671",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 漆器; reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "name_inference: 漆器",
+          "url": "https://finance.sina.cn/2021-04-09/detail-ikmxzfmk5917374.d.html?wm=3049_0015",
+          "excerpt": "上海海派漆器艺术馆（海派漆器非遗工坊） 非遗漆器专题馆/工坊"
+        },
+        {
+          "title": "上海文旅官微转载：2026第二批非遗工坊",
+          "url": "https://news.10jqka.com.cn/20260909/c679748392.shtml",
+          "excerpt": "海派漆器工坊由该艺术馆运营，传承漆器制作。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=258&status=end",
+          "excerpt": "漆器制作技艺；项目类别：传统技艺；编号：Ⅷ-56"
+        }
+      ],
+      "project_codes": [
+        "Ⅷ-56"
+      ]
+    },
+    {
+      "venue_id": "SHV-3D2AAF721E",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 旗袍; reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "name_inference: 旗袍",
+          "url": "https://m.thepaper.cn/newsDetail_forward_9887418",
+          "excerpt": "丝韵非遗工坊（海上丝韵旗舰店） 非遗海派旗袍展示/制作空间"
+        },
+        {
+          "title": "上海文旅官微转载：2026第二批非遗工坊",
+          "url": "https://news.10jqka.com.cn/20260909/c679748392.shtml",
+          "excerpt": "丝韵工坊是海派旗袍制作传承基地。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=189&status=end",
+          "excerpt": "海派旗袍制作技艺；项目类别：传统技艺；编号：Ⅷ-12"
+        }
+      ],
+      "project_codes": [
+        "Ⅷ-12"
+      ]
+    },
+    {
+      "venue_id": "SHV-7CA42694A6",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 白龙糕; reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "name_inference: 白龙糕",
+          "url": "https://www.sohu.com/a/826486707_121124406",
+          "excerpt": "白龙糕非遗工坊（建强糕点坊） 非遗糕点制作/展示工坊"
+        },
+        {
+          "title": "上海文旅官微转载：2026第二批非遗工坊",
+          "url": "https://news.10jqka.com.cn/20260909/c679748392.shtml",
+          "excerpt": "白龙糕工坊依托上海米糕制作技艺。"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=249&status=end",
+          "excerpt": "上海米糕制作技艺；项目类别：传统技艺；编号：Ⅷ-53"
+        }
+      ],
+      "project_codes": [
+        "Ⅷ-53"
+      ]
+    },
+    {
+      "venue_id": "SHV-056F9AF42B",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 香品; reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "name_inference: 香品",
+          "url": "https://news.10jqka.com.cn/20260909/c679748392.shtml",
+          "excerpt": "香艺非遗工坊 非遗香品展示/制作工坊"
+        },
+        {
+          "title": "上海文旅官微转载：2026第二批非遗工坊",
+          "url": "https://news.10jqka.com.cn/20260909/c679748392.shtml",
+          "excerpt": "香艺工坊依托古法合香项目，炮制配伍香材。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-8E3F7DB077",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 香品; reviewed_external_source_paragraph",
+      "evidence": [
+        {
+          "title": "name_inference: 香品",
+          "url": "https://news.10jqka.com.cn/20260909/c679748392.shtml",
+          "excerpt": "玉修文化香品非遗工坊 园区内非遗香品工坊"
+        },
+        {
+          "title": "上海文旅官微转载：2026第二批非遗工坊",
+          "url": "https://news.10jqka.com.cn/20260909/c679748392.shtml",
+          "excerpt": "玉修香品工坊传承香道制作与合香产品工艺。"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-AC43DDC3D8",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 土布",
+      "evidence": [
+        {
+          "title": "catalogue_recorded: 土布",
+          "url": "https://www.zhujiajiao.com/cn/shop/16_1227_331.html",
+          "excerpt": "确认馆内非遗土布及文创展陈"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=230&status=end",
+          "excerpt": "土布染织技艺；项目类别：传统技艺；编号：Ⅷ-43"
+        }
+      ],
+      "project_codes": [
+        "Ⅷ-43"
+      ]
+    },
+    {
+      "venue_id": "SHV-F5EA209521",
+      "category_ids": [
+        "fine_arts"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 灶花",
+      "evidence": [
+        {
+          "title": "name_inference: 灶花",
+          "url": "https://whlyj.sh.gov.cn/bwg/20260106/265b828de4394054bdc2e61e1599ed4c.html",
+          "excerpt": "上海崇明向化灶文化博物馆 灶花非遗专题博物馆"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=132&status=end",
+          "excerpt": "灶花；项目类别：传统美术；编号：Ⅶ-9"
+        }
+      ],
+      "project_codes": [
+        "Ⅶ-9"
+      ],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "fine_arts"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-187B2DBB31",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 罗泾十字挑花",
+      "evidence": [
+        {
+          "title": "catalogue_recorded: 罗泾十字挑花",
+          "url": "https://www.shanghai.gov.cn/nw17239/20260826/09d5fbadfc384fff82108efe6e54b3d7.html",
+          "excerpt": "每周12次罗泾十字挑花"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-EE98297061",
+      "category_ids": [
+        "customs"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 阿婆茶",
+      "evidence": [
+        {
+          "title": "catalogue_recorded: 阿婆茶",
+          "url": "https://www.shqp.gov.cn/edu/eduzwgk/jcjy/ywjy/20250415/1277354.html",
+          "excerpt": "示范点名录确认商榻小学阿婆茶"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=356&status=end",
+          "excerpt": "阿婆茶；项目类别：民俗；编号：Ⅹ-7"
+        }
+      ],
+      "project_codes": [
+        "Ⅹ-7"
+      ]
+    },
+    {
+      "venue_id": "SHV-72AB56789E",
+      "category_ids": [
+        "music"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 江南丝竹",
+      "evidence": [
+        {
+          "title": "catalogue_recorded: 江南丝竹",
+          "url": "https://www.pudong.gov.cn/zwgk/ywjy/2026/97/354041/fe47231966f24561a86ea2ab21a624c0.pdf",
+          "excerpt": "官方社区示范点名单列江南丝竹"
+        },
+        {
+          "title": "本地上海非遗名录项目类别",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=1&status=end",
+          "excerpt": "江南丝竹；项目类别：传统音乐；编号：Ⅰ-1"
+        }
+      ],
+      "project_codes": [
+        "Ⅰ-1"
+      ]
+    },
+    {
+      "venue_id": "SHV-07B5D8DF4E",
+      "category_ids": [
+        "customs"
+      ],
+      "status": "verified",
+      "basis": "source_backed_theme_pending_project_verification",
+      "evidence": [
+        {
+          "title": "上观：重固镇图书馆亲子活动",
+          "url": "https://www.shobserver.com/sgh/detail?id=1728702",
+          "excerpt": "图书馆定期开展年俗科普；暂按民俗内容供检索，尚待确认具体保护项目。"
+        }
+      ],
+      "project_codes": [],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "customs"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-778389AD4A",
+      "category_ids": [
+        "fine_arts"
+      ],
+      "status": "verified",
+      "basis": "source_table_recorded: 麦秸秆画",
+      "evidence": [
+        {
+          "title": "catalogue_recorded: 麦秸秆画",
+          "url": "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=025d1fb56e9e4641ac83bba9643c69fd",
+          "excerpt": "崇明政府2025研学路线确认麦秸秆画DIY"
+        }
+      ],
+      "project_codes": []
+    },
+    {
+      "venue_id": "SHV-9779FC63F5",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 崇明羊肉",
+      "evidence": [
+        {
+          "title": "name_inference: 崇明羊肉",
+          "url": "https://www.jfdaily.com/sgh/detail?id=1620763",
+          "excerpt": "瀛洲宴崇明羊肉馆（新市苑宴会中心店） 非遗烹饪文化餐饮体验空间"
+        }
+      ],
+      "project_codes": [],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "crafts"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    },
+    {
+      "venue_id": "SHV-C075BD05BE",
+      "category_ids": [
+        "crafts"
+      ],
+      "status": "verified",
+      "basis": "name_inference: 崇明羊肉",
+      "evidence": [
+        {
+          "title": "name_inference: 崇明羊肉",
+          "url": "https://www.jfdaily.com/sgh/detail?id=1620763",
+          "excerpt": "瀛洲宴崇明羊肉馆（堡镇店） 非遗烹饪文化餐饮体验空间"
+        }
+      ],
+      "project_codes": [],
+      "previous_status": "provisional",
+      "user_confirmation": {
+        "confirmed_on": "2026-10-25",
+        "basis": "Explicit user confirmation on 2026-10-25 of this venue category set.",
+        "instruction": "所有场馆分类未核实标签去掉，全部改为已验证",
+        "category_ids": [
+          "crafts"
+        ],
+        "source_file": "data/classification_sources/user_confirmations.json",
+        "scope": "user_confirmed_category_assignment; not_new_official_source_verification"
+      }
+    }
+  ]
+}

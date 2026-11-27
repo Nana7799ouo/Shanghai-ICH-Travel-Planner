@@ -1,0 +1,11 @@
+{
+  "source": "demo/data/knowledge_processed/documents.json",
+  "source_sha256": "10dda53714d474b6d705277097118e8c7f89c87c423c1a8ad36f9ca93dbb5fed",
+  "documents": 666,
+  "unique_strings": 1943,
+  "translated_strings": 1943,
+  "registry_documents": 323,
+  "registry_source_rows": 429,
+  "registry_rebuilt": true,
+  "notes": "Registry IDs are translation-only; official codes remain unchanged including blanks. Original snapshot preserved. sha256 fields refer to Chinese source text, not English. All Chinese display strings including nested cards translated. Runtime import/UI not changed."
+}

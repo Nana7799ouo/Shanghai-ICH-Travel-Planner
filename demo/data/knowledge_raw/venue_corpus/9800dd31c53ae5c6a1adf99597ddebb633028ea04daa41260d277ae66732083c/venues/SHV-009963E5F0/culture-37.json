@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-009963E5F0-f7e9e3f7ec",
+    "venue_id": "SHV-009963E5F0",
+    "project_id": "",
+    "title": "丁蹄非遗文化展示馆：文化背景资料",
+    "url": "https://www.sohu.com/a/1006871985_121124406",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.022938+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "枫泾丁蹄始创于清咸丰二年（1852年），为“枫泾四宝”之一，2007年列入上海市非物质文化遗产名录。\n页面记载展馆修缮时保留传统灶头、复古配件等陈设，还原丁蹄传统制作老场景，供人观摩技艺。",
+    "sha256": "b1aa33e2938d6ddf30e5c36a65ec4c3dc62b43b9c76aa2f7ec2d0fddc99de67f",
+    "source_sha256": "c6760dccfda7b89401961a988c942dd80c8e49c5fb0742b5e2dce094d34777d3",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 37,
+      "original_url": "https://www.sohu.com/a/1006871985_121124406",
+      "content_url": "https://www.sohu.com/a/1006871985_121124406",
+      "original_title": "【非遗展馆学子行】春日上新：枫泾丁蹄非遗展示馆更新抢先看！_美食_文化_传统",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "枫泾丁蹄始创于清咸丰二年（1852年），为“枫泾四宝”之一，2007年被列入上海市非物质文化遗产名录",
+        "传统灶头、复古配件等标志性陈设均得到妥善留存，生动还原了丁蹄传统制作老场景，让游客近距离观摩非遗技艺的匠心传承"
+      ],
+      "identity_evidence": "丁蹄非遗展示馆以枫泾百年非遗美食“丁蹄”为核心，深度融合非遗传承与人文体验"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-009963E5F0-f7e9e3f7ec",
+    "venue_id": "SHV-009963E5F0",
+    "project_id": "",
+    "title": "Cultural background: 丁蹄非遗文化展示馆",
+    "url": "https://www.sohu.com/a/1006871985_121124406",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.022938+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "Fengjing Dingti was first created in the second year of the Qing Xianfeng reign (1852), is one of the 'Four Treasures of Fengjing,' and was listed as Shanghai intangible cultural heritage in 2007.\nThe page records that during renovation the venue retained traditional stoves and vintage fittings, re-creating the old Dingti-making scene for visitors to observe the craft.",
+    "sha256": "b1aa33e2938d6ddf30e5c36a65ec4c3dc62b43b9c76aa2f7ec2d0fddc99de67f",
+    "source_sha256": "c6760dccfda7b89401961a988c942dd80c8e49c5fb0742b5e2dce094d34777d3",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 37,
+      "original_url": "https://www.sohu.com/a/1006871985_121124406",
+      "content_url": "https://www.sohu.com/a/1006871985_121124406",
+      "original_title": "【非遗展馆学子行】春日上新：枫泾丁蹄非遗展示馆更新抢先看！_美食_文化_传统",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "枫泾丁蹄始创于清咸丰二年（1852年），为“枫泾四宝”之一，2007年被列入上海市非物质文化遗产名录",
+        "传统灶头、复古配件等标志性陈设均得到妥善留存，生动还原了丁蹄传统制作老场景，让游客近距离观摩非遗技艺的匠心传承"
+      ],
+      "identity_evidence": "丁蹄非遗展示馆以枫泾百年非遗美食“丁蹄”为核心，深度融合非遗传承与人文体验"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "枫泾丁蹄始创于清咸丰二年（1852年），为“枫泾四宝”之一，2007年列入上海市非物质文化遗产名录。",
+      "en": "Fengjing Dingti was first created in the second year of the Qing Xianfeng reign (1852), is one of the 'Four Treasures of Fengjing,' and was listed as Shanghai intangible cultural heritage in 2007.",
+      "support": "枫泾丁蹄始创于清咸丰二年（1852年），为“枫泾四宝”之一，2007年被列入上海市非物质文化遗产名录"
+    },
+    {
+      "zh": "页面记载展馆修缮时保留传统灶头、复古配件等陈设，还原丁蹄传统制作老场景，供人观摩技艺。",
+      "en": "The page records that during renovation the venue retained traditional stoves and vintage fittings, re-creating the old Dingti-making scene for visitors to observe the craft.",
+      "support": "传统灶头、复古配件等标志性陈设均得到妥善留存，生动还原了丁蹄传统制作老场景，让游客近距离观摩非遗技艺的匠心传承"
+    }
+  ]
+}

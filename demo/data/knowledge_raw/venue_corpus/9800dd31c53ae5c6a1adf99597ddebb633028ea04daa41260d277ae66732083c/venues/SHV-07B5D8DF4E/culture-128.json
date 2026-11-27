@@ -1,0 +1,70 @@
+{
+  "document": {
+    "id": "VCORP-SHV-07B5D8DF4E-f58f9ee92b",
+    "venue_id": "SHV-07B5D8DF4E",
+    "project_id": "",
+    "title": "重固镇图书馆儿童友好阅读新空间（非遗体验点）：文化背景资料",
+    "url": "https://m.thepaper.cn/newsDetail_forward_30354645",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.193067+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面记载，重固新图书馆二楼设有文史陈列馆，展示重固镇丰富的历史文化遗产。",
+    "sha256": "488dd29d6f6fb823b36d98ff59679243998290f4e187c0e52e3d4fe839caa213",
+    "source_sha256": "7e776ff167b3ef22ec01552e9fedbeca2cbceccdd144d58af59305b462bc7848",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 128,
+      "original_url": "https://m.thepaper.cn/newsDetail_forward_30354645",
+      "content_url": "https://m.thepaper.cn/newsDetail_forward_30354645",
+      "original_title": "1500平方米公共文化服务空间！颜值爆表的重固新图书馆试运营啦~_澎湃号·政务_澎湃新闻-The Paper",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "二楼设有文史陈列馆、红色书屋和儿童阅览室。文史陈列馆展示重固镇丰富的历史文化遗产"
+      ],
+      "identity_evidence": "颜值爆表的重固新图书馆试运营啦~"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-07B5D8DF4E-f58f9ee92b",
+    "venue_id": "SHV-07B5D8DF4E",
+    "project_id": "",
+    "title": "Cultural background: 重固镇图书馆儿童友好阅读新空间（非遗体验点）",
+    "url": "https://m.thepaper.cn/newsDetail_forward_30354645",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.193067+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page reports that the new Chonggu Library has a second-floor history and culture exhibition hall presenting Chonggu Town’s rich historical heritage.",
+    "sha256": "488dd29d6f6fb823b36d98ff59679243998290f4e187c0e52e3d4fe839caa213",
+    "source_sha256": "7e776ff167b3ef22ec01552e9fedbeca2cbceccdd144d58af59305b462bc7848",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 128,
+      "original_url": "https://m.thepaper.cn/newsDetail_forward_30354645",
+      "content_url": "https://m.thepaper.cn/newsDetail_forward_30354645",
+      "original_title": "1500平方米公共文化服务空间！颜值爆表的重固新图书馆试运营啦~_澎湃号·政务_澎湃新闻-The Paper",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "二楼设有文史陈列馆、红色书屋和儿童阅览室。文史陈列馆展示重固镇丰富的历史文化遗产"
+      ],
+      "identity_evidence": "颜值爆表的重固新图书馆试运营啦~"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面记载，重固新图书馆二楼设有文史陈列馆，展示重固镇丰富的历史文化遗产。",
+      "en": "The page reports that the new Chonggu Library has a second-floor history and culture exhibition hall presenting Chonggu Town’s rich historical heritage.",
+      "support": "二楼设有文史陈列馆、红色书屋和儿童阅览室。文史陈列馆展示重固镇丰富的历史文化遗产"
+    }
+  ]
+}

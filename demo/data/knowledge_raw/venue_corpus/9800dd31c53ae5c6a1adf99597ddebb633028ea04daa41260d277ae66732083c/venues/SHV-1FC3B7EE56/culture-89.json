@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-1FC3B7EE56-6773298a2f",
+    "venue_id": "SHV-1FC3B7EE56",
+    "project_id": "",
+    "title": "华新镇嵩山村（非遗传承点）：文化背景资料",
+    "url": "https://www.163.com/dy/article/HTCNF063053494QU.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.121175+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面记载，村内思古桥始建于清康熙十六年（1677年），1951年重修，并曾是抗战时期青东抗日领袖顾复生伏击日军之处。\n网页曾报道，嵩山村沪剧戏迷之家的文艺爱好者齐聚，表演《办喜事》《大雷雨》等经典剧目。",
+    "sha256": "b9377d5391ab17d00fb4a6ffaea3fd3fee2f9da943d6b62b6e5ccaf4ab5240f1",
+    "source_sha256": "40d65d3f8639a542e1c186c2fbe02ebedbbc5062d9e7547007af0ae112ebb988",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 89,
+      "original_url": "https://www.163.com/dy/article/HTCNF063053494QU.html",
+      "content_url": "https://www.163.com/dy/article/HTCNF063053494QU.html",
+      "original_title": "一桥忆历史，一塘寄未来！来这个村，感受时光交织的独特魅力～|青浦|古桥|华新|嵩山村|美丽乡村|非物质文化遗产_网易订阅",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "思古桥，又称思归桥，始建于清康熙十六年（1677年），1951年重新修葺，是一座有着340年历史的古桥，也是抗战时期青东地区抗日领袖顾复生伏击日本侵略军的地方",
+        "还未走进沪剧戏迷之家，便能听到袅袅余音，更能想象里面一片欢声笑语的场景。文艺爱好者们齐聚一堂，表演了《办喜事》《大雷雨》等经典剧目"
+      ],
+      "identity_evidence": "嵩山村位于青浦区华新镇东南"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-1FC3B7EE56-6773298a2f",
+    "venue_id": "SHV-1FC3B7EE56",
+    "project_id": "",
+    "title": "Cultural background: 华新镇嵩山村（非遗传承点）",
+    "url": "https://www.163.com/dy/article/HTCNF063053494QU.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.121175+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that the village’s Sigu Bridge was first built in 1677, rebuilt in 1951, and was a site where Qingdong anti-Japanese leader Gu Fusheng ambushed Japanese troops.\nThe page reported that arts enthusiasts at Songshan Village’s Hu Opera fan house gathered and performed classics such as Ban Xishi and Da Leiyu.",
+    "sha256": "b9377d5391ab17d00fb4a6ffaea3fd3fee2f9da943d6b62b6e5ccaf4ab5240f1",
+    "source_sha256": "40d65d3f8639a542e1c186c2fbe02ebedbbc5062d9e7547007af0ae112ebb988",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 89,
+      "original_url": "https://www.163.com/dy/article/HTCNF063053494QU.html",
+      "content_url": "https://www.163.com/dy/article/HTCNF063053494QU.html",
+      "original_title": "一桥忆历史，一塘寄未来！来这个村，感受时光交织的独特魅力～|青浦|古桥|华新|嵩山村|美丽乡村|非物质文化遗产_网易订阅",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "思古桥，又称思归桥，始建于清康熙十六年（1677年），1951年重新修葺，是一座有着340年历史的古桥，也是抗战时期青东地区抗日领袖顾复生伏击日本侵略军的地方",
+        "还未走进沪剧戏迷之家，便能听到袅袅余音，更能想象里面一片欢声笑语的场景。文艺爱好者们齐聚一堂，表演了《办喜事》《大雷雨》等经典剧目"
+      ],
+      "identity_evidence": "嵩山村位于青浦区华新镇东南"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面记载，村内思古桥始建于清康熙十六年（1677年），1951年重修，并曾是抗战时期青东抗日领袖顾复生伏击日军之处。",
+      "en": "The page records that the village’s Sigu Bridge was first built in 1677, rebuilt in 1951, and was a site where Qingdong anti-Japanese leader Gu Fusheng ambushed Japanese troops.",
+      "support": "思古桥，又称思归桥，始建于清康熙十六年（1677年），1951年重新修葺，是一座有着340年历史的古桥，也是抗战时期青东地区抗日领袖顾复生伏击日本侵略军的地方"
+    },
+    {
+      "zh": "网页曾报道，嵩山村沪剧戏迷之家的文艺爱好者齐聚，表演《办喜事》《大雷雨》等经典剧目。",
+      "en": "The page reported that arts enthusiasts at Songshan Village’s Hu Opera fan house gathered and performed classics such as Ban Xishi and Da Leiyu.",
+      "support": "还未走进沪剧戏迷之家，便能听到袅袅余音，更能想象里面一片欢声笑语的场景。文艺爱好者们齐聚一堂，表演了《办喜事》《大雷雨》等经典剧目"
+    }
+  ]
+}

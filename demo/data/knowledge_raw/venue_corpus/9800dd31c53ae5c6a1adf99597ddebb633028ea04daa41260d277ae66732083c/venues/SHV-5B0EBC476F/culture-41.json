@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-5B0EBC476F-446d5c2fd5",
+    "venue_id": "SHV-5B0EBC476F",
+    "project_id": "",
+    "title": "上海陶瓷科技艺术馆：文化背景资料",
+    "url": "https://whlyj.sh.gov.cn/gqfc/20240724/b6ea92c8379a453da708bb4a4cbe17e7.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.032004+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面记载，焕新后的上海陶瓷科技艺术馆设有12个陶瓷展示区，其中包括“陶瓷72道工序立体实景”。\n页面记载，馆内一楼陈列中国工艺美术大师和中国陶瓷艺术大师的作品，包括荷花题材作品及为进博会、花博会创作的作品。",
+    "sha256": "79ef7c29dbf79d9d61fbd31fc3408b742288c62300855b01e2d6d5e538d3cc15",
+    "source_sha256": "1f57892240d97b70438f09faaab6bb3b679a031e2f42976a37ba6560391c8f8e",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 41,
+      "original_url": "https://whlyj.sh.gov.cn/gqfc/20240724/b6ea92c8379a453da708bb4a4cbe17e7.html",
+      "content_url": "https://whlyj.sh.gov.cn/gqfc/20240724/b6ea92c8379a453da708bb4a4cbe17e7.html",
+      "original_title": "宝山这座艺术馆焕新升级，等你来探索_各区风采_上海市文化和旅游局",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "新馆包含和合蝶变、陶醉中国、陶瓷72道工序立体实景等12个陶瓷展示区",
+        "我们一楼陈列了中国工艺美术大师和中国陶瓷艺术大师的作品，包括一系列荷花题材的展示，也有为进博会、花博会创造的作品"
+      ],
+      "identity_evidence": "位于宝山区的上海陶瓷科技艺术馆近日完成装修改造"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-5B0EBC476F-446d5c2fd5",
+    "venue_id": "SHV-5B0EBC476F",
+    "project_id": "",
+    "title": "Cultural background: 上海陶瓷科技艺术馆",
+    "url": "https://whlyj.sh.gov.cn/gqfc/20240724/b6ea92c8379a453da708bb4a4cbe17e7.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.032004+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that the renovated Shanghai Ceramic Science and Technology Art Museum has 12 ceramic display areas, including a three-dimensional scene of the 72 ceramic production steps.\nThe page records that the first floor displays works by Chinese arts and crafts masters and ceramic art masters, including lotus-themed pieces and works created for the Import Expo and Flower Expo.",
+    "sha256": "79ef7c29dbf79d9d61fbd31fc3408b742288c62300855b01e2d6d5e538d3cc15",
+    "source_sha256": "1f57892240d97b70438f09faaab6bb3b679a031e2f42976a37ba6560391c8f8e",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 41,
+      "original_url": "https://whlyj.sh.gov.cn/gqfc/20240724/b6ea92c8379a453da708bb4a4cbe17e7.html",
+      "content_url": "https://whlyj.sh.gov.cn/gqfc/20240724/b6ea92c8379a453da708bb4a4cbe17e7.html",
+      "original_title": "宝山这座艺术馆焕新升级，等你来探索_各区风采_上海市文化和旅游局",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "新馆包含和合蝶变、陶醉中国、陶瓷72道工序立体实景等12个陶瓷展示区",
+        "我们一楼陈列了中国工艺美术大师和中国陶瓷艺术大师的作品，包括一系列荷花题材的展示，也有为进博会、花博会创造的作品"
+      ],
+      "identity_evidence": "位于宝山区的上海陶瓷科技艺术馆近日完成装修改造"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面记载，焕新后的上海陶瓷科技艺术馆设有12个陶瓷展示区，其中包括“陶瓷72道工序立体实景”。",
+      "en": "The page records that the renovated Shanghai Ceramic Science and Technology Art Museum has 12 ceramic display areas, including a three-dimensional scene of the 72 ceramic production steps.",
+      "support": "新馆包含和合蝶变、陶醉中国、陶瓷72道工序立体实景等12个陶瓷展示区"
+    },
+    {
+      "zh": "页面记载，馆内一楼陈列中国工艺美术大师和中国陶瓷艺术大师的作品，包括荷花题材作品及为进博会、花博会创作的作品。",
+      "en": "The page records that the first floor displays works by Chinese arts and crafts masters and ceramic art masters, including lotus-themed pieces and works created for the Import Expo and Flower Expo.",
+      "support": "我们一楼陈列了中国工艺美术大师和中国陶瓷艺术大师的作品，包括一系列荷花题材的展示，也有为进博会、花博会创造的作品"
+    }
+  ]
+}

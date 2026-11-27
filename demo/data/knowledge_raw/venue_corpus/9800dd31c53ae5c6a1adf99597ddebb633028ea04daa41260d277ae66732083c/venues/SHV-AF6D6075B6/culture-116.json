@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-AF6D6075B6-5a31df5ce0",
+    "venue_id": "SHV-AF6D6075B6",
+    "project_id": "",
+    "title": "荣庆堂中医药文化基地暨香囊制作技艺传承基地：文化背景资料",
+    "url": "https://www.sohu.com/a/725623890_121117452",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.167054+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "2015年，荣庆堂的中药香囊制作技艺被列入上海市非物质文化遗产，页面以此记录其技艺传承。\n荣庆堂香囊以中国传统医学理论为核心，运用五行学说并采用纯中药配方制作，形成别具一格的香包。",
+    "sha256": "7b85bdf87e9127af7b527bfc71ef3aad91e8f05715f017121d232698a282101e",
+    "source_sha256": "a6e1320f1ac607115ef035136a49998b912a4e7df1ad41ac0a2b39607298603f",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 116,
+      "original_url": "https://www.sohu.com/a/725623890_121117452",
+      "content_url": "https://www.sohu.com/a/725623890_121117452",
+      "original_title": "一只香囊的传承与创新之路_荣庆_技艺_上海",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2015年，荣庆堂中药香囊制作技艺入选上海市非物质文化遗产。",
+        "而流传于上海杨浦地区的荣庆堂香包更别具一格，以中国传统医学理论为核心、运用五行学说、采用纯中药配方制作而成"
+      ],
+      "identity_evidence": "它，来自杨浦区的上海荣庆堂实业发展有限公司（以下简称荣庆堂）。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-AF6D6075B6-5a31df5ce0",
+    "venue_id": "SHV-AF6D6075B6",
+    "project_id": "",
+    "title": "Cultural background: 荣庆堂中医药文化基地暨香囊制作技艺传承基地",
+    "url": "https://www.sohu.com/a/725623890_121117452",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.167054+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "In 2015, Rongqingtang's herbal sachet-making technique was listed as Shanghai intangible cultural heritage, as recorded by the page.\nRongqingtang sachets are made according to traditional Chinese medical theory, the five-elements doctrine and pure herbal formulas, giving them a distinctive style of sachet.",
+    "sha256": "7b85bdf87e9127af7b527bfc71ef3aad91e8f05715f017121d232698a282101e",
+    "source_sha256": "a6e1320f1ac607115ef035136a49998b912a4e7df1ad41ac0a2b39607298603f",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 116,
+      "original_url": "https://www.sohu.com/a/725623890_121117452",
+      "content_url": "https://www.sohu.com/a/725623890_121117452",
+      "original_title": "一只香囊的传承与创新之路_荣庆_技艺_上海",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2015年，荣庆堂中药香囊制作技艺入选上海市非物质文化遗产。",
+        "而流传于上海杨浦地区的荣庆堂香包更别具一格，以中国传统医学理论为核心、运用五行学说、采用纯中药配方制作而成"
+      ],
+      "identity_evidence": "它，来自杨浦区的上海荣庆堂实业发展有限公司（以下简称荣庆堂）。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "2015年，荣庆堂的中药香囊制作技艺被列入上海市非物质文化遗产，页面以此记录其技艺传承。",
+      "en": "In 2015, Rongqingtang's herbal sachet-making technique was listed as Shanghai intangible cultural heritage, as recorded by the page.",
+      "support": "2015年，荣庆堂中药香囊制作技艺入选上海市非物质文化遗产。"
+    },
+    {
+      "zh": "荣庆堂香囊以中国传统医学理论为核心，运用五行学说并采用纯中药配方制作，形成别具一格的香包。",
+      "en": "Rongqingtang sachets are made according to traditional Chinese medical theory, the five-elements doctrine and pure herbal formulas, giving them a distinctive style of sachet.",
+      "support": "而流传于上海杨浦地区的荣庆堂香包更别具一格，以中国传统医学理论为核心、运用五行学说、采用纯中药配方制作而成"
+    }
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "schema_version": "plan-v1",
+  "sop_id": "A",
+  "version": 2,
+  "title": "海派漆器与青浦非遗文化阅读线｜酒店周边非遗旅行策划书",
+  "status": "submitted",
+  "sections": {
+    "summary": {
+      "theme": "海派漆器与青浦非遗文化阅读线",
+      "fit_reason": "结合带小孩与老人同行的兴趣，选两处有明确非遗项目与场馆证据的文化点；以海派漆器工序和青浦非遗展示资料为阅读主线，安排短时文化阅读与提问。",
+      "conditions": [
+        "当前为待核实草案，文化事实语义审查尚未完成。",
+        "资料阅读与思考为程序建议；不承诺课程、演出或现场材料。"
+      ]
+    },
+    "trip_conditions": {
+      "date": null,
+      "start_time": null,
+      "end_anchor": "hotel",
+      "participants": 3,
+      "time_budget": 240,
+      "travel_mode": "public_transit",
+      "hotel_id": "XRH000035",
+      "check_in": "2026-11-04",
+      "check_out": "2026-11-06",
+      "budget_cny": null
+    },
+    "timeline": [
+      {
+        "step": 1,
+        "type": "travel",
+        "label": "交通待路网核实",
+        "from_id": "XRH000035",
+        "to_id": "SHV-8202BDA671",
+        "start_offset_minutes": 0,
+        "duration_minutes": null,
+        "duration_status": "unknown",
+        "duration_range_minutes": null,
+        "basis_ids": []
+      },
+      {
+        "step": 2,
+        "type": "visit",
+        "label": "上海海派漆器艺术馆（海派漆器非遗工坊）资料阅读与思考（可调整建议）",
+        "from_id": "SHV-8202BDA671",
+        "to_id": "SHV-8202BDA671",
+        "start_offset_minutes": null,
+        "duration_minutes": 72,
+        "duration_status": "suggested",
+        "duration_range_minutes": null,
+        "basis_ids": [
+          "WEB-87998E7963558D3D6518",
+          "PROJECT-258-FOR-SHV-8202BDA671"
+        ]
+      },
+      {
+        "step": 3,
+        "type": "travel",
+        "label": "交通待路网核实",
+        "from_id": "SHV-8202BDA671",
+        "to_id": "SHV-C042C48CBB",
+        "start_offset_minutes": null,
+        "duration_minutes": null,
+        "duration_status": "unknown",
+        "duration_range_minutes": null,
+        "basis_ids": []
+      },
+      {
+        "step": 4,
+        "type": "visit",
+        "label": "程家祠堂（蟠龙天地非遗展陈空间）资料阅读与思考（可调整建议）",
+        "from_id": "SHV-C042C48CBB",
+        "to_id": "SHV-C042C48CBB",
+        "start_offset_minutes": null,
+        "duration_minutes": 72,
+        "duration_status": "suggested",
+        "duration_range_minutes": null,
+        "basis_ids": [
+          "WEB-B1177762FFFD14E5384F"
+        ]
+      },
+      {
+        "step": 5,
+        "type": "buffer",
+        "label": "可调整缓冲",
+        "from_id": "SHV-C042C48CBB",
+        "to_id": "SHV-C042C48CBB",
+        "start_offset_minutes": null,
+        "duration_minutes": 48,
+        "duration_status": "suggested",
+        "duration_range_minutes": null,
+        "basis_ids": []
+      },
+      {
+        "step": 6,
+        "type": "return",
+        "label": "返酒店交通待核实",
+        "from_id": "SHV-C042C48CBB",
+        "to_id": "XRH000035",
+        "start_offset_minutes": null,
+        "duration_minutes": null,
+        "duration_status": "unknown",
+        "duration_range_minutes": null,
+        "basis_ids": []
+      }
+    ],
+    "stop_cards": [
+      {
+        "venue_id": "SHV-8202BDA671",
+        "name": "上海海派漆器艺术馆（海派漆器非遗工坊）",
+        "address": "华漕镇纪翟路1688号",
+        "cultural_intro": "上海海派漆器艺术馆运营的海派漆器非遗工坊位于闵行区纪翟路，依托市级非遗“漆器制作技艺”。漆器制作技艺古称髹饰，清末民初上海漆器业兴盛，逐渐形成海派漆器。",
+        "recommendation_reason": "亲子与长辈同行时，可借工坊及项目资料做文化阅读，围绕漆器工序与海派背景提问。",
+        "activities": [
+          {
+            "description": "阅读资料，记录疑问。",
+            "kind": "planning_suggestion",
+            "required_service": null,
+            "evidence_ids": [
+              "WEB-87998E7963558D3D6518",
+              "PROJECT-258-FOR-SHV-8202BDA671"
+            ]
+          }
+        ],
+        "learning_takeaway": "能说出海派漆器的一项背景，并记录一个待查问题。",
+        "claim_ids": [
+          "CLAIM-2-1"
+        ]
+      },
+      {
+        "venue_id": "SHV-C042C48CBB",
+        "name": "程家祠堂（蟠龙天地非遗展陈空间）",
+        "address": "徐泾镇蟠鼎路123弄8号蟠龙天地内",
+        "cultural_intro": "程家祠堂位于蟠龙天地内，公开报道称其曾集中展示青浦土布染织、稻草编结、青浦水印版画、茭白叶编结等非遗项目。",
+        "recommendation_reason": "亲子与长辈同行时，可围绕祠堂展陈报道与青浦非遗项目资料阅读，辨认项目名称并提问。",
+        "activities": [
+          {
+            "description": "阅读资料，记录疑问。",
+            "kind": "planning_suggestion",
+            "required_service": null,
+            "evidence_ids": [
+              "WEB-B1177762FFFD14E5384F"
+            ]
+          }
+        ],
+        "learning_takeaway": "能说出程家祠堂曾展示的非遗项目，并记录一个想查证的问题。",
+        "claim_ids": [
+          "CLAIM-2-2"
+        ]
+      }
+    ],
+    "costs": {
+      "items": [
+        {
+          "item_id": "HOTEL",
+          "item_type": "hotel",
+          "label": "酒店费用待查询/确认",
+          "amount": null,
+          "currency": null,
+          "unit": null,
+          "quantity": null,
+          "pricing_mode": "unknown",
+          "status": "unknown",
+          "evidence_ids": [],
+          "checked_at": null,
+          "assumptions": [],
+          "source_url": null,
+          "subtotal_cny": null
+        },
+        {
+          "item_id": "VENUE-SHV-8202BDA671",
+          "item_type": "venue",
+          "label": "上海海派漆器艺术馆（海派漆器非遗工坊）活动/入场费用待核实",
+          "amount": null,
+          "currency": null,
+          "unit": null,
+          "quantity": null,
+          "pricing_mode": "unknown",
+          "status": "unknown",
+          "evidence_ids": [],
+          "checked_at": null,
+          "assumptions": [],
+          "source_url": null,
+          "subtotal_cny": null
+        },
+        {
+          "item_id": "VENUE-SHV-C042C48CBB",
+          "item_type": "venue",
+          "label": "程家祠堂（蟠龙天地非遗展陈空间）活动/入场费用待核实",
+          "amount": null,
+          "currency": null,
+          "unit": null,
+          "quantity": null,
+          "pricing_mode": "unknown",
+          "status": "unknown",
+          "evidence_ids": [],
+          "checked_at": null,
+          "assumptions": [],
+          "source_url": null,
+          "subtotal_cny": null
+        },
+        {
+          "item_id": "TRANSPORT",
+          "item_type": "transport",
+          "label": "交通费用待路网与计价核实",
+          "amount": null,
+          "currency": null,
+          "unit": null,
+          "quantity": null,
+          "pricing_mode": "unknown",
+          "status": "unknown",
+          "evidence_ids": [],
+          "checked_at": null,
+          "assumptions": [],
+          "source_url": null,
+          "subtotal_cny": null
+        }
+      ],
+      "known_subtotal_cny": null,
+      "unknown_items": [
+        "酒店费用待查询/确认",
+        "上海海派漆器艺术馆（海派漆器非遗工坊）活动/入场费用待核实",
+        "程家祠堂（蟠龙天地非遗展陈空间）活动/入场费用待核实",
+        "交通费用待路网与计价核实"
+      ],
+      "total_cny": null
+    },
+    "departure": {
+      "checks": [
+        "核对场馆当前开放与到访条件；来源读取时间不等于服务当前有效。",
+        "核实交通路线及所需分钟数，参考直线距离不能换算为车程。",
+        "核对酒店参考房型、真实房间数量、税费及最终结算口径。",
+        "补充活动日期，不把入住日推定为活动日。",
+        "补充开始时间；未知交通之后无法给出确定钟点。"
+      ],
+      "alternatives": [
+        "若无法确认场馆接待，可改为阅读已登记来源并整理问题，不替代为未经核实的课程。"
+      ]
+    },
+    "time_check": {
+      "known_minutes": 192,
+      "unknown_segments": [
+        "交通待路网核实",
+        "交通待路网核实",
+        "返酒店交通待核实"
+      ],
+      "budget_minutes": 240,
+      "fits_time_budget": null,
+      "upper_bound_minutes": null
+    }
+  },
+  "evidence": [
+    {
+      "id": "WEB-87998E7963558D3D6518",
+      "venue_id": "SHV-8202BDA671",
+      "project_id": null,
+      "source_type": "web",
+      "scope": "venue_culture",
+      "title": "最新名单出炉！28家单位入选2026年第二批上海市级非遗工坊",
+      "url": "https://news.10jqka.com.cn/20260909/c679748392.shtml",
+      "text": "海派漆器非遗工坊位于闵行区纪翟路，由上海海派漆器艺术馆运营，依托市级非遗“漆器制作技艺”，由区级传承人王师军、章峻、周德兴领衔。工坊坚守髹漆、开纹、镶嵌、雕刻、打磨古法工序、天然生漆；自研六项创新工艺，独创高浮雕镶嵌入选上海市传统工艺美术技艺，代表作百宝嵌髹漆画被国家博物馆永久收藏。工坊主打高端私人定制，联动七宝古镇打造文旅打卡点。",
+      "published_at": null,
+      "retrieved_at": "2026-10-27T01:52:45.030964+00:00",
+      "discovery_method": "registered_source_fallback",
+      "provenance": {}
+    },
+    {
+      "id": "PROJECT-258-FOR-SHV-8202BDA671",
+      "venue_id": "SHV-8202BDA671",
+      "project_id": "Ⅷ-56",
+      "source_type": "local",
+      "scope": "project_background",
+      "title": "漆器制作技艺",
+      "url": "https://www.ichshanghai.cn/#type=minglu&id=258&status=end",
+      "text": "背景摘录：传统漆器制作技艺古称髹饰，历史悠久。 清末民初，上海漆器业进入了兴盛时期，逐渐形成了独树一帜的海派漆器。 上海漆器在工艺上采用涂、绘、勾、刻、填、雕、镂、磨、镶、嵌等多种手法，具有平、亮、细、匀、艳、雅的艺术表现效果。\n技艺摘录：传统漆器制作技艺古称髹饰，历史悠久。",
+      "published_at": null,
+      "retrieved_at": "2026-10-22T12:41:29.262368+00:00",
+      "discovery_method": null,
+      "provenance": {
+        "source_id": "PROJECT-258",
+        "association_basis": "verified_classification_project_code",
+        "related_venue_id": "SHV-8202BDA671"
+      }
+    },
+    {
+      "id": "WEB-B1177762FFFD14E5384F",
+      "venue_id": "SHV-C042C48CBB",
+      "project_id": null,
+      "source_type": "web",
+      "scope": "venue_culture",
+      "title": "土布染织、稻草编结……青浦非遗为蟠龙商圈赋能_街镇信息_新闻中心_上海市青浦区人民政府",
+      "url": "https://www.shqp.gov.cn/shqp/jzdt/20230529/1119572.html",
+      "text": "自蟠龙天地程家祠堂展陈设计启动以来，青浦区文化馆非遗办积极配合，推荐区内非遗项目，最终根据展陈内容、主题，确定土布染织技艺、稻草编结制作技艺、青浦水印版画、茭白叶编结制作技艺4个非遗项目进行集中展示。经过几个月的对接、联络、收集、整理，最终在蟠龙天地开业之际成功展示。\n“这不就是我们小时候用的织布机嘛！”“这就是以前穿的草鞋啊！”“茭白叶还能编织出这么好看的物品啊！”程家祠堂内游客们纷纷在非遗展品前驻足，对着一件件各有特色的非遗品认真欣赏，时不时发出啧啧赞叹。古朴的织布机、新奇的稻草编结、精致的水印版画、变废为宝的茭白叶编结……市民游客们可以在程家祠堂内欣赏到青浦非遗项目，在逛街购物之余，感受青浦非物质文化遗产的独特魅力。\n非物质文化遗产是中华民族世代相传的智慧结晶，是一个国家和民族历史文化成就的重要标志。此次青浦非遗项目在蟠龙天地程家祠堂内的展示，以非遗助力商圈形成沉浸式、共享型的文化新体验，激发大众参与非遗传承的热情、吸引更多年轻群体参与其中。",
+      "published_at": null,
+      "retrieved_at": "2026-10-27T01:52:44.859409+00:00",
+      "discovery_method": "registered_source_fallback",
+      "provenance": {}
+    },
+    {
+      "id": "PROJECT-384-FOR-SHV-C042C48CBB",
+      "venue_id": "SHV-C042C48CBB",
+      "project_id": "Ⅶ-40",
+      "source_type": "local",
+      "scope": "project_background",
+      "title": "水印版画",
+      "url": "https://www.ichshanghai.cn/#type=minglu&id=384&status=end",
+      "text": "背景摘录：水印版画是集绘画、雕刻和印刷为一体，极具东方水色墨韵情趣的艺术形式。 水印版画在创作上，大致可分为构图、刻板、印制、装裱几大步骤 青浦水印版画以其质朴、本色的绘画语言描绘水乡生活，并在印、刻方面不断探索新技法，以其独特的乡土气息给人们带来清新的美感。\n技艺摘录：水印版画是集绘画、雕刻和印刷为一体，极具东方水色墨韵情趣的艺术形式。",
+      "published_at": null,
+      "retrieved_at": "2026-10-22T12:41:29.262368+00:00",
+      "discovery_method": null,
+      "provenance": {
+        "source_id": "PROJECT-384",
+        "association_basis": "verified_classification_project_code",
+        "related_venue_id": "SHV-C042C48CBB"
+      }
+    },
+    {
+      "id": "PROJECT-230-FOR-SHV-C042C48CBB",
+      "venue_id": "SHV-C042C48CBB",
+      "project_id": "Ⅷ-43",
+      "source_type": "local",
+      "scope": "project_background",
+      "title": "土布染织技艺",
+      "url": "https://www.ichshanghai.cn/#type=minglu&id=230&status=end",
+      "text": "背景摘录：庄行土布染色、经布工艺是元代黄道婆棉纺织工艺在当地的发展，使土布的品种、花色丰富多彩。 庄行以家家植棉、户户做布、工艺精湛而成为上海土布的发祥地之一，有“衣被天下”之美誉。\n技艺摘录：庄行土布染色、经布工艺是元代黄道婆棉纺织工艺在当地的发展，使土布的品种、花色丰富多彩。",
+      "published_at": null,
+      "retrieved_at": "2026-10-22T12:41:29.262368+00:00",
+      "discovery_method": null,
+      "provenance": {
+        "source_id": "PROJECT-230",
+        "association_basis": "verified_classification_project_code",
+        "related_venue_id": "SHV-C042C48CBB"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "CLAIM-2-1",
+      "venue_id": "SHV-8202BDA671",
+      "statement": "上海海派漆器艺术馆运营的海派漆器非遗工坊位于闵行区纪翟路，依托市级非遗“漆器制作技艺”。漆器制作技艺古称髹饰，清末民初上海漆器业兴盛，逐渐形成海派漆器。",
+      "kind": "source_fact",
+      "evidence_ids": [
+        "WEB-87998E7963558D3D6518",
+        "PROJECT-258-FOR-SHV-8202BDA671"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "CLAIM-2-2",
+      "venue_id": "SHV-C042C48CBB",
+      "statement": "程家祠堂位于蟠龙天地内，公开报道称其曾集中展示青浦土布染织、稻草编结、青浦水印版画、茭白叶编结等非遗项目。",
+      "kind": "source_fact",
+      "evidence_ids": [
+        "WEB-B1177762FFFD14E5384F"
+      ],
+      "review_status": "pending"
+    }
+  ],
+  "pending_checks": [
+    "核对场馆当前开放与到访条件；来源读取时间不等于服务当前有效。",
+    "核实交通路线及所需分钟数，参考直线距离不能换算为车程。",
+    "核对酒店参考房型、真实房间数量、税费及最终结算口径。",
+    "补充活动日期，不把入住日推定为活动日。",
+    "补充开始时间；未知交通之后无法给出确定钟点。",
+    "酒店费用待查询/确认",
+    "上海海派漆器艺术馆（海派漆器非遗工坊）活动/入场费用待核实",
+    "程家祠堂（蟠龙天地非遗展陈空间）活动/入场费用待核实",
+    "交通费用待路网与计价核实"
+  ],
+  "validation": {
+    "structural": "passed",
+    "numerical": "passed",
+    "semantic": "pending",
+    "feasibility": "unverified",
+    "errors": [],
+    "warnings": [
+      "交通时长未知，尚不能判断总时长是否足够。",
+      "尚有未知费用或数量，不能计算全包总额。"
+    ]
+  },
+  "user_confirmation": {
+    "confirmed": true,
+    "version": 2
+  },
+  "hotel": {
+    "id": "XRH000035",
+    "name": "上海虹桥国家会展中心希尔顿欢朋酒店",
+    "address": "华漕镇盘阳路59弄7幢16号楼",
+    "latitude": 31.2140504,
+    "longitude": 121.2758628
+  },
+  "requirements": {
+    "hotel_id": "XRH000035",
+    "check_in": "2026-11-04",
+    "check_out": "2026-11-06",
+    "adults": 3,
+    "interests": [
+      "带小孩出门玩",
+      "有老人陪同"
+    ],
+    "duration_minutes": 240,
+    "radius_km": 5.0,
+    "activity_date": null,
+    "start_time": null,
+    "travel_mode": "public_transit",
+    "end_anchor": "hotel",
+    "budget_cny": null
+  },
+  "hotel_price": {
+    "status": "unavailable",
+    "checked_at": "2026-10-27T01:52:42.511653+00:00",
+    "check_in": "2026-11-04",
+    "check_out": "2026-11-06",
+    "adults": 3,
+    "hotel_id": "XRH000035",
+    "rooms": [],
+    "sources": [
+      {
+        "title": "WeHotel 官方酒店房型实时查询",
+        "url": "https://hotel.bestwehotel.com/HotelDetail?hotelId=XRH000035&checkInDate=2026-11-04&checkOutDate=2026-11-06&extend=1%2C3%2C0%2C0%2C0%2C0"
+      },
+      {
+        "title": "WeHotel 房型报价接口",
+        "url": "https://hotel.bestwehotel.com/api/hotel/queryRoomRateList"
+      }
+    ],
+    "message": "指定条件下未取得可验证的房型报价。",
+    "http_status": 200
+  },
+  "venues": [
+    {
+      "id": "SHV-8202BDA671",
+      "name": "上海海派漆器艺术馆（海派漆器非遗工坊）",
+      "address": "华漕镇纪翟路1688号",
+      "distance_km": 0.69,
+      "knowledge": [
+        {
+          "id": "WEB-87998E7963558D3D6518",
+          "title": "最新名单出炉！28家单位入选2026年第二批上海市级非遗工坊",
+          "url": "https://news.10jqka.com.cn/20260909/c679748392.shtml",
+          "text": "海派漆器非遗工坊位于闵行区纪翟路，由上海海派漆器艺术馆运营，依托市级非遗“漆器制作技艺”，由区级传承人王师军、章峻、周德兴领衔。工坊坚守髹漆、开纹、镶嵌、雕刻、打磨古法工序、天然生漆；自研六项创新工艺，独创高浮雕镶嵌入选上海市传统工艺美术技艺，代表作百宝嵌髹漆画被国家博物馆永久收藏。工坊主打高端私人定制，联动七宝古镇打造文旅打卡点。",
+          "source_type": "web",
+          "kind": "web_page",
+          "retrieved_at": "2026-10-27T01:52:45.030964+00:00",
+          "discovery_method": "registered_source_fallback",
+          "page_verified": true,
+          "source_priority": "other_public",
+          "verification_note": "实际读取的公开网页摘录；历史报道或搜索命中不证明当前开放、课程、价格或预约。",
+          "venue_id": "SHV-8202BDA671",
+          "scope": "venue_direct"
+        },
+        {
+          "id": "PROJECT-258-FOR-SHV-8202BDA671",
+          "venue_id": "SHV-8202BDA671",
+          "project_id": "Ⅷ-56",
+          "title": "漆器制作技艺",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=258&status=end",
+          "api_url": "https://fy3.dfsz.net/api/Directories?id=258",
+          "publisher": "上海市非物质文化遗产保护中心",
+          "published_on": "2023-01-16 17:24:14",
+          "acquired_at": "2026-10-22T12:41:29.262368+00:00",
+          "kind": "project_culture",
+          "background_excerpt": "传统漆器制作技艺古称髹饰，历史悠久。 清末民初，上海漆器业进入了兴盛时期，逐渐形成了独树一帜的海派漆器。 上海漆器在工艺上采用涂、绘、勾、刻、填、雕、镂、磨、镶、嵌等多种手法，具有平、亮、细、匀、艳、雅的艺术表现效果。",
+          "technique_excerpt": "传统漆器制作技艺古称髹饰，历史悠久。",
+          "text": "背景摘录：传统漆器制作技艺古称髹饰，历史悠久。 清末民初，上海漆器业进入了兴盛时期，逐渐形成了独树一帜的海派漆器。 上海漆器在工艺上采用涂、绘、勾、刻、填、雕、镂、磨、镶、嵌等多种手法，具有平、亮、细、匀、艳、雅的艺术表现效果。\n技艺摘录：传统漆器制作技艺古称髹饰，历史悠久。",
+          "rights": "Two short excerpts max260 Chinese characters; full source and personal records not retained",
+          "sha256": "5872b84b7485100d50c29e969b250832ff64a6c3a17918d0264f0fffa83993ef",
+          "source_type": "local",
+          "scope": "general_project_background",
+          "association_basis": "verified_classification_project_code",
+          "related_venue_id": "SHV-8202BDA671",
+          "source_id": "PROJECT-258"
+        }
+      ]
+    },
+    {
+      "id": "SHV-C042C48CBB",
+      "name": "程家祠堂（蟠龙天地非遗展陈空间）",
+      "address": "徐泾镇蟠鼎路123弄8号蟠龙天地内",
+      "distance_km": 2.33,
+      "knowledge": [
+        {
+          "id": "WEB-B1177762FFFD14E5384F",
+          "title": "土布染织、稻草编结……青浦非遗为蟠龙商圈赋能_街镇信息_新闻中心_上海市青浦区人民政府",
+          "url": "https://www.shqp.gov.cn/shqp/jzdt/20230529/1119572.html",
+          "text": "自蟠龙天地程家祠堂展陈设计启动以来，青浦区文化馆非遗办积极配合，推荐区内非遗项目，最终根据展陈内容、主题，确定土布染织技艺、稻草编结制作技艺、青浦水印版画、茭白叶编结制作技艺4个非遗项目进行集中展示。经过几个月的对接、联络、收集、整理，最终在蟠龙天地开业之际成功展示。\n“这不就是我们小时候用的织布机嘛！”“这就是以前穿的草鞋啊！”“茭白叶还能编织出这么好看的物品啊！”程家祠堂内游客们纷纷在非遗展品前驻足，对着一件件各有特色的非遗品认真欣赏，时不时发出啧啧赞叹。古朴的织布机、新奇的稻草编结、精致的水印版画、变废为宝的茭白叶编结……市民游客们可以在程家祠堂内欣赏到青浦非遗项目，在逛街购物之余，感受青浦非物质文化遗产的独特魅力。\n非物质文化遗产是中华民族世代相传的智慧结晶，是一个国家和民族历史文化成就的重要标志。此次青浦非遗项目在蟠龙天地程家祠堂内的展示，以非遗助力商圈形成沉浸式、共享型的文化新体验，激发大众参与非遗传承的热情、吸引更多年轻群体参与其中。",
+          "source_type": "web",
+          "kind": "web_page",
+          "retrieved_at": "2026-10-27T01:52:44.859409+00:00",
+          "discovery_method": "registered_source_fallback",
+          "page_verified": true,
+          "source_priority": "official_or_editorial",
+          "verification_note": "实际读取的公开网页摘录；历史报道或搜索命中不证明当前开放、课程、价格或预约。",
+          "venue_id": "SHV-C042C48CBB",
+          "scope": "venue_direct"
+        },
+        {
+          "id": "PROJECT-384-FOR-SHV-C042C48CBB",
+          "venue_id": "SHV-C042C48CBB",
+          "project_id": "Ⅶ-40",
+          "title": "水印版画",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=384&status=end",
+          "api_url": "https://fy3.dfsz.net/api/Directories?id=384",
+          "publisher": "上海市非物质文化遗产保护中心",
+          "published_on": "2024-04-26 13:24:13",
+          "acquired_at": "2026-10-22T12:41:29.262368+00:00",
+          "kind": "project_culture",
+          "background_excerpt": "水印版画是集绘画、雕刻和印刷为一体，极具东方水色墨韵情趣的艺术形式。 水印版画在创作上，大致可分为构图、刻板、印制、装裱几大步骤 青浦水印版画以其质朴、本色的绘画语言描绘水乡生活，并在印、刻方面不断探索新技法，以其独特的乡土气息给人们带来清新的美感。",
+          "technique_excerpt": "水印版画是集绘画、雕刻和印刷为一体，极具东方水色墨韵情趣的艺术形式。",
+          "text": "背景摘录：水印版画是集绘画、雕刻和印刷为一体，极具东方水色墨韵情趣的艺术形式。 水印版画在创作上，大致可分为构图、刻板、印制、装裱几大步骤 青浦水印版画以其质朴、本色的绘画语言描绘水乡生活，并在印、刻方面不断探索新技法，以其独特的乡土气息给人们带来清新的美感。\n技艺摘录：水印版画是集绘画、雕刻和印刷为一体，极具东方水色墨韵情趣的艺术形式。",
+          "rights": "Two short excerpts max260 Chinese characters; full source and personal records not retained",
+          "sha256": "a142c13d1f8af69dfd1c4b731f14c1cf3fb00c4cb0bb0bbabfd145a11a972e3b",
+          "source_type": "local",
+          "scope": "general_project_background",
+          "association_basis": "verified_classification_project_code",
+          "related_venue_id": "SHV-C042C48CBB",
+          "source_id": "PROJECT-384"
+        },
+        {
+          "id": "PROJECT-230-FOR-SHV-C042C48CBB",
+          "venue_id": "SHV-C042C48CBB",
+          "project_id": "Ⅷ-43",
+          "title": "土布染织技艺",
+          "url": "https://www.ichshanghai.cn/#type=minglu&id=230&status=end",
+          "api_url": "https://fy3.dfsz.net/api/Directories?id=230",
+          "publisher": "上海市非物质文化遗产保护中心",
+          "published_on": "2023-01-16 17:24:14",
+          "acquired_at": "2026-10-22T12:41:29.262368+00:00",
+          "kind": "project_culture",
+          "background_excerpt": "庄行土布染色、经布工艺是元代黄道婆棉纺织工艺在当地的发展，使土布的品种、花色丰富多彩。 庄行以家家植棉、户户做布、工艺精湛而成为上海土布的发祥地之一，有“衣被天下”之美誉。",
+          "technique_excerpt": "庄行土布染色、经布工艺是元代黄道婆棉纺织工艺在当地的发展，使土布的品种、花色丰富多彩。",
+          "text": "背景摘录：庄行土布染色、经布工艺是元代黄道婆棉纺织工艺在当地的发展，使土布的品种、花色丰富多彩。 庄行以家家植棉、户户做布、工艺精湛而成为上海土布的发祥地之一，有“衣被天下”之美誉。\n技艺摘录：庄行土布染色、经布工艺是元代黄道婆棉纺织工艺在当地的发展，使土布的品种、花色丰富多彩。",
+          "rights": "Two short excerpts max260 Chinese characters; full source and personal records not retained",
+          "sha256": "f9728f7d1bf176bdb4001cd18f3685fa997a0e00a76b365bb5719ab2c8a19ab7",
+          "source_type": "local",
+          "scope": "general_project_background",
+          "association_basis": "verified_classification_project_code",
+          "related_venue_id": "SHV-C042C48CBB",
+          "source_id": "PROJECT-230"
+        }
+      ]
+    }
+  ]
+}

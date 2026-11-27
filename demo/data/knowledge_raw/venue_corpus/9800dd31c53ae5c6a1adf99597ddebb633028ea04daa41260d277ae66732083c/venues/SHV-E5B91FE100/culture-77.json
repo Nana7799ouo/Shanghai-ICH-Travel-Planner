@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-E5B91FE100-7cef02029c",
+    "venue_id": "SHV-E5B91FE100",
+    "project_id": "",
+    "title": "上海松江区云辰文化艺术交流中心（素园古琴）：文化背景资料",
+    "url": "https://www.songjiang.gov.cn/xwzx/001001/20231017/daae8b34-4db4-4740-96a6-a05789dcd28c.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.096643+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页曾报道，2023年10月14日，云辰文化艺术交流中心（素园琴馆）在明清老宅素园举办第一期“当古琴遇到扬琴”云间松琴音乐会，高校重奏团与小学社团参演。\n网页记载，该场音乐会被称为文化传承与交流，古琴与扬琴两种传统乐器在孩子们演奏中展现新的生机与活力。",
+    "sha256": "3a378c0e3578b0ebafa513cf48d3c1ccc0963360734c102c9a73f8402d6d681b",
+    "source_sha256": "ff87235a267edd7b08e91aa5bce411c96badb406224d2b361da73281e75a8b9b",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 77,
+      "original_url": "https://www.songjiang.gov.cn/xwzx/001001/20231017/daae8b34-4db4-4740-96a6-a05789dcd28c.html",
+      "content_url": "https://www.songjiang.gov.cn/xwzx/001001/20231017/daae8b34-4db4-4740-96a6-a05789dcd28c.html",
+      "original_title": "当古琴遇到扬琴 云间松琴音乐会在素园奏响",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "10月14日上午，由云辰文化艺术交流中心（素园琴馆）主办的“当古琴遇到扬琴”第一期云间松琴音乐会在景德路上的明清老宅“素园”举行",
+        "本次音乐会不仅是一场视听盛宴，更是一场文化的传承与交流。古琴与扬琴这两种传统中国乐器在孩子们的手中焕发出了新的生机与活力。"
+      ],
+      "identity_evidence": "由云辰文化艺术交流中心（素园琴馆）主办的“当古琴遇到扬琴”第一期云间松琴音乐会在景德路上的明清老宅“素园”举行"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-E5B91FE100-7cef02029c",
+    "venue_id": "SHV-E5B91FE100",
+    "project_id": "",
+    "title": "Cultural background: 上海松江区云辰文化艺术交流中心（素园古琴）",
+    "url": "https://www.songjiang.gov.cn/xwzx/001001/20231017/daae8b34-4db4-4740-96a6-a05789dcd28c.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.096643+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The webpage reported that on October 14, 2023, the Yunchen Culture and Art Exchange Center (Suyuan Guqin Hall) held the first \"When Guqin Meets Yangqin\" Yunjian Songqin concert at Suyuan, a Ming-Qing old residence, with university and primary-school ensembles.\nThe page described the concert as cultural inheritance and exchange, saying the two traditional instruments, guqin and yangqin, showed new vitality in the children's performance.",
+    "sha256": "3a378c0e3578b0ebafa513cf48d3c1ccc0963360734c102c9a73f8402d6d681b",
+    "source_sha256": "ff87235a267edd7b08e91aa5bce411c96badb406224d2b361da73281e75a8b9b",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 77,
+      "original_url": "https://www.songjiang.gov.cn/xwzx/001001/20231017/daae8b34-4db4-4740-96a6-a05789dcd28c.html",
+      "content_url": "https://www.songjiang.gov.cn/xwzx/001001/20231017/daae8b34-4db4-4740-96a6-a05789dcd28c.html",
+      "original_title": "当古琴遇到扬琴 云间松琴音乐会在素园奏响",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "10月14日上午，由云辰文化艺术交流中心（素园琴馆）主办的“当古琴遇到扬琴”第一期云间松琴音乐会在景德路上的明清老宅“素园”举行",
+        "本次音乐会不仅是一场视听盛宴，更是一场文化的传承与交流。古琴与扬琴这两种传统中国乐器在孩子们的手中焕发出了新的生机与活力。"
+      ],
+      "identity_evidence": "由云辰文化艺术交流中心（素园琴馆）主办的“当古琴遇到扬琴”第一期云间松琴音乐会在景德路上的明清老宅“素园”举行"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页曾报道，2023年10月14日，云辰文化艺术交流中心（素园琴馆）在明清老宅素园举办第一期“当古琴遇到扬琴”云间松琴音乐会，高校重奏团与小学社团参演。",
+      "en": "The webpage reported that on October 14, 2023, the Yunchen Culture and Art Exchange Center (Suyuan Guqin Hall) held the first \"When Guqin Meets Yangqin\" Yunjian Songqin concert at Suyuan, a Ming-Qing old residence, with university and primary-school ensembles.",
+      "support": "10月14日上午，由云辰文化艺术交流中心（素园琴馆）主办的“当古琴遇到扬琴”第一期云间松琴音乐会在景德路上的明清老宅“素园”举行"
+    },
+    {
+      "zh": "网页记载，该场音乐会被称为文化传承与交流，古琴与扬琴两种传统乐器在孩子们演奏中展现新的生机与活力。",
+      "en": "The page described the concert as cultural inheritance and exchange, saying the two traditional instruments, guqin and yangqin, showed new vitality in the children's performance.",
+      "support": "本次音乐会不仅是一场视听盛宴，更是一场文化的传承与交流。古琴与扬琴这两种传统中国乐器在孩子们的手中焕发出了新的生机与活力。"
+    }
+  ]
+}

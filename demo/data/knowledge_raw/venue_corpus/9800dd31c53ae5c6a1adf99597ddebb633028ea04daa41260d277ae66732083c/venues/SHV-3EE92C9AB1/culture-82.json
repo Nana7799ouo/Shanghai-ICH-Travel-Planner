@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-3EE92C9AB1-e7cf82c20c",
+    "venue_id": "SHV-3EE92C9AB1",
+    "project_id": "",
+    "title": "中国锣鼓书艺术馆：文化背景资料",
+    "url": "https://cflac.org.cn/syfy/201210/t20121030_154120.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.107152+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "当地政府将具百年说唱历史的中华楼改建为中国锣鼓书艺术馆，用于展示锣鼓书艺术。\n页面记载，该馆设有历史沿革、艺人社团、锣鼓书民俗、表演艺术、表演道具、相关艺术和保护传承等板块。",
+    "sha256": "de896101a0acab43232d6fb33f0b70473427caafdb924589b249496f4434df36",
+    "source_sha256": "97bdc139836ae0cc7382a7483a562720e830c6af4c801b07a6888e8734e4c4e7",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 82,
+      "original_url": "https://zhuanlan.zhihu.com/p/1902798822956044617",
+      "content_url": "https://cflac.org.cn/syfy/201210/t20121030_154120.html",
+      "original_title": "中国文艺网-千年古韵孕育新场文化",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "当地政府将具有百年说唱历史的中华楼改建成“中国锣鼓书艺术馆”",
+        "该馆已建有历史沿革、艺人社团、锣鼓书民俗、表演艺术、表演道具、相关艺术、保护传承等板块"
+      ],
+      "identity_evidence": "当地政府将具有百年说唱历史的中华楼改建成“中国锣鼓书艺术馆”"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-3EE92C9AB1-e7cf82c20c",
+    "venue_id": "SHV-3EE92C9AB1",
+    "project_id": "",
+    "title": "Cultural background: 中国锣鼓书艺术馆",
+    "url": "https://cflac.org.cn/syfy/201210/t20121030_154120.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.107152+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The local government converted Zhonghua Lou, a venue with a century-long storytelling history, into the China Luogushu Art Museum to display Luogushu art.\nThe page records sections on history, performer guilds, Luogushu customs, performance art, props, related arts and preservation.",
+    "sha256": "de896101a0acab43232d6fb33f0b70473427caafdb924589b249496f4434df36",
+    "source_sha256": "97bdc139836ae0cc7382a7483a562720e830c6af4c801b07a6888e8734e4c4e7",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 82,
+      "original_url": "https://zhuanlan.zhihu.com/p/1902798822956044617",
+      "content_url": "https://cflac.org.cn/syfy/201210/t20121030_154120.html",
+      "original_title": "中国文艺网-千年古韵孕育新场文化",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "当地政府将具有百年说唱历史的中华楼改建成“中国锣鼓书艺术馆”",
+        "该馆已建有历史沿革、艺人社团、锣鼓书民俗、表演艺术、表演道具、相关艺术、保护传承等板块"
+      ],
+      "identity_evidence": "当地政府将具有百年说唱历史的中华楼改建成“中国锣鼓书艺术馆”"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "当地政府将具百年说唱历史的中华楼改建为中国锣鼓书艺术馆，用于展示锣鼓书艺术。",
+      "en": "The local government converted Zhonghua Lou, a venue with a century-long storytelling history, into the China Luogushu Art Museum to display Luogushu art.",
+      "support": "当地政府将具有百年说唱历史的中华楼改建成“中国锣鼓书艺术馆”"
+    },
+    {
+      "zh": "页面记载，该馆设有历史沿革、艺人社团、锣鼓书民俗、表演艺术、表演道具、相关艺术和保护传承等板块。",
+      "en": "The page records sections on history, performer guilds, Luogushu customs, performance art, props, related arts and preservation.",
+      "support": "该馆已建有历史沿革、艺人社团、锣鼓书民俗、表演艺术、表演道具、相关艺术、保护传承等板块"
+    }
+  ]
+}

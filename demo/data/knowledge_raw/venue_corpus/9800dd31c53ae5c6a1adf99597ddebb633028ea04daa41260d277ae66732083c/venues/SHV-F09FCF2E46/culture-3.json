@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-F09FCF2E46-a46984add0",
+    "venue_id": "SHV-F09FCF2E46",
+    "project_id": "",
+    "title": "高桥绒绣馆：文化背景资料",
+    "url": "https://www.sohu.com/a/222432854_696412",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.959396+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面记载，高桥绒绣馆于2009年在高桥老街开出，对绒绣进行展示、制作、销售、保护和传承。\n页面介绍，绒绣师傅创出一寸15针的细绣法，并借鉴中国传统刺绣针法，使绒绣层次更清晰、形象更逼真。",
+    "sha256": "5f09ed1b203920306be0872d0aaf277b37781256a1a66ee482520b61cb23d046",
+    "source_sha256": "209dc0d8eb004d08e8469dea5023d46b3047696a8025e32485f9b02fcd2dbf5e",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 3,
+      "original_url": "https://www.sohu.com/a/222432854_696412",
+      "content_url": "https://www.sohu.com/a/222432854_696412",
+      "original_title": "【浦东女神】对话年轻的绒绣传承人，有坚守也有创新",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2009年，高桥绒绣馆在高桥老街开出，对绒绣进行展示、制作、销售、保护和传承。",
+        "绒绣师傅最早创造了一寸15针的细绣法，之后又借鉴了中国传统的刺绣针法，使绒绣更加层次清晰、形象逼真"
+      ],
+      "identity_evidence": "2009年，高桥绒绣馆在高桥老街开出，对绒绣进行展示、制作、销售、保护和传承。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-F09FCF2E46-a46984add0",
+    "venue_id": "SHV-F09FCF2E46",
+    "project_id": "",
+    "title": "Cultural background: 高桥绒绣馆",
+    "url": "https://www.sohu.com/a/222432854_696412",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.959396+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that the Gaoqiao Wool Embroidery Museum opened on Gaoqiao Old Street in 2009, presenting, making, selling, protecting and transmitting wool embroidery.\nThe page introduces that embroidery masters created a fine stitch of 15 stitches per inch and borrowed traditional Chinese embroidery stitches, making the work clearer in layers and more lifelike.",
+    "sha256": "5f09ed1b203920306be0872d0aaf277b37781256a1a66ee482520b61cb23d046",
+    "source_sha256": "209dc0d8eb004d08e8469dea5023d46b3047696a8025e32485f9b02fcd2dbf5e",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 3,
+      "original_url": "https://www.sohu.com/a/222432854_696412",
+      "content_url": "https://www.sohu.com/a/222432854_696412",
+      "original_title": "【浦东女神】对话年轻的绒绣传承人，有坚守也有创新",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2009年，高桥绒绣馆在高桥老街开出，对绒绣进行展示、制作、销售、保护和传承。",
+        "绒绣师傅最早创造了一寸15针的细绣法，之后又借鉴了中国传统的刺绣针法，使绒绣更加层次清晰、形象逼真"
+      ],
+      "identity_evidence": "2009年，高桥绒绣馆在高桥老街开出，对绒绣进行展示、制作、销售、保护和传承。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面记载，高桥绒绣馆于2009年在高桥老街开出，对绒绣进行展示、制作、销售、保护和传承。",
+      "en": "The page records that the Gaoqiao Wool Embroidery Museum opened on Gaoqiao Old Street in 2009, presenting, making, selling, protecting and transmitting wool embroidery.",
+      "support": "2009年，高桥绒绣馆在高桥老街开出，对绒绣进行展示、制作、销售、保护和传承。"
+    },
+    {
+      "zh": "页面介绍，绒绣师傅创出一寸15针的细绣法，并借鉴中国传统刺绣针法，使绒绣层次更清晰、形象更逼真。",
+      "en": "The page introduces that embroidery masters created a fine stitch of 15 stitches per inch and borrowed traditional Chinese embroidery stitches, making the work clearer in layers and more lifelike.",
+      "support": "绒绣师傅最早创造了一寸15针的细绣法，之后又借鉴了中国传统的刺绣针法，使绒绣更加层次清晰、形象逼真"
+    }
+  ]
+}

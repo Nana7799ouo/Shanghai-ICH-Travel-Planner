@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-AF9E849BE2-ddd8264968",
+    "venue_id": "SHV-AF9E849BE2",
+    "project_id": "",
+    "title": "金泽镇社区文化活动中心（宣卷传承点）：文化背景资料",
+    "url": "https://www.sohu.com/a/660903490_120963129",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.074012+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页曾报道，金泽镇社区文化活动中心选送的宣卷作品《金泽古镇多古桥》参加2023年第五届长三角宣（宝）卷交流汇演，并获“最佳风采奖”。\n页面记载，商榻宣卷于2007年申报成为上海市第一批非物质文化遗产名录，传唱至今已有600多年历史。",
+    "sha256": "35bccfb7e6df23134138a047b52533e142b09b8e32eca1f2d4e5819e974057c6",
+    "source_sha256": "a6dbe97e384951086ba21d44ef2e6b503ed68862e18f36a685e3cee1180cd6fa",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 67,
+      "original_url": "https://www.sohu.com/a/660903490_120963129",
+      "content_url": "https://www.sohu.com/a/660903490_120963129",
+      "original_title": "非遗瑰宝 商榻宣卷_金泽镇_交流_古桥",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "由金泽镇社区文化活动中心选送的宣卷作品《金泽古镇多古桥》参加在江苏省昆山市锦溪镇举办的2023年第五届长三角宣（宝）卷交流汇演，并获“最佳风采奖”。",
+        "金泽镇商榻宣卷于2007年申报成为上海市第一批非物质文化遗产名录，非遗瑰宝——商榻宣卷，传唱至今已有600多年历史。"
+      ],
+      "identity_evidence": "由金泽镇社区文化活动中心选送的宣卷作品《金泽古镇多古桥》参加在江苏省昆山市锦溪镇举办的2023年第五届长三角宣（宝）卷交流汇演，并获“最佳风采奖”。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-AF9E849BE2-ddd8264968",
+    "venue_id": "SHV-AF9E849BE2",
+    "project_id": "",
+    "title": "Cultural background: 金泽镇社区文化活动中心（宣卷传承点）",
+    "url": "https://www.sohu.com/a/660903490_120963129",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.074012+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page reported that a xuanjuan work selected by Jinze Town Community Cultural Activity Center participated in the 2023 Fifth Yangtze River Delta Xuanbao Scroll Exchange and won the Best Style Award.\nThe page records that Shangta xuanjuan was listed in Shanghai’s first intangible cultural heritage catalogue in 2007 and has been sung for more than 600 years.",
+    "sha256": "35bccfb7e6df23134138a047b52533e142b09b8e32eca1f2d4e5819e974057c6",
+    "source_sha256": "a6dbe97e384951086ba21d44ef2e6b503ed68862e18f36a685e3cee1180cd6fa",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 67,
+      "original_url": "https://www.sohu.com/a/660903490_120963129",
+      "content_url": "https://www.sohu.com/a/660903490_120963129",
+      "original_title": "非遗瑰宝 商榻宣卷_金泽镇_交流_古桥",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "由金泽镇社区文化活动中心选送的宣卷作品《金泽古镇多古桥》参加在江苏省昆山市锦溪镇举办的2023年第五届长三角宣（宝）卷交流汇演，并获“最佳风采奖”。",
+        "金泽镇商榻宣卷于2007年申报成为上海市第一批非物质文化遗产名录，非遗瑰宝——商榻宣卷，传唱至今已有600多年历史。"
+      ],
+      "identity_evidence": "由金泽镇社区文化活动中心选送的宣卷作品《金泽古镇多古桥》参加在江苏省昆山市锦溪镇举办的2023年第五届长三角宣（宝）卷交流汇演，并获“最佳风采奖”。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页曾报道，金泽镇社区文化活动中心选送的宣卷作品《金泽古镇多古桥》参加2023年第五届长三角宣（宝）卷交流汇演，并获“最佳风采奖”。",
+      "en": "The page reported that a xuanjuan work selected by Jinze Town Community Cultural Activity Center participated in the 2023 Fifth Yangtze River Delta Xuanbao Scroll Exchange and won the Best Style Award.",
+      "support": "由金泽镇社区文化活动中心选送的宣卷作品《金泽古镇多古桥》参加在江苏省昆山市锦溪镇举办的2023年第五届长三角宣（宝）卷交流汇演，并获“最佳风采奖”。"
+    },
+    {
+      "zh": "页面记载，商榻宣卷于2007年申报成为上海市第一批非物质文化遗产名录，传唱至今已有600多年历史。",
+      "en": "The page records that Shangta xuanjuan was listed in Shanghai’s first intangible cultural heritage catalogue in 2007 and has been sung for more than 600 years.",
+      "support": "金泽镇商榻宣卷于2007年申报成为上海市第一批非物质文化遗产名录，非遗瑰宝——商榻宣卷，传唱至今已有600多年历史。"
+    }
+  ]
+}

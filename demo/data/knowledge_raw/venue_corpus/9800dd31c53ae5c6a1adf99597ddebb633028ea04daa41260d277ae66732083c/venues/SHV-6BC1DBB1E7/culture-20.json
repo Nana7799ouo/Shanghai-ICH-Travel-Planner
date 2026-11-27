@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-6BC1DBB1E7-d4102120cc",
+    "venue_id": "SHV-6BC1DBB1E7",
+    "project_id": "",
+    "title": "上海民族乐器一厂有限公司民族乐器陈列馆：文化背景资料",
+    "url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E6%B0%91%E6%97%8F%E4%B9%90%E5%99%A8%E5%8D%9A%E7%89%A9%E9%A6%86/53552877",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.988397+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面记载，该馆前身由上海民族乐器一厂于1981年筹建，1986年开馆。\n页面介绍，馆内设有吹、拉、弹、打四大类民族乐器及仿唐乐器、仿敦煌壁画乐器等专题展区。",
+    "sha256": "78efe736026c57c09c15e0172ed29299c135df53f8e2b39dc2f5b0a58da755b1",
+    "source_sha256": "9d2556dfadcb2525577c9da152bfc3617009254b8d09d2acc6d33c4f2eb61b99",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 20,
+      "original_url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E6%B0%91%E6%97%8F%E4%B9%90%E5%99%A8%E5%8D%9A%E7%89%A9%E9%A6%86/53552877",
+      "content_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E6%B0%91%E6%97%8F%E4%B9%90%E5%99%A8%E5%8D%9A%E7%89%A9%E9%A6%86/53552877",
+      "original_title": "上海民族乐器博物馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "其前身由上海民族乐器一厂于1981年筹建，1986年开馆",
+        "设有吹、拉、弹、打四大类民族乐器及仿唐乐器、仿敦煌壁画乐器等专题展区"
+      ],
+      "identity_evidence": "其前身由上海民族乐器一厂于1981年筹建，1986年开馆"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-6BC1DBB1E7-d4102120cc",
+    "venue_id": "SHV-6BC1DBB1E7",
+    "project_id": "",
+    "title": "Cultural background: 上海民族乐器一厂有限公司民族乐器陈列馆",
+    "url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E6%B0%91%E6%97%8F%E4%B9%90%E5%99%A8%E5%8D%9A%E7%89%A9%E9%A6%86/53552877",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.988397+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that the museum's predecessor was initiated by Shanghai Ethnic Musical Instrument Factory in 1981 and opened in 1986.\nThe page introduces exhibition areas for wind, bowed, plucked and percussion instruments, as well as special displays of Tang-style instruments and instruments modeled on Dunhuang murals.",
+    "sha256": "78efe736026c57c09c15e0172ed29299c135df53f8e2b39dc2f5b0a58da755b1",
+    "source_sha256": "9d2556dfadcb2525577c9da152bfc3617009254b8d09d2acc6d33c4f2eb61b99",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 20,
+      "original_url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E6%B0%91%E6%97%8F%E4%B9%90%E5%99%A8%E5%8D%9A%E7%89%A9%E9%A6%86/53552877",
+      "content_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E6%B0%91%E6%97%8F%E4%B9%90%E5%99%A8%E5%8D%9A%E7%89%A9%E9%A6%86/53552877",
+      "original_title": "上海民族乐器博物馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "其前身由上海民族乐器一厂于1981年筹建，1986年开馆",
+        "设有吹、拉、弹、打四大类民族乐器及仿唐乐器、仿敦煌壁画乐器等专题展区"
+      ],
+      "identity_evidence": "其前身由上海民族乐器一厂于1981年筹建，1986年开馆"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面记载，该馆前身由上海民族乐器一厂于1981年筹建，1986年开馆。",
+      "en": "The page records that the museum's predecessor was initiated by Shanghai Ethnic Musical Instrument Factory in 1981 and opened in 1986.",
+      "support": "其前身由上海民族乐器一厂于1981年筹建，1986年开馆"
+    },
+    {
+      "zh": "页面介绍，馆内设有吹、拉、弹、打四大类民族乐器及仿唐乐器、仿敦煌壁画乐器等专题展区。",
+      "en": "The page introduces exhibition areas for wind, bowed, plucked and percussion instruments, as well as special displays of Tang-style instruments and instruments modeled on Dunhuang murals.",
+      "support": "设有吹、拉、弹、打四大类民族乐器及仿唐乐器、仿敦煌壁画乐器等专题展区"
+    }
+  ]
+}

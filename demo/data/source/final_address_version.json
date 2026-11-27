@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "version_id": "shanghai-address-final-20261022-v1",
+  "status": "user_confirmed_final_address_version",
+  "confirmed_on": "2026-10-22",
+  "timezone": "Asia/Shanghai",
+  "authority": "explicit_user_confirmation",
+  "coordinate_system": "EPSG:4326",
+  "files": [
+    {
+      "path": "hotels_clean.csv",
+      "entity_type": "hotel",
+      "record_count": 234,
+      "sha256": "097d7e89fbb63b963a9ae69f2f5000d18d9ebd9ab9e10ad1060616405c2d95fb"
+    },
+    {
+      "path": "venues_clean.csv",
+      "entity_type": "venue",
+      "record_count": 130,
+      "sha256": "848a671590a663ebb4de431fd59af3a101aaf3e3c495a5334ce89cc4c69e7dd1"
+    }
+  ],
+  "total_records": 364,
+  "coordinate_basis": "User-confirmed CSV coordinates; two changed addresses use Nominatim road-centroid reference points.",
+  "new_address_road_reference_ids": ["JJXRSEH805238", "SHV-84FA31C879"],
+  "precision_field": "precision",
+  "historical_returned_address_policy": "Preserve raw response text without overriding the accepted district or coordinates.",
+  "revision_policy": "Record future changes and update the version identifier, row counts and SHA-256 values.",
+  "review_workbook": "../../outputs/address-review-20261022-01a16139/上海酒店与场馆_地址冲突核查.xlsx",
+  "change_record": "../../outputs/address-final-20261022-01a16139/applied_changes.json"
+}

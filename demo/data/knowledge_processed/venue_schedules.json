@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "venues": {
+    "SHV-994330BB76": [
+      {
+        "id": "digital-kucha",
+        "name_zh": "数刻龟兹沉浸式导览",
+        "name_en": "Digital Kucha immersive tour",
+        "effective_from": "2026-07-01",
+        "windows": [
+          ["09:30", "11:30"],
+          ["13:00", "16:00"]
+        ],
+        "latest_entry": "15:30",
+        "duration_minutes": 30,
+        "booking_lead_minutes": 60,
+        "booking_note_zh": "至少提前1小时电话或到前台预约，场次以馆方确认为准。",
+        "booking_note_en": "Request a slot by phone or at reception at least one hour in advance. The museum confirms availability.",
+        "source_url": "https://shzhysmuseum.com/h-nd-737.html"
+      }
+    ]
+  }
+}

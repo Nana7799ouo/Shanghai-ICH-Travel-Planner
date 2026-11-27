@@ -1,0 +1,79 @@
+{
+  "document": {
+    "id": "VCORP-SHV-187B2DBB31-7261ead94d",
+    "venue_id": "SHV-187B2DBB31",
+    "project_id": "",
+    "title": "宝山区工人文化活动中心（罗泾十字挑花教学点）：文化背景资料",
+    "url": "https://www.sohu.com/a/745923727_120972834",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.184054+00:00",
+    "kind": "venue_culture",
+    "scope": "general_project_background",
+    "text": "关联技艺一般文化背景，不证明该场馆历史或现有服务。\n网页记载，罗泾十字挑花技艺于2007年首批入选上海市级非物质文化遗产代表性名录。\n网页介绍其技艺过程：正面十字交叉、背面一字点状排列，不绷架也不事先打样，以简单线条勾勒抽象纹样，要求制作者心中有形、眼里有活、手上有工。",
+    "sha256": "82c6102b4cb5c33a616744fe7bc6f01092ed3b66e3dd6d835d291357e1da9568",
+    "source_sha256": "cf9ed24e2f1ad9cf055ef4b5ddf54ee5ff930c2a2ee5d43a024a30c55cd3659b",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "source_table_recorded",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 124,
+      "original_url": "https://www.sohu.com/a/745923727_120972834",
+      "content_url": "https://www.sohu.com/a/745923727_120972834",
+      "original_title": "入选全国典型！宝山罗泾十字挑花技艺破墙出圈_非遗_生活_社区",
+      "summary_scope": "general_project_background",
+      "source_witnesses": [
+        "罗泾十字挑花技艺，2007年首批入选上海市级非物质文化遗产代表性名录。",
+        "正面十字交叉，背面一字点状整齐排列，不绷架、不事先在布上打样，以简单的线条勾勒出抽象的纹样，制作者需要心中有形、眼里有活、手上有工"
+      ],
+      "identity_evidence": "宝山区罗泾十字挑花技艺的“以针代笔，以线作画，织就多彩非遗梦”获评全国“非遗在社区”典型案例。"
+    },
+    "related_venue_id": "SHV-187B2DBB31"
+  },
+  "english": {
+    "id": "VCORP-SHV-187B2DBB31-7261ead94d",
+    "venue_id": "SHV-187B2DBB31",
+    "project_id": "",
+    "title": "Cultural background: 宝山区工人文化活动中心（罗泾十字挑花教学点）",
+    "url": "https://www.sohu.com/a/745923727_120972834",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.184054+00:00",
+    "kind": "venue_culture",
+    "scope": "general_project_background",
+    "text": "Related craft background; not evidence of this venue history or current services.\nThe page records that Luojing cross-stitch was among the first batch listed in Shanghai's municipal intangible cultural heritage representative list in 2007.\nThe page describes the technique: cross stitches on the front and neat dot-like stitches on the back, without a frame or prior pattern; simple lines form abstract motifs, requiring the maker to hold the design in mind, see the work and use skilled hands.",
+    "sha256": "82c6102b4cb5c33a616744fe7bc6f01092ed3b66e3dd6d835d291357e1da9568",
+    "source_sha256": "cf9ed24e2f1ad9cf055ef4b5ddf54ee5ff930c2a2ee5d43a024a30c55cd3659b",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "source_table_recorded",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 124,
+      "original_url": "https://www.sohu.com/a/745923727_120972834",
+      "content_url": "https://www.sohu.com/a/745923727_120972834",
+      "original_title": "入选全国典型！宝山罗泾十字挑花技艺破墙出圈_非遗_生活_社区",
+      "summary_scope": "general_project_background",
+      "source_witnesses": [
+        "罗泾十字挑花技艺，2007年首批入选上海市级非物质文化遗产代表性名录。",
+        "正面十字交叉，背面一字点状整齐排列，不绷架、不事先在布上打样，以简单的线条勾勒出抽象的纹样，制作者需要心中有形、眼里有活、手上有工"
+      ],
+      "identity_evidence": "宝山区罗泾十字挑花技艺的“以针代笔，以线作画，织就多彩非遗梦”获评全国“非遗在社区”典型案例。"
+    },
+    "related_venue_id": "SHV-187B2DBB31",
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页记载，罗泾十字挑花技艺于2007年首批入选上海市级非物质文化遗产代表性名录。",
+      "en": "The page records that Luojing cross-stitch was among the first batch listed in Shanghai's municipal intangible cultural heritage representative list in 2007.",
+      "support": "罗泾十字挑花技艺，2007年首批入选上海市级非物质文化遗产代表性名录。"
+    },
+    {
+      "zh": "网页介绍其技艺过程：正面十字交叉、背面一字点状排列，不绷架也不事先打样，以简单线条勾勒抽象纹样，要求制作者心中有形、眼里有活、手上有工。",
+      "en": "The page describes the technique: cross stitches on the front and neat dot-like stitches on the back, without a frame or prior pattern; simple lines form abstract motifs, requiring the maker to hold the design in mind, see the work and use skilled hands.",
+      "support": "正面十字交叉，背面一字点状整齐排列，不绷架、不事先在布上打样，以简单的线条勾勒出抽象的纹样，制作者需要心中有形、眼里有活、手上有工"
+    }
+  ]
+}

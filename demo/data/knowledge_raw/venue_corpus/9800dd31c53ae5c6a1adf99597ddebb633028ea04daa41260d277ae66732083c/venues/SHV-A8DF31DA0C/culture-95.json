@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-A8DF31DA0C-73b0025e3e",
+    "venue_id": "SHV-A8DF31DA0C",
+    "project_id": "",
+    "title": "广中路街道社区文化活动中心（非遗在社区示范点）：文化背景资料",
+    "url": "https://www.163.com/dy/article/K9Q8V97M0514A3B5.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.132692+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面报道，改建后的广中路街道社区文化活动中心设有非遗传承与数字体验两大特色展厅，分别聚焦非遗传承与数字文化创新。\n页面记载，展厅定期举办蜡染展、根雕艺术展、剪纸作品展等非遗主题展览，并通过实物陈列、工艺演示等形式展示技艺。",
+    "sha256": "0fef0628768e9d94a3bc8a0f0232dc70aea420284effe34b3b71667c57abf08e",
+    "source_sha256": "d3b2201753f448c6616e4edc583c49aa2e5e9aa7399c184e0626a07d3fc13cc2",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 95,
+      "original_url": "https://www.163.com/dy/article/K9Q8V97M0514A3B5.html",
+      "content_url": "https://www.163.com/dy/article/K9Q8V97M0514A3B5.html",
+      "original_title": "广中路街道文化活动中心升级，打造居民家门口的高品质文化空间|文艺演出|社区居民_网易订阅",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "非遗传承与数字体验两大特色展厅，分别聚焦非遗传承与数字文化创新",
+        "展厅定期举办的各类非遗主题展览，如蜡染展、根雕艺术展、剪纸作品展等，通过实物陈列、工艺演示等形式"
+      ],
+      "identity_evidence": "重新改建后的广中路街道社区文化活动中心，布局和空间得到了很大提升，非遗传承与数字体验两大特色展厅，分别聚焦非遗传承与数字文化创新"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-A8DF31DA0C-73b0025e3e",
+    "venue_id": "SHV-A8DF31DA0C",
+    "project_id": "",
+    "title": "Cultural background: 广中路街道社区文化活动中心（非遗在社区示范点）",
+    "url": "https://www.163.com/dy/article/K9Q8V97M0514A3B5.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.132692+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page reports that the renovated Guangzhong Road Subdistrict Community Cultural Activity Center has two featured exhibition halls, one for intangible cultural heritage and one for digital experience, focusing respectively on heritage transmission and digital cultural innovation.\nThe page records that the exhibition halls periodically hold intangible cultural heritage-themed exhibitions such as wax dyeing, root carving, and paper-cutting, presenting crafts through physical displays and craft demonstrations.",
+    "sha256": "0fef0628768e9d94a3bc8a0f0232dc70aea420284effe34b3b71667c57abf08e",
+    "source_sha256": "d3b2201753f448c6616e4edc583c49aa2e5e9aa7399c184e0626a07d3fc13cc2",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 95,
+      "original_url": "https://www.163.com/dy/article/K9Q8V97M0514A3B5.html",
+      "content_url": "https://www.163.com/dy/article/K9Q8V97M0514A3B5.html",
+      "original_title": "广中路街道文化活动中心升级，打造居民家门口的高品质文化空间|文艺演出|社区居民_网易订阅",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "非遗传承与数字体验两大特色展厅，分别聚焦非遗传承与数字文化创新",
+        "展厅定期举办的各类非遗主题展览，如蜡染展、根雕艺术展、剪纸作品展等，通过实物陈列、工艺演示等形式"
+      ],
+      "identity_evidence": "重新改建后的广中路街道社区文化活动中心，布局和空间得到了很大提升，非遗传承与数字体验两大特色展厅，分别聚焦非遗传承与数字文化创新"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面报道，改建后的广中路街道社区文化活动中心设有非遗传承与数字体验两大特色展厅，分别聚焦非遗传承与数字文化创新。",
+      "en": "The page reports that the renovated Guangzhong Road Subdistrict Community Cultural Activity Center has two featured exhibition halls, one for intangible cultural heritage and one for digital experience, focusing respectively on heritage transmission and digital cultural innovation.",
+      "support": "非遗传承与数字体验两大特色展厅，分别聚焦非遗传承与数字文化创新"
+    },
+    {
+      "zh": "页面记载，展厅定期举办蜡染展、根雕艺术展、剪纸作品展等非遗主题展览，并通过实物陈列、工艺演示等形式展示技艺。",
+      "en": "The page records that the exhibition halls periodically hold intangible cultural heritage-themed exhibitions such as wax dyeing, root carving, and paper-cutting, presenting crafts through physical displays and craft demonstrations.",
+      "support": "展厅定期举办的各类非遗主题展览，如蜡染展、根雕艺术展、剪纸作品展等，通过实物陈列、工艺演示等形式"
+    }
+  ]
+}

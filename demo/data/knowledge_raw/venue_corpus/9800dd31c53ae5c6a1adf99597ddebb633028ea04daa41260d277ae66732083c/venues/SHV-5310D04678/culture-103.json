@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-5310D04678-042be30622",
+    "venue_id": "SHV-5310D04678",
+    "project_id": "",
+    "title": "上海市沧海盐田盐文化博物馆：文化背景资料",
+    "url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%B2%A7%E6%B5%B7%E7%9B%90%E7%94%B0%E7%9B%90%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86/62883279",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.144693+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面记载，2024年5月18日该馆盐文化民俗非遗展示厅揭牌，活动主题为“传承千年盐韵 智慧启迪未来”。\n页面记载，常设展览借助展板、实物、魔墙互动和球幕体验，呈现古代金山（漕泾）制盐业兴起、鼎盛至衰落的过程。",
+    "sha256": "466662c6a36cacf6d39e5b75eb03610749b763343f07bcdf08989c111a06a2d4",
+    "source_sha256": "522dddbd3543769a4dae6a6c64e261dc2e0c1930ab5dff2f9798fc733ac22ca6",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 103,
+      "original_url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%B2%A7%E6%B5%B7%E7%9B%90%E7%94%B0%E7%9B%90%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86/62883279",
+      "content_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%B2%A7%E6%B5%B7%E7%9B%90%E7%94%B0%E7%9B%90%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86/62883279",
+      "original_title": "上海市沧海盐田盐文化博物馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2024年5月18日国际博物馆日，博物馆的盐文化民俗非遗展示厅正式揭牌，活动主题为“传承千年盐韵 智慧启迪未来”",
+        "展览采用展板图文、实物展示、魔墙大屏互动系统、球幕深度体验等多种现代技术，重现了古代金山（漕泾）地区制盐业兴起、鼎盛直至衰落的发展过程"
+      ],
+      "identity_evidence": "上海市沧海盐田盐文化博物馆为非国有博物馆，由上海漕拓实业有限公司举办"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-5310D04678-042be30622",
+    "venue_id": "SHV-5310D04678",
+    "project_id": "",
+    "title": "Cultural background: 上海市沧海盐田盐文化博物馆",
+    "url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%B2%A7%E6%B5%B7%E7%9B%90%E7%94%B0%E7%9B%90%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86/62883279",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.144693+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that the museum's salt-culture folk intangible heritage exhibition hall was unveiled on 18 May 2024 under the theme “Inheriting a Thousand Years of Salt Rhyme, Wisdom Inspiring the Future.”\nThe page records that the permanent exhibition uses display boards, objects, an interactive wall and dome experience to show the rise, peak and decline of ancient salt making in Jinshan (Caojing).",
+    "sha256": "466662c6a36cacf6d39e5b75eb03610749b763343f07bcdf08989c111a06a2d4",
+    "source_sha256": "522dddbd3543769a4dae6a6c64e261dc2e0c1930ab5dff2f9798fc733ac22ca6",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 103,
+      "original_url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%B2%A7%E6%B5%B7%E7%9B%90%E7%94%B0%E7%9B%90%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86/62883279",
+      "content_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%B2%A7%E6%B5%B7%E7%9B%90%E7%94%B0%E7%9B%90%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86/62883279",
+      "original_title": "上海市沧海盐田盐文化博物馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2024年5月18日国际博物馆日，博物馆的盐文化民俗非遗展示厅正式揭牌，活动主题为“传承千年盐韵 智慧启迪未来”",
+        "展览采用展板图文、实物展示、魔墙大屏互动系统、球幕深度体验等多种现代技术，重现了古代金山（漕泾）地区制盐业兴起、鼎盛直至衰落的发展过程"
+      ],
+      "identity_evidence": "上海市沧海盐田盐文化博物馆为非国有博物馆，由上海漕拓实业有限公司举办"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面记载，2024年5月18日该馆盐文化民俗非遗展示厅揭牌，活动主题为“传承千年盐韵 智慧启迪未来”。",
+      "en": "The page records that the museum's salt-culture folk intangible heritage exhibition hall was unveiled on 18 May 2024 under the theme “Inheriting a Thousand Years of Salt Rhyme, Wisdom Inspiring the Future.”",
+      "support": "2024年5月18日国际博物馆日，博物馆的盐文化民俗非遗展示厅正式揭牌，活动主题为“传承千年盐韵 智慧启迪未来”"
+    },
+    {
+      "zh": "页面记载，常设展览借助展板、实物、魔墙互动和球幕体验，呈现古代金山（漕泾）制盐业兴起、鼎盛至衰落的过程。",
+      "en": "The page records that the permanent exhibition uses display boards, objects, an interactive wall and dome experience to show the rise, peak and decline of ancient salt making in Jinshan (Caojing).",
+      "support": "展览采用展板图文、实物展示、魔墙大屏互动系统、球幕深度体验等多种现代技术，重现了古代金山（漕泾）地区制盐业兴起、鼎盛直至衰落的发展过程"
+    }
+  ]
+}

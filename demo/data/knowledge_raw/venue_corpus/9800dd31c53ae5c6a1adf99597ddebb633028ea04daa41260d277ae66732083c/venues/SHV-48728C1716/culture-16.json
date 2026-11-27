@@ -1,0 +1,79 @@
+{
+  "document": {
+    "id": "VCORP-SHV-48728C1716-909bcd2589",
+    "venue_id": "SHV-48728C1716",
+    "project_id": "",
+    "title": "孙佳沐容古今传承非遗技艺馆：文化背景资料",
+    "url": "https://www.sohu.com/a/966111519_120765287",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.980398+00:00",
+    "kind": "venue_culture",
+    "scope": "general_project_background",
+    "text": "关联技艺一般文化背景，不证明该场馆历史或现有服务。\n报道介绍，传统澡豆技艺传承人孙佳在虹口区工商联沙龙分享“非遗走进生活”，讲述企业将澡豆技艺与现代生活用品融合的实践。\n页面记载，企业推出“沐沐艾叶草本澡豆清洁凝露”，将传统草本配方与现代清洁需求结合，产品可用于洗头与沐浴。",
+    "sha256": "941d9cba40af4bfdf7ad8640b93d5c42211b53f66d5bed278aa39a9abff822c6",
+    "source_sha256": "5502beee081765079447d78fbf0e2a86ffa7f772e8be64ba6f0b5da5a6234886",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "source_table_recorded",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 16,
+      "original_url": "https://www.sohu.com/a/966111519_120765287",
+      "content_url": "https://www.sohu.com/a/966111519_120765287",
+      "original_title": "孙佳沐容：以“非遗+生活”融合创新，让传统技艺焕发时代生机_企业_产品_虹口区",
+      "summary_scope": "general_project_background",
+      "source_witnesses": [
+        "传统澡豆技艺传承人孙佳受邀出席，围绕“非遗走进生活”这一主题，分享企业将传统非遗技艺与现代生活用品深度融合的创新实践",
+        "孙佳在沙龙现场展示了企业最新推出的新年新品“沐沐艾叶草本澡豆清洁凝露”。该产品既可洗头亦可沐浴"
+      ],
+      "identity_evidence": "上海孙佳沐容实业集团联合创始人、传统澡豆技艺传承人孙佳"
+    },
+    "related_venue_id": "SHV-48728C1716"
+  },
+  "english": {
+    "id": "VCORP-SHV-48728C1716-909bcd2589",
+    "venue_id": "SHV-48728C1716",
+    "project_id": "",
+    "title": "Cultural background: 孙佳沐容古今传承非遗技艺馆",
+    "url": "https://www.sohu.com/a/966111519_120765287",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.980398+00:00",
+    "kind": "venue_culture",
+    "scope": "general_project_background",
+    "text": "Related craft background; not evidence of this venue history or current services.\nThe report says Sun Jia, an inheritor of the traditional zaodou bath-bean craft, spoke at a Hongkou salon about combining the craft with modern daily products under the theme “intangible heritage into life.”\nThe page records a new product, an artemisia herbal zaodou cleansing gel, which combines a traditional herbal formula with modern cleaning needs and can be used for hair and body.",
+    "sha256": "941d9cba40af4bfdf7ad8640b93d5c42211b53f66d5bed278aa39a9abff822c6",
+    "source_sha256": "5502beee081765079447d78fbf0e2a86ffa7f772e8be64ba6f0b5da5a6234886",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "source_table_recorded",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 16,
+      "original_url": "https://www.sohu.com/a/966111519_120765287",
+      "content_url": "https://www.sohu.com/a/966111519_120765287",
+      "original_title": "孙佳沐容：以“非遗+生活”融合创新，让传统技艺焕发时代生机_企业_产品_虹口区",
+      "summary_scope": "general_project_background",
+      "source_witnesses": [
+        "传统澡豆技艺传承人孙佳受邀出席，围绕“非遗走进生活”这一主题，分享企业将传统非遗技艺与现代生活用品深度融合的创新实践",
+        "孙佳在沙龙现场展示了企业最新推出的新年新品“沐沐艾叶草本澡豆清洁凝露”。该产品既可洗头亦可沐浴"
+      ],
+      "identity_evidence": "上海孙佳沐容实业集团联合创始人、传统澡豆技艺传承人孙佳"
+    },
+    "related_venue_id": "SHV-48728C1716",
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "报道介绍，传统澡豆技艺传承人孙佳在虹口区工商联沙龙分享“非遗走进生活”，讲述企业将澡豆技艺与现代生活用品融合的实践。",
+      "en": "The report says Sun Jia, an inheritor of the traditional zaodou bath-bean craft, spoke at a Hongkou salon about combining the craft with modern daily products under the theme “intangible heritage into life.”",
+      "support": "传统澡豆技艺传承人孙佳受邀出席，围绕“非遗走进生活”这一主题，分享企业将传统非遗技艺与现代生活用品深度融合的创新实践"
+    },
+    {
+      "zh": "页面记载，企业推出“沐沐艾叶草本澡豆清洁凝露”，将传统草本配方与现代清洁需求结合，产品可用于洗头与沐浴。",
+      "en": "The page records a new product, an artemisia herbal zaodou cleansing gel, which combines a traditional herbal formula with modern cleaning needs and can be used for hair and body.",
+      "support": "孙佳在沙龙现场展示了企业最新推出的新年新品“沐沐艾叶草本澡豆清洁凝露”。该产品既可洗头亦可沐浴"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-CE4E5F23A3-823a5f86d4",
+    "venue_id": "SHV-CE4E5F23A3",
+    "project_id": "",
+    "title": "黄道婆纪念公园：文化背景资料",
+    "url": "https://news.qq.com/rain/a/20231023A01UD300",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.969395+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "纪念公园由黄道婆墓、黄道婆纪念馆和乌泥泾手工棉纺织技艺培训基地三部分组成，黄道婆墓1962年列为上海市文物保护单位。\n纪念馆以“丝路女儿、技术革新、先棉鼻祖”三部分讲述黄道婆一生及纺织科普内容，展出其革新发明的纺织工具与各类棉纺织品。",
+    "sha256": "eb79ca192931e2d36b424c63a8afd72bd1a727c5a657bbf5452c3385480cada3",
+    "source_sha256": "9ec32112f762e5d532c2855acd81be38490c6a509f4efa6ceb65366fc9bd07bb",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 10,
+      "original_url": "https://news.qq.com/rain/a/20231023A01UD300",
+      "content_url": "https://news.qq.com/rain/a/20231023A01UD300",
+      "original_title": "黄道婆纪念公园全新亮相_腾讯新闻",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "1962年，黄道婆墓就被列为上海市文物保护单位",
+        "纪念馆以丝路女儿、技术革新、先棉鼻祖三部分讲述了黄道婆的一生及纺织科普内容，馆内以黄道婆革新和发明的纺织工具及各类棉纺织品等吸引着各方来客。"
+      ],
+      "identity_evidence": "黄道婆纪念公园，由黄道婆墓、黄道婆纪念馆和乌泥泾手工棉纺织技艺培训基地三部分组成"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-CE4E5F23A3-823a5f86d4",
+    "venue_id": "SHV-CE4E5F23A3",
+    "project_id": "",
+    "title": "Cultural background: 黄道婆纪念公园",
+    "url": "https://news.qq.com/rain/a/20231023A01UD300",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.969395+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The park comprises Huang Daopo's tomb, a memorial hall and a Wunijing hand cotton-spinning training base; the tomb was listed as a Shanghai protected heritage site in 1962.\nThe memorial hall presents her life and cotton textile knowledge in three sections — daughter of the Silk Road, technical innovation, ancestor of cotton — displaying her improved tools and cotton textiles.",
+    "sha256": "eb79ca192931e2d36b424c63a8afd72bd1a727c5a657bbf5452c3385480cada3",
+    "source_sha256": "9ec32112f762e5d532c2855acd81be38490c6a509f4efa6ceb65366fc9bd07bb",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 10,
+      "original_url": "https://news.qq.com/rain/a/20231023A01UD300",
+      "content_url": "https://news.qq.com/rain/a/20231023A01UD300",
+      "original_title": "黄道婆纪念公园全新亮相_腾讯新闻",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "1962年，黄道婆墓就被列为上海市文物保护单位",
+        "纪念馆以丝路女儿、技术革新、先棉鼻祖三部分讲述了黄道婆的一生及纺织科普内容，馆内以黄道婆革新和发明的纺织工具及各类棉纺织品等吸引着各方来客。"
+      ],
+      "identity_evidence": "黄道婆纪念公园，由黄道婆墓、黄道婆纪念馆和乌泥泾手工棉纺织技艺培训基地三部分组成"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "纪念公园由黄道婆墓、黄道婆纪念馆和乌泥泾手工棉纺织技艺培训基地三部分组成，黄道婆墓1962年列为上海市文物保护单位。",
+      "en": "The park comprises Huang Daopo's tomb, a memorial hall and a Wunijing hand cotton-spinning training base; the tomb was listed as a Shanghai protected heritage site in 1962.",
+      "support": "1962年，黄道婆墓就被列为上海市文物保护单位"
+    },
+    {
+      "zh": "纪念馆以“丝路女儿、技术革新、先棉鼻祖”三部分讲述黄道婆一生及纺织科普内容，展出其革新发明的纺织工具与各类棉纺织品。",
+      "en": "The memorial hall presents her life and cotton textile knowledge in three sections — daughter of the Silk Road, technical innovation, ancestor of cotton — displaying her improved tools and cotton textiles.",
+      "support": "纪念馆以丝路女儿、技术革新、先棉鼻祖三部分讲述了黄道婆的一生及纺织科普内容，馆内以黄道婆革新和发明的纺织工具及各类棉纺织品等吸引着各方来客。"
+    }
+  ]
+}

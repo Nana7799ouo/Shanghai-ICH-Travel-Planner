@@ -1,0 +1,13 @@
+{
+  "row": 4,
+  "name": "浦东非遗体验馆",
+  "url": "https://zhuanlan.zhihu.com/p/648952209",
+  "link_cell": "https://zhuanlan.zhihu.com/p/648952209",
+  "note": "",
+  "venue_id": "SHV-89A0F32DF1",
+  "canonical_name": "浦东非遗体验馆",
+  "status": "fetch_failed",
+  "error_type": "HTTPError",
+  "attempted_at": "2026-11-07T14:40:03.050206+00:00",
+  "context": ""
+}

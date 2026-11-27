@@ -1,0 +1,4930 @@
+{
+  "documents": 846,
+  "venues_total": 125,
+  "venues_cultural": 99,
+  "projects": [
+    {
+      "project_id": "Ⅰ-1",
+      "name": "江南丝竹",
+      "category": "传统音乐",
+      "units": [
+        "01-001",
+        "01-002",
+        "01-003",
+        "01-004",
+        "01-005",
+        "01-006",
+        "01-007",
+        "01-008",
+        "01-009",
+        "01-010",
+        "01-011",
+        "01-012",
+        "01-013",
+        "01-014"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=1&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        372
+      ],
+      "document_id": "PROJECT-1"
+    },
+    {
+      "project_id": "Ⅰ-3",
+      "name": "上海港码头号子",
+      "category": "传统音乐",
+      "units": [
+        "01-015",
+        "01-016"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=13&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        13,
+        14
+      ],
+      "document_id": "PROJECT-13"
+    },
+    {
+      "project_id": "Ⅰ-4",
+      "name": "上海道教音乐",
+      "category": "传统音乐",
+      "units": [
+        "01-017",
+        "01-018"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=15&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        15,
+        16
+      ],
+      "document_id": "PROJECT-15"
+    },
+    {
+      "project_id": "Ⅰ-5",
+      "name": "江南孙氏二胡艺术",
+      "category": "传统音乐",
+      "units": [
+        "01-019"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=17&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        17
+      ],
+      "mapping_note": "Official project code matches; registry title variant maps to 孙文明民间二胡曲及演奏技艺",
+      "document_id": "PROJECT-17"
+    },
+    {
+      "project_id": "Ⅰ-6",
+      "name": "泗泾十锦细锣鼓",
+      "category": "传统音乐",
+      "units": [
+        "01-020"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=18&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        18
+      ],
+      "document_id": "PROJECT-18"
+    },
+    {
+      "project_id": "Ⅰ-7",
+      "name": "琵琶艺术（瀛洲古调派）",
+      "category": "传统音乐",
+      "units": [
+        "01-021"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=19&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        19
+      ],
+      "document_id": "PROJECT-19"
+    },
+    {
+      "project_id": "Ⅰ-8",
+      "name": "琵琶艺术（浦东派）",
+      "category": "传统音乐",
+      "units": [
+        "01-022"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=20&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        20
+      ],
+      "document_id": "PROJECT-20"
+    },
+    {
+      "project_id": "Ⅰ-9",
+      "name": "海派锣鼓",
+      "category": "传统音乐",
+      "units": [
+        "01-023",
+        "01-024"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=21&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        21,
+        22
+      ],
+      "document_id": "PROJECT-21"
+    },
+    {
+      "project_id": "Ⅰ-10",
+      "name": "华漕小锣鼓",
+      "category": "传统音乐",
+      "units": [
+        "01-025"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=23&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        23
+      ],
+      "document_id": "PROJECT-23"
+    },
+    {
+      "project_id": "Ⅰ-11",
+      "name": "古琴艺术",
+      "category": "传统音乐",
+      "units": [
+        "01-026",
+        "01-027",
+        "01-028",
+        "01-029"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=24&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        24,
+        25,
+        373,
+        374
+      ],
+      "document_id": "PROJECT-24"
+    },
+    {
+      "project_id": "Ⅰ-12",
+      "name": "上海玉佛禅寺传统梵呗艺术",
+      "category": "传统音乐",
+      "units": [
+        "01-030"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=26&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        26
+      ],
+      "document_id": "PROJECT-26"
+    },
+    {
+      "project_id": "Ⅰ-13",
+      "name": "崇明吹打乐",
+      "category": "传统音乐",
+      "units": [
+        "01-031"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=27&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        27
+      ],
+      "document_id": "PROJECT-27"
+    },
+    {
+      "project_id": "Ⅰ-14",
+      "name": "浦东山歌",
+      "category": "传统音乐",
+      "units": [
+        "01-032"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=28&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        28
+      ],
+      "document_id": "PROJECT-28"
+    },
+    {
+      "project_id": "Ⅰ-15",
+      "name": "上海工人大锣鼓",
+      "category": "传统音乐",
+      "units": [
+        "01-033"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=29&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        29
+      ],
+      "document_id": "PROJECT-29"
+    },
+    {
+      "project_id": "Ⅰ-16",
+      "name": "浙派古筝艺术",
+      "category": "传统音乐",
+      "units": [
+        "01-034"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=30&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        30
+      ],
+      "document_id": "PROJECT-30"
+    },
+    {
+      "project_id": "Ⅰ-17",
+      "name": "竹笛艺术",
+      "category": "传统音乐",
+      "units": [
+        "01-035"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=371&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        371
+      ],
+      "document_id": "PROJECT-371"
+    },
+    {
+      "project_id": "Ⅱ-1",
+      "name": "奉贤滚灯",
+      "category": "传统舞蹈",
+      "units": [
+        "02-001"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=31&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        31
+      ],
+      "document_id": "PROJECT-31"
+    },
+    {
+      "project_id": "Ⅱ-2",
+      "name": "马桥手狮舞",
+      "category": "传统舞蹈",
+      "units": [
+        "02-002"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=32&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        32
+      ],
+      "document_id": "PROJECT-32"
+    },
+    {
+      "project_id": "Ⅱ-3",
+      "name": "卖盐茶",
+      "category": "传统舞蹈",
+      "units": [
+        "02-003"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=33&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        33
+      ],
+      "document_id": "PROJECT-33"
+    },
+    {
+      "project_id": "Ⅱ-4",
+      "name": "花篮马灯舞",
+      "category": "传统舞蹈",
+      "units": [
+        "02-004"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=34&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        34
+      ],
+      "document_id": "PROJECT-34"
+    },
+    {
+      "project_id": "Ⅱ-5",
+      "name": "打莲湘",
+      "category": "传统舞蹈",
+      "units": [
+        "02-005",
+        "02-006",
+        "02-007"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=35&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        35,
+        36,
+        37
+      ],
+      "document_id": "PROJECT-35"
+    },
+    {
+      "project_id": "Ⅱ-6",
+      "name": "花篮灯舞",
+      "category": "传统舞蹈",
+      "units": [
+        "02-008"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=38&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        38
+      ],
+      "document_id": "PROJECT-38"
+    },
+    {
+      "project_id": "Ⅱ-8",
+      "name": "调狮子",
+      "category": "传统舞蹈",
+      "units": [
+        "02-009"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=40&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        40
+      ],
+      "document_id": "PROJECT-40"
+    },
+    {
+      "project_id": "Ⅱ-9",
+      "name": "腰鼓",
+      "category": "传统舞蹈",
+      "units": [
+        "02-010"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=41&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        41
+      ],
+      "document_id": "PROJECT-41"
+    },
+    {
+      "project_id": "Ⅱ-10",
+      "name": "鲤鱼跳龙门",
+      "category": "传统舞蹈",
+      "units": [
+        "02-011"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=42&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        42
+      ],
+      "document_id": "PROJECT-42"
+    },
+    {
+      "project_id": "Ⅵ-1",
+      "name": "浦东绕龙灯",
+      "category": "传统舞蹈",
+      "units": [
+        "02-012"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=43&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        43
+      ],
+      "document_id": "PROJECT-43"
+    },
+    {
+      "project_id": "Ⅹ-6",
+      "name": "舞草龙",
+      "category": "传统舞蹈",
+      "units": [
+        "02-013"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=44&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        44
+      ],
+      "document_id": "PROJECT-44"
+    },
+    {
+      "project_id": "Ⅲ-1",
+      "name": "昆曲",
+      "category": "传统戏剧",
+      "units": [
+        "03-001"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=45&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        45
+      ],
+      "document_id": "PROJECT-45"
+    },
+    {
+      "project_id": "Ⅲ-2",
+      "name": "京剧",
+      "category": "传统戏剧",
+      "units": [
+        "03-002"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=46&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        46
+      ],
+      "document_id": "PROJECT-46"
+    },
+    {
+      "project_id": "Ⅲ-3",
+      "name": "越剧",
+      "category": "传统戏剧",
+      "units": [
+        "03-003",
+        "03-004"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=47&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        47,
+        48
+      ],
+      "document_id": "PROJECT-47"
+    },
+    {
+      "project_id": "Ⅲ-4",
+      "name": "沪剧",
+      "category": "传统戏剧",
+      "units": [
+        "03-005",
+        "03-006",
+        "03-007",
+        "03-008",
+        "03-009"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=49&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "document_id": "PROJECT-49"
+    },
+    {
+      "project_id": "Ⅲ-5",
+      "name": "淮剧",
+      "category": "传统戏剧",
+      "units": [
+        "03-010"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=54&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        54
+      ],
+      "document_id": "PROJECT-54"
+    },
+    {
+      "project_id": "Ⅲ-6",
+      "name": "皮影戏",
+      "category": "传统戏剧",
+      "units": [
+        "03-011",
+        "03-012",
+        "03-013",
+        "03-014"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=55&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        55,
+        56,
+        57,
+        58
+      ],
+      "document_id": "PROJECT-55"
+    },
+    {
+      "project_id": "Ⅲ-7",
+      "name": "奉贤山歌剧",
+      "category": "传统戏剧",
+      "units": [
+        "03-015"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=59&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        59
+      ],
+      "document_id": "PROJECT-59"
+    },
+    {
+      "project_id": "Ⅲ-8",
+      "name": "扁担戏",
+      "category": "传统戏剧",
+      "units": [
+        "03-016"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=60&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        60
+      ],
+      "document_id": "PROJECT-60"
+    },
+    {
+      "project_id": "Ⅲ-9",
+      "name": "滑稽戏",
+      "category": "传统戏剧",
+      "units": [
+        "03-017"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=61&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        61
+      ],
+      "document_id": "PROJECT-61"
+    },
+    {
+      "project_id": "Ⅲ-10",
+      "name": "海派木偶戏",
+      "category": "传统戏剧",
+      "units": [
+        "03-018"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=62&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        62
+      ],
+      "document_id": "PROJECT-62"
+    },
+    {
+      "project_id": "Ⅳ-1",
+      "name": "锣鼓书",
+      "category": "曲艺",
+      "units": [
+        "04-001"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=63&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        63
+      ],
+      "document_id": "PROJECT-63"
+    },
+    {
+      "project_id": "Ⅳ-2",
+      "name": "评弹",
+      "category": "曲艺",
+      "units": [
+        "04-002",
+        "04-003"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=64&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        64,
+        65
+      ],
+      "document_id": "PROJECT-64"
+    },
+    {
+      "project_id": "Ⅳ-3",
+      "name": "浦东说书",
+      "category": "曲艺",
+      "units": [
+        "04-004"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=66&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        66
+      ],
+      "document_id": "PROJECT-66"
+    },
+    {
+      "project_id": "Ⅳ-4",
+      "name": "独脚戏",
+      "category": "曲艺",
+      "units": [
+        "04-005"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=67&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        67
+      ],
+      "document_id": "PROJECT-67"
+    },
+    {
+      "project_id": "Ⅳ-5",
+      "name": "宣卷",
+      "category": "曲艺",
+      "units": [
+        "04-006",
+        "04-007"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=68&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        68,
+        69
+      ],
+      "document_id": "PROJECT-68"
+    },
+    {
+      "project_id": "",
+      "name": "浦东宣卷",
+      "category": "曲艺",
+      "units": [
+        "04-008",
+        "05-017",
+        "06-013",
+        "06-014",
+        "06-015",
+        "07-013",
+        "07-014",
+        "07-022",
+        "07-036",
+        "07-037",
+        "07-038",
+        "07-056",
+        "08-018",
+        "08-021",
+        "08-022",
+        "08-031",
+        "08-042",
+        "08-043",
+        "08-044",
+        "08-071",
+        "08-072",
+        "08-073",
+        "08-087",
+        "08-088",
+        "08-096",
+        "08-097",
+        "08-103",
+        "08-104",
+        "08-105",
+        "08-107",
+        "08-113",
+        "08-114",
+        "09-005",
+        "09-006",
+        "09-007",
+        "09-012",
+        "09-013",
+        "09-014",
+        "09-015",
+        "09-016",
+        "09-017",
+        "09-018",
+        "09-019",
+        "09-020",
+        "09-023",
+        "09-024",
+        "09-030",
+        "09-033",
+        "09-034",
+        "09-036",
+        "09-037",
+        "09-038",
+        "09-040",
+        "09-046",
+        "09-048",
+        "10-002",
+        "10-004",
+        "10-006"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=70&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        70
+      ],
+      "document_id": "PROJECT-70"
+    },
+    {
+      "project_id": "Ⅳ-6",
+      "name": "上海说唱",
+      "category": "曲艺",
+      "units": [
+        "04-009",
+        "04-010"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=71&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        71,
+        72
+      ],
+      "document_id": "PROJECT-71"
+    },
+    {
+      "project_id": "Ⅴ-1",
+      "name": "白杨村山歌",
+      "category": "民间文学",
+      "units": [
+        "05-001"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=73&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        73
+      ],
+      "document_id": "PROJECT-73"
+    },
+    {
+      "project_id": "Ⅴ-2",
+      "name": "浦东地区哭嫁哭丧歌",
+      "category": "民间文学",
+      "units": [
+        "05-002"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=74&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        74
+      ],
+      "document_id": "PROJECT-74"
+    },
+    {
+      "project_id": "Ⅴ-3",
+      "name": "沪谚",
+      "category": "民间文学",
+      "units": [
+        "05-003"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=75&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        75
+      ],
+      "document_id": "PROJECT-75"
+    },
+    {
+      "project_id": "Ⅴ-4",
+      "name": "沪上闻人名宅掌故与口碑",
+      "category": "民间文学",
+      "units": [
+        "05-004"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=76&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        76
+      ],
+      "document_id": "PROJECT-76"
+    },
+    {
+      "project_id": "Ⅴ-5",
+      "name": "上海花样经",
+      "category": "民间文学",
+      "units": [
+        "05-005"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=77&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        77
+      ],
+      "document_id": "PROJECT-77"
+    },
+    {
+      "project_id": "Ⅴ-6",
+      "name": "崇明山歌",
+      "category": "民间文学",
+      "units": [
+        "05-006"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=78&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        78
+      ],
+      "document_id": "PROJECT-78"
+    },
+    {
+      "project_id": "Ⅴ-7",
+      "name": "新浜山歌",
+      "category": "民间文学",
+      "units": [
+        "05-007"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=79&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        79
+      ],
+      "document_id": "PROJECT-79"
+    },
+    {
+      "project_id": "Ⅴ-8",
+      "name": "杨瑟严的故事",
+      "category": "民间文学",
+      "units": [
+        "05-008"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=80&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        80
+      ],
+      "document_id": "PROJECT-80"
+    },
+    {
+      "project_id": "Ⅴ-9",
+      "name": "萧泾寺传说",
+      "category": "民间文学",
+      "units": [
+        "05-009"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=81&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        81
+      ],
+      "document_id": "PROJECT-81"
+    },
+    {
+      "project_id": "Ⅴ-10",
+      "name": "小刀会传说",
+      "category": "民间文学",
+      "units": [
+        "05-010"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=82&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        82
+      ],
+      "document_id": "PROJECT-82"
+    },
+    {
+      "project_id": "Ⅴ-11",
+      "name": "上海绕口令",
+      "category": "民间文学",
+      "units": [
+        "05-011"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=83&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        83
+      ],
+      "document_id": "PROJECT-83"
+    },
+    {
+      "project_id": "Ⅴ-12",
+      "name": "川沙民间故事",
+      "category": "民间文学",
+      "units": [
+        "05-012"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=84&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        84
+      ],
+      "document_id": "PROJECT-84"
+    },
+    {
+      "project_id": "Ⅴ-13",
+      "name": "淀山湖传说",
+      "category": "民间文学",
+      "units": [
+        "05-013"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=85&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        85
+      ],
+      "document_id": "PROJECT-85"
+    },
+    {
+      "project_id": "Ⅴ-14",
+      "name": "崇明俗语",
+      "category": "民间文学",
+      "units": [
+        "05-014"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=86&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        86
+      ],
+      "document_id": "PROJECT-86"
+    },
+    {
+      "project_id": "Ⅴ-15",
+      "name": "曹路民间故事",
+      "category": "民间文学",
+      "units": [
+        "05-015"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=87&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        87
+      ],
+      "document_id": "PROJECT-87"
+    },
+    {
+      "project_id": "Ⅰ-2",
+      "name": "吴歌",
+      "category": "民间文学",
+      "units": [
+        "05-016"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=88&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        88
+      ],
+      "document_id": "PROJECT-88"
+    },
+    {
+      "project_id": "Ⅴ-16",
+      "name": "灯谜",
+      "category": "民间文学",
+      "units": [
+        "05-018",
+        "05-019"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=375&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        375,
+        376
+      ],
+      "document_id": "PROJECT-375"
+    },
+    {
+      "project_id": "Ⅴ-17",
+      "name": "上海童谣",
+      "category": "民间文学",
+      "units": [
+        "05-020"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=377&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        377
+      ],
+      "document_id": "PROJECT-377"
+    },
+    {
+      "project_id": "Ⅵ-2",
+      "name": "鸟哨",
+      "category": "传统体育、游艺与杂技",
+      "units": [
+        "06-001",
+        "06-002"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=90&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        90,
+        91
+      ],
+      "document_id": "PROJECT-90"
+    },
+    {
+      "project_id": "Ⅵ-3",
+      "name": "耍石担石锁",
+      "category": "传统体育、游艺与杂技",
+      "units": [
+        "06-003"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=92&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        92
+      ],
+      "document_id": "PROJECT-92"
+    },
+    {
+      "project_id": "Ⅵ-4",
+      "name": "摇快船",
+      "category": "传统体育、游艺与杂技",
+      "units": [
+        "06-004"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=93&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        93
+      ],
+      "document_id": "PROJECT-93"
+    },
+    {
+      "project_id": "Ⅵ-6",
+      "name": "练功十八法",
+      "category": "传统体育、游艺与杂技",
+      "units": [
+        "06-005"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=94&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        94
+      ],
+      "document_id": "PROJECT-94"
+    },
+    {
+      "project_id": "Ⅵ-7",
+      "name": "海派杂技",
+      "category": "传统体育、游艺与杂技",
+      "units": [
+        "06-006"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=95&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        95
+      ],
+      "document_id": "PROJECT-95"
+    },
+    {
+      "project_id": "Ⅵ-8",
+      "name": "海派魔术",
+      "category": "传统体育、游艺与杂技",
+      "units": [
+        "06-007"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=96&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        96
+      ],
+      "document_id": "PROJECT-96"
+    },
+    {
+      "project_id": "Ⅵ-9",
+      "name": "绵拳",
+      "category": "传统体育、游艺与杂技",
+      "units": [
+        "06-008",
+        "06-009"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=97&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        97,
+        380
+      ],
+      "document_id": "PROJECT-97"
+    },
+    {
+      "project_id": "Ⅵ-10",
+      "name": "益智图",
+      "category": "传统体育、游艺与杂技",
+      "units": [
+        "06-010"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=98&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        98
+      ],
+      "document_id": "PROJECT-98"
+    },
+    {
+      "project_id": "Ⅵ-11",
+      "name": "船拳",
+      "category": "传统体育、游艺与杂技",
+      "units": [
+        "06-011"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=99&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        99
+      ],
+      "document_id": "PROJECT-99"
+    },
+    {
+      "project_id": "Ⅵ-12",
+      "name": "太极拳（吴氏太极拳）",
+      "category": "传统体育、游艺与杂技",
+      "units": [
+        "06-012"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=100&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        100,
+        101,
+        102,
+        103
+      ],
+      "mapping_note": "Official project code matches; registry title variant maps to 太极拳",
+      "document_id": "PROJECT-100"
+    },
+    {
+      "project_id": "Ⅵ-13",
+      "name": "卢氏心意拳",
+      "category": "传统体育、游艺与杂技",
+      "units": [
+        "06-016"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=104&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        104
+      ],
+      "document_id": "PROJECT-104"
+    },
+    {
+      "project_id": "Ⅵ-14",
+      "name": "打花棍",
+      "category": "传统体育、游艺与杂技",
+      "units": [
+        "06-017"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=105&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        105
+      ],
+      "document_id": "PROJECT-105"
+    },
+    {
+      "project_id": "Ⅵ-15",
+      "name": "八卦掌",
+      "category": "传统体育、游艺与杂技",
+      "units": [
+        "06-018"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=106&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        106
+      ],
+      "document_id": "PROJECT-106"
+    },
+    {
+      "project_id": "Ⅵ-16",
+      "name": "形意拳",
+      "category": "传统体育、游艺与杂技",
+      "units": [
+        "06-019",
+        "06-020"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=107&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        107,
+        108
+      ],
+      "document_id": "PROJECT-107"
+    },
+    {
+      "project_id": "Ⅵ-17",
+      "name": "查拳",
+      "category": "传统体育、游艺与杂技",
+      "units": [
+        "06-021"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=109&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        109
+      ],
+      "document_id": "PROJECT-109"
+    },
+    {
+      "project_id": "Ⅹ-1",
+      "name": "精武武术",
+      "category": "传统体育、游艺与杂技",
+      "units": [
+        "06-022"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=110&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        110
+      ],
+      "document_id": "PROJECT-110"
+    },
+    {
+      "project_id": "Ⅵ-18",
+      "name": "华拳",
+      "category": "传统体育、游艺与杂技",
+      "units": [
+        "06-023"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=378&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        378
+      ],
+      "document_id": "PROJECT-378"
+    },
+    {
+      "project_id": "Ⅵ-19",
+      "name": "风筝制作与放飞技艺",
+      "category": "传统体育、游艺与杂技",
+      "units": [
+        "06-024"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=379&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        379
+      ],
+      "document_id": "PROJECT-379"
+    },
+    {
+      "project_id": "Ⅶ-1",
+      "name": "顾绣",
+      "category": "传统美术",
+      "units": [
+        "07-001",
+        "07-002"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=111&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        111,
+        385
+      ],
+      "document_id": "PROJECT-111"
+    },
+    {
+      "project_id": "Ⅶ-2",
+      "name": "嘉定竹刻",
+      "category": "传统美术",
+      "units": [
+        "07-003"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=112&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        112
+      ],
+      "document_id": "PROJECT-112"
+    },
+    {
+      "project_id": "Ⅶ-3",
+      "name": "黄杨木雕",
+      "category": "传统美术",
+      "units": [
+        "07-004"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=113&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        113
+      ],
+      "document_id": "PROJECT-113"
+    },
+    {
+      "project_id": "Ⅶ-4",
+      "name": "上海剪纸",
+      "category": "传统美术",
+      "units": [
+        "07-005",
+        "07-006",
+        "07-007",
+        "07-008",
+        "07-009",
+        "07-010",
+        "07-011"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=114&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "document_id": "PROJECT-114"
+    },
+    {
+      "project_id": "Ⅶ-5",
+      "name": "上海面人赵",
+      "category": "传统美术",
+      "units": [
+        "07-012"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=121&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        121
+      ],
+      "document_id": "PROJECT-121"
+    },
+    {
+      "project_id": "Ⅶ-6",
+      "name": "上海灯彩",
+      "category": "传统美术",
+      "units": [
+        "07-015",
+        "07-016"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=124&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        124,
+        125
+      ],
+      "document_id": "PROJECT-124"
+    },
+    {
+      "project_id": "Ⅶ-7",
+      "name": "连环画",
+      "category": "传统美术",
+      "units": [
+        "07-017",
+        "07-018",
+        "07-019",
+        "07-020"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=126&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        126,
+        127,
+        128,
+        129
+      ],
+      "document_id": "PROJECT-126"
+    },
+    {
+      "project_id": "Ⅶ-8",
+      "name": "农民画（金山农民画）",
+      "category": "传统美术",
+      "units": [
+        "07-021"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=130&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        130
+      ],
+      "document_id": "PROJECT-130"
+    },
+    {
+      "project_id": "Ⅶ-9",
+      "name": "灶花",
+      "category": "传统美术",
+      "units": [
+        "07-023",
+        "07-024"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=132&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        132,
+        133
+      ],
+      "document_id": "PROJECT-132"
+    },
+    {
+      "project_id": "Ⅶ-10",
+      "name": "奉贤乡土纸艺",
+      "category": "传统美术",
+      "units": [
+        "07-025"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=134&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        134
+      ],
+      "document_id": "PROJECT-134"
+    },
+    {
+      "project_id": "Ⅶ-11",
+      "name": "罗店彩灯",
+      "category": "传统美术",
+      "units": [
+        "07-026"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=135&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        135
+      ],
+      "document_id": "PROJECT-135"
+    },
+    {
+      "project_id": "Ⅶ-12",
+      "name": "吹塑纸版画",
+      "category": "传统美术",
+      "units": [
+        "07-027"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=136&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        136
+      ],
+      "document_id": "PROJECT-136"
+    },
+    {
+      "project_id": "Ⅶ-13",
+      "name": "石雕",
+      "category": "传统美术",
+      "units": [
+        "07-028",
+        "07-029",
+        "07-030"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=137&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        137,
+        138,
+        139
+      ],
+      "document_id": "PROJECT-137"
+    },
+    {
+      "project_id": "Ⅶ-14",
+      "name": "月份牌年画",
+      "category": "传统美术",
+      "units": [
+        "07-031",
+        "07-032"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=140&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        140,
+        141
+      ],
+      "document_id": "PROJECT-140"
+    },
+    {
+      "project_id": "Ⅶ-15",
+      "name": "紫檀雕刻",
+      "category": "传统美术",
+      "units": [
+        "07-033",
+        "07-034"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=142&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        142,
+        143
+      ],
+      "document_id": "PROJECT-142"
+    },
+    {
+      "project_id": "Ⅶ-16",
+      "name": "海派玉雕",
+      "category": "传统美术",
+      "units": [
+        "07-035"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=144&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        144
+      ],
+      "document_id": "PROJECT-144"
+    },
+    {
+      "project_id": "Ⅶ-17",
+      "name": "象牙篾丝编织",
+      "category": "传统美术",
+      "units": [
+        "07-039"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=148&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        148
+      ],
+      "document_id": "PROJECT-148"
+    },
+    {
+      "project_id": "Ⅶ-18",
+      "name": "上海绒绣",
+      "category": "传统美术",
+      "units": [
+        "07-040",
+        "07-041",
+        "07-042",
+        "07-043"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=149&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        149,
+        150,
+        151,
+        152
+      ],
+      "document_id": "PROJECT-149"
+    },
+    {
+      "project_id": "Ⅶ-19",
+      "name": "棕榈叶编织",
+      "category": "传统美术",
+      "units": [
+        "07-044"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=153&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        153
+      ],
+      "document_id": "PROJECT-153"
+    },
+    {
+      "project_id": "Ⅶ-20",
+      "name": "建筑微雕",
+      "category": "传统美术",
+      "units": [
+        "07-045"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=154&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        154
+      ],
+      "document_id": "PROJECT-154"
+    },
+    {
+      "project_id": "Ⅶ-21",
+      "name": "上海宣传画",
+      "category": "传统美术",
+      "units": [
+        "07-046"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=155&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        155
+      ],
+      "document_id": "PROJECT-155"
+    },
+    {
+      "project_id": "Ⅶ-22",
+      "name": "烙画",
+      "category": "传统美术",
+      "units": [
+        "07-047"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=156&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        156
+      ],
+      "document_id": "PROJECT-156"
+    },
+    {
+      "project_id": "Ⅶ-23",
+      "name": "上海细刻",
+      "category": "传统美术",
+      "units": [
+        "07-048",
+        "07-049"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=157&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        157,
+        158
+      ],
+      "document_id": "PROJECT-157"
+    },
+    {
+      "project_id": "Ⅶ-24",
+      "name": "海派紫砂艺术",
+      "category": "传统美术",
+      "units": [
+        "07-050",
+        "07-051"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=386&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        386,
+        159
+      ],
+      "document_id": "PROJECT-386"
+    },
+    {
+      "project_id": "Ⅶ-25",
+      "name": "印章艺术雕刻",
+      "category": "传统美术",
+      "units": [
+        "07-052"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=160&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        160
+      ],
+      "document_id": "PROJECT-160"
+    },
+    {
+      "project_id": "Ⅶ-26",
+      "name": "瓷刻",
+      "category": "传统美术",
+      "units": [
+        "07-053",
+        "07-054"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=161&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        161,
+        162
+      ],
+      "document_id": "PROJECT-161"
+    },
+    {
+      "project_id": "Ⅶ-27",
+      "name": "奉城木雕",
+      "category": "传统美术",
+      "units": [
+        "07-055"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=163&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        163
+      ],
+      "document_id": "PROJECT-163"
+    },
+    {
+      "project_id": "Ⅶ-28",
+      "name": "上海砚刻",
+      "category": "传统美术",
+      "units": [
+        "07-057"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=164&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        164
+      ],
+      "document_id": "PROJECT-164"
+    },
+    {
+      "project_id": "Ⅶ-29",
+      "name": "海派瓷艺",
+      "category": "传统美术",
+      "units": [
+        "07-058"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=165&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        165
+      ],
+      "document_id": "PROJECT-165"
+    },
+    {
+      "project_id": "Ⅶ-30",
+      "name": "海上书法",
+      "category": "传统美术",
+      "units": [
+        "07-059"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=166&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        166
+      ],
+      "document_id": "PROJECT-166"
+    },
+    {
+      "project_id": "Ⅶ-31",
+      "name": "上海牙雕",
+      "category": "传统美术",
+      "units": [
+        "07-060"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=167&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        167
+      ],
+      "document_id": "PROJECT-167"
+    },
+    {
+      "project_id": "Ⅶ-32",
+      "name": "帛画",
+      "category": "传统美术",
+      "units": [
+        "07-061"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=168&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        168
+      ],
+      "document_id": "PROJECT-168"
+    },
+    {
+      "project_id": "Ⅶ-33",
+      "name": "海派盆景技艺",
+      "category": "传统美术",
+      "units": [
+        "07-062",
+        "07-063"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=388&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        388,
+        169
+      ],
+      "document_id": "PROJECT-388"
+    },
+    {
+      "project_id": "Ⅶ-34",
+      "name": "微型明清家具制作技艺",
+      "category": "传统美术",
+      "units": [
+        "07-064"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=170&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        170
+      ],
+      "document_id": "PROJECT-170"
+    },
+    {
+      "project_id": "Ⅶ-35",
+      "name": "根雕",
+      "category": "传统美术",
+      "units": [
+        "07-065",
+        "07-066"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=171&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        171,
+        172
+      ],
+      "document_id": "PROJECT-171"
+    },
+    {
+      "project_id": "Ⅶ-36",
+      "name": "琉璃烧制技艺",
+      "category": "传统美术",
+      "units": [
+        "07-067",
+        "07-068"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=173&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        173,
+        174
+      ],
+      "document_id": "PROJECT-173"
+    },
+    {
+      "project_id": "Ⅶ-37",
+      "name": "海派插花",
+      "category": "传统美术",
+      "units": [
+        "07-069"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=175&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        175
+      ],
+      "document_id": "PROJECT-175"
+    },
+    {
+      "project_id": "Ⅷ-20",
+      "name": "徐行草编",
+      "category": "传统美术",
+      "units": [
+        "07-070"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=176&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        176
+      ],
+      "document_id": "PROJECT-176"
+    },
+    {
+      "project_id": "Ⅶ-38",
+      "name": "上海丝绣",
+      "category": "传统美术",
+      "units": [
+        "07-071",
+        "07-072"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=381&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        381,
+        382
+      ],
+      "document_id": "PROJECT-381"
+    },
+    {
+      "project_id": "Ⅶ-39",
+      "name": "蛋雕",
+      "category": "传统美术",
+      "units": [
+        "07-073"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=383&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        383
+      ],
+      "document_id": "PROJECT-383"
+    },
+    {
+      "project_id": "Ⅶ-40",
+      "name": "水印版画",
+      "category": "传统美术",
+      "units": [
+        "07-074"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=384&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        384
+      ],
+      "document_id": "PROJECT-384"
+    },
+    {
+      "project_id": "Ⅷ-1",
+      "name": "乌泥泾手工棉纺织技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-001"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=177&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        177
+      ],
+      "document_id": "PROJECT-177"
+    },
+    {
+      "project_id": "Ⅷ-2",
+      "name": "朵云轩木版水印技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-002"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=178&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        178
+      ],
+      "document_id": "PROJECT-178"
+    },
+    {
+      "project_id": "Ⅷ-3",
+      "name": "老凤祥金银细工制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-003"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=179&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        179
+      ],
+      "document_id": "PROJECT-179"
+    },
+    {
+      "project_id": "Ⅷ-4",
+      "name": "杏花楼广式月饼制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-004"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=180&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        180
+      ],
+      "document_id": "PROJECT-180"
+    },
+    {
+      "project_id": "Ⅷ-5",
+      "name": "培罗蒙奉帮裁缝技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-005"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=181&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        181
+      ],
+      "document_id": "PROJECT-181"
+    },
+    {
+      "project_id": "Ⅷ-6",
+      "name": "亨生奉帮裁缝技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-006"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=182&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        182
+      ],
+      "document_id": "PROJECT-182"
+    },
+    {
+      "project_id": "Ⅷ-7",
+      "name": "鼎丰乳腐酿造工艺",
+      "category": "传统技艺",
+      "units": [
+        "08-007"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=183&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        183
+      ],
+      "document_id": "PROJECT-183"
+    },
+    {
+      "project_id": "Ⅷ-8",
+      "name": "南翔小笼馒头制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-008",
+        "08-009"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=184&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        184,
+        185
+      ],
+      "document_id": "PROJECT-184"
+    },
+    {
+      "project_id": "Ⅷ-9",
+      "name": "功德林素食制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-010"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=186&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        186
+      ],
+      "document_id": "PROJECT-186"
+    },
+    {
+      "project_id": "Ⅷ-10",
+      "name": "绿杨村川扬菜点制作工艺",
+      "category": "传统技艺",
+      "units": [
+        "08-011"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=187&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        187
+      ],
+      "document_id": "PROJECT-187"
+    },
+    {
+      "project_id": "Ⅷ-11",
+      "name": "凯司令蛋糕制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-012"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=188&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        188
+      ],
+      "document_id": "PROJECT-188"
+    },
+    {
+      "project_id": "Ⅷ-12",
+      "name": "海派旗袍制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-013",
+        "08-014"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=189&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        189,
+        190
+      ],
+      "document_id": "PROJECT-189"
+    },
+    {
+      "project_id": "Ⅷ-13",
+      "name": "钱币生产的手工雕刻技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-015"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=191&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        191
+      ],
+      "document_id": "PROJECT-191"
+    },
+    {
+      "project_id": "Ⅷ-14",
+      "name": "钩针编织技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-016"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=192&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        192
+      ],
+      "document_id": "PROJECT-192"
+    },
+    {
+      "project_id": "Ⅷ-15",
+      "name": "印泥制作技艺（鲁庵印泥制作技艺）",
+      "category": "传统技艺",
+      "units": [
+        "08-017"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=193&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        193
+      ],
+      "document_id": "PROJECT-193"
+    },
+    {
+      "project_id": "Ⅷ-16",
+      "name": "中式服装制作技艺（中式女装制作技艺）",
+      "category": "传统技艺",
+      "units": [
+        "08-019",
+        "08-020"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=195&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        195,
+        196
+      ],
+      "document_id": "PROJECT-195"
+    },
+    {
+      "project_id": "Ⅷ-17",
+      "name": "钱万隆酱油酿造技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-023"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=198&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        198
+      ],
+      "document_id": "PROJECT-198"
+    },
+    {
+      "project_id": "Ⅷ-18",
+      "name": "王家沙本帮点心制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-024"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=199&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        199
+      ],
+      "document_id": "PROJECT-199"
+    },
+    {
+      "project_id": "Ⅷ-19",
+      "name": "三林刺绣技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-025"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=200&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        200
+      ],
+      "document_id": "PROJECT-200"
+    },
+    {
+      "project_id": "Ⅷ-21",
+      "name": "罗泾十字挑花技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-026"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=201&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        201
+      ],
+      "document_id": "PROJECT-201"
+    },
+    {
+      "project_id": "Ⅷ-22",
+      "name": "上海黄酒传统酿造技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-027"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=202&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        202
+      ],
+      "document_id": "PROJECT-202"
+    },
+    {
+      "project_id": "Ⅷ-23",
+      "name": "枫泾丁蹄制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-028"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=203&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        203
+      ],
+      "document_id": "PROJECT-203"
+    },
+    {
+      "project_id": "Ⅷ-24",
+      "name": "高桥松饼制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-029"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=204&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        204
+      ],
+      "document_id": "PROJECT-204"
+    },
+    {
+      "project_id": "Ⅷ-25",
+      "name": "羊肉加工技艺（真如羊肉加工技艺）",
+      "category": "传统技艺",
+      "units": [
+        "08-030"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=205&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        205
+      ],
+      "document_id": "PROJECT-205"
+    },
+    {
+      "project_id": "Ⅷ-26",
+      "name": "马陆篾竹编织技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-032"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=207&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        207
+      ],
+      "document_id": "PROJECT-207"
+    },
+    {
+      "project_id": "Ⅷ-27",
+      "name": "龙凤旗袍手工制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-033"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=208&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        208
+      ],
+      "document_id": "PROJECT-208"
+    },
+    {
+      "project_id": "Ⅷ-28",
+      "name": "石库门里弄建筑营造技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-034",
+        "08-035"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=402&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        402,
+        209
+      ],
+      "document_id": "PROJECT-402"
+    },
+    {
+      "project_id": "Ⅷ-29",
+      "name": "五香豆制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-036"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=210&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        210
+      ],
+      "document_id": "PROJECT-210"
+    },
+    {
+      "project_id": "Ⅷ-30",
+      "name": "上海梨膏糖制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-037"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=211&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        211
+      ],
+      "mapping_note": "Official project code matches; registry title variant maps to 梨膏糖制作技艺",
+      "document_id": "PROJECT-211"
+    },
+    {
+      "project_id": "Ⅷ-31",
+      "name": "郁金香酒酿造技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-038"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=212&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        212
+      ],
+      "document_id": "PROJECT-212"
+    },
+    {
+      "project_id": "Ⅷ-32",
+      "name": "崇明老白酒传统酿造技法",
+      "category": "传统技艺",
+      "units": [
+        "08-039"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=213&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        213
+      ],
+      "document_id": "PROJECT-213"
+    },
+    {
+      "project_id": "Ⅷ-33",
+      "name": "三阳泰糕点制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-040"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=214&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        214
+      ],
+      "document_id": "PROJECT-214"
+    },
+    {
+      "project_id": "Ⅷ-34",
+      "name": "酱菜制作技艺（涵大隆酱菜制作技艺）",
+      "category": "传统技艺",
+      "units": [
+        "08-041"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=215&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        215
+      ],
+      "document_id": "PROJECT-215"
+    },
+    {
+      "project_id": "Ⅷ-35",
+      "name": "汉字印刷字体书写技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-045"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=218&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        218
+      ],
+      "document_id": "PROJECT-218"
+    },
+    {
+      "project_id": "Ⅷ-36",
+      "name": "周虎臣毛笔制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-046"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=219&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        219
+      ],
+      "document_id": "PROJECT-219"
+    },
+    {
+      "project_id": "Ⅷ-37",
+      "name": "曹素功墨锭制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-047"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=220&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        220
+      ],
+      "document_id": "PROJECT-220"
+    },
+    {
+      "project_id": "Ⅷ-38",
+      "name": "土山湾手工工艺",
+      "category": "传统技艺",
+      "units": [
+        "08-048"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=221&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        221
+      ],
+      "document_id": "PROJECT-221"
+    },
+    {
+      "project_id": "Ⅷ-39",
+      "name": "海派绒线编结技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-049",
+        "08-050",
+        "08-051"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=222&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        222,
+        223,
+        224
+      ],
+      "document_id": "PROJECT-222"
+    },
+    {
+      "project_id": "Ⅷ-40",
+      "name": "上海民族乐器制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-052"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=225&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        225
+      ],
+      "document_id": "PROJECT-225"
+    },
+    {
+      "project_id": "Ⅷ-41",
+      "name": "传统戏曲服装制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-053",
+        "08-054",
+        "08-055"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=226&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        226,
+        227,
+        228
+      ],
+      "document_id": "PROJECT-226"
+    },
+    {
+      "project_id": "Ⅷ-42",
+      "name": "中式服装盘扣制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-056"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=229&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        229
+      ],
+      "document_id": "PROJECT-229"
+    },
+    {
+      "project_id": "Ⅷ-43",
+      "name": "土布染织技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-057",
+        "08-058",
+        "08-059",
+        "08-060",
+        "08-061"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=230&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        230,
+        231,
+        232,
+        233,
+        234
+      ],
+      "document_id": "PROJECT-230"
+    },
+    {
+      "project_id": "Ⅷ-44",
+      "name": "药斑布印染技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-062"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=235&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        235
+      ],
+      "document_id": "PROJECT-235"
+    },
+    {
+      "project_id": "Ⅷ-45",
+      "name": "手工织带技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-063"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=236&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        236
+      ],
+      "document_id": "PROJECT-236"
+    },
+    {
+      "project_id": "Ⅷ-46",
+      "name": "法华牡丹嫁接技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-064"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=237&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        237
+      ],
+      "document_id": "PROJECT-237"
+    },
+    {
+      "project_id": "Ⅷ-47",
+      "name": "古陶瓷修复技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-065",
+        "08-066"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=238&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        238,
+        239
+      ],
+      "document_id": "PROJECT-238"
+    },
+    {
+      "project_id": "Ⅷ-48",
+      "name": "老正兴本帮菜肴传统烹饪技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-067"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=240&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        240
+      ],
+      "document_id": "PROJECT-240"
+    },
+    {
+      "project_id": "Ⅷ-49",
+      "name": "上海老饭店本帮菜肴传统烹饪技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-068"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=241&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        241
+      ],
+      "document_id": "PROJECT-241"
+    },
+    {
+      "project_id": "Ⅷ-50",
+      "name": "本帮菜肴传统烹饪技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-069",
+        "08-070"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=242&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        242,
+        243
+      ],
+      "document_id": "PROJECT-242"
+    },
+    {
+      "project_id": "Ⅷ-51",
+      "name": "小绍兴白斩鸡制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-074"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=247&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        247
+      ],
+      "document_id": "PROJECT-247"
+    },
+    {
+      "project_id": "Ⅷ-52",
+      "name": "神仙酒传统酿造技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-075"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=248&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        248
+      ],
+      "document_id": "PROJECT-248"
+    },
+    {
+      "project_id": "Ⅷ-53",
+      "name": "上海米糕制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-076",
+        "08-077",
+        "08-078",
+        "08-079",
+        "08-080"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=249&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        249,
+        250,
+        251,
+        252,
+        253
+      ],
+      "document_id": "PROJECT-249"
+    },
+    {
+      "project_id": "Ⅷ-54",
+      "name": "国际饭店京帮点心制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-081"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=254&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        254
+      ],
+      "document_id": "PROJECT-254"
+    },
+    {
+      "project_id": "Ⅷ-55",
+      "name": "古琴斫制技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-082",
+        "08-083",
+        "08-084",
+        "08-085"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=256&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        256,
+        257,
+        404,
+        255
+      ],
+      "document_id": "PROJECT-256"
+    },
+    {
+      "project_id": "Ⅷ-56",
+      "name": "漆器制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-086"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=258&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        258
+      ],
+      "document_id": "PROJECT-258"
+    },
+    {
+      "project_id": "Ⅷ-57",
+      "name": "木牛流马制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-089"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=259&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        259
+      ],
+      "document_id": "PROJECT-259"
+    },
+    {
+      "project_id": "Ⅷ-58",
+      "name": "王宝和蟹宴烹饪技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-090"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=260&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        260
+      ],
+      "document_id": "PROJECT-260"
+    },
+    {
+      "project_id": "Ⅷ-59",
+      "name": "永青假发制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-091"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=261&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        261
+      ],
+      "document_id": "PROJECT-261"
+    },
+    {
+      "project_id": "Ⅷ-60",
+      "name": "兰花栽培技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-092",
+        "08-093"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=262&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        262,
+        407
+      ],
+      "document_id": "PROJECT-262"
+    },
+    {
+      "project_id": "Ⅷ-61",
+      "name": "赵家花园菊花种植技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-094"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=263&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        263
+      ],
+      "document_id": "PROJECT-263"
+    },
+    {
+      "project_id": "Ⅷ-62",
+      "name": "碑刻传拓及拓片装裱技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-095"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=264&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        264
+      ],
+      "document_id": "PROJECT-264"
+    },
+    {
+      "project_id": "Ⅷ-63",
+      "name": "上海青铜器修复技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-098"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=265&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        265
+      ],
+      "mapping_note": "Official project code matches; registry title variant maps to 青铜器修复技艺",
+      "document_id": "PROJECT-265"
+    },
+    {
+      "project_id": "Ⅷ-64",
+      "name": "犀皮髹饰工艺",
+      "category": "传统技艺",
+      "units": [
+        "08-099"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=266&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        266
+      ],
+      "document_id": "PROJECT-266"
+    },
+    {
+      "project_id": "Ⅷ-65",
+      "name": "金银玉石镶嵌技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-100"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=267&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        267
+      ],
+      "document_id": "PROJECT-267"
+    },
+    {
+      "project_id": "Ⅷ-66",
+      "name": "传统建筑营造和装饰技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-101"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=268&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        268
+      ],
+      "document_id": "PROJECT-268"
+    },
+    {
+      "project_id": "Ⅷ-67",
+      "name": "传统家具制作技艺（海派家具制作技艺）",
+      "category": "传统技艺",
+      "units": [
+        "08-102"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=269&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        269
+      ],
+      "document_id": "PROJECT-269"
+    },
+    {
+      "project_id": "Ⅷ-68",
+      "name": "传统木结构营造技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-106"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=272&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        272
+      ],
+      "document_id": "PROJECT-272"
+    },
+    {
+      "project_id": "Ⅷ-69",
+      "name": "埿金彩塑",
+      "category": "传统技艺",
+      "units": [
+        "08-108"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=274&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        274
+      ],
+      "document_id": "PROJECT-274"
+    },
+    {
+      "project_id": "Ⅷ-70",
+      "name": "传统铜香炉铸造技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-109"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=275&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        275
+      ],
+      "document_id": "PROJECT-275"
+    },
+    {
+      "project_id": "Ⅷ-71",
+      "name": "錾刻技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-110"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=276&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        276
+      ],
+      "document_id": "PROJECT-276"
+    },
+    {
+      "project_id": "Ⅷ-72",
+      "name": "古书画装裱修复技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-111",
+        "08-112"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=277&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        277,
+        278
+      ],
+      "document_id": "PROJECT-277"
+    },
+    {
+      "project_id": "Ⅷ-73",
+      "name": "古船模型制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-115",
+        "08-116"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=279&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        279,
+        413
+      ],
+      "document_id": "PROJECT-279"
+    },
+    {
+      "project_id": "Ⅷ-74",
+      "name": "沉香香品制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-117"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=280&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        280
+      ],
+      "document_id": "PROJECT-280"
+    },
+    {
+      "project_id": "Ⅷ-75",
+      "name": "香囊制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-118",
+        "08-119"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=281&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        281,
+        414
+      ],
+      "document_id": "PROJECT-281"
+    },
+    {
+      "project_id": "Ⅷ-76",
+      "name": "风筝制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-120"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=282&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        282
+      ],
+      "document_id": "PROJECT-282"
+    },
+    {
+      "project_id": "Ⅷ-77",
+      "name": "簖具制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-121"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=283&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        283
+      ],
+      "document_id": "PROJECT-283"
+    },
+    {
+      "project_id": "Ⅷ-78",
+      "name": "老大同香糟制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-122"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=284&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        284
+      ],
+      "document_id": "PROJECT-284"
+    },
+    {
+      "project_id": "Ⅷ-79",
+      "name": "乔家栅糕点制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-123"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=285&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        285
+      ],
+      "document_id": "PROJECT-285"
+    },
+    {
+      "project_id": "Ⅷ-80",
+      "name": "下沙烧卖制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-124"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=286&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        286
+      ],
+      "document_id": "PROJECT-286"
+    },
+    {
+      "project_id": "Ⅷ-81",
+      "name": "清真菜点制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-125"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=287&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        287
+      ],
+      "document_id": "PROJECT-287"
+    },
+    {
+      "project_id": "Ⅷ-82",
+      "name": "精制花茶制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-126"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=288&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        288
+      ],
+      "document_id": "PROJECT-288"
+    },
+    {
+      "project_id": "Ⅷ-83",
+      "name": "青团制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-127"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=289&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        289
+      ],
+      "document_id": "PROJECT-289"
+    },
+    {
+      "project_id": "Ⅷ-84",
+      "name": "古代家具修复技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-128"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=290&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        290
+      ],
+      "document_id": "PROJECT-290"
+    },
+    {
+      "project_id": "Ⅷ-85",
+      "name": "古籍修复技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-129",
+        "08-130"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=291&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        291,
+        292
+      ],
+      "document_id": "PROJECT-291"
+    },
+    {
+      "project_id": "Ⅷ-86",
+      "name": "珂罗版书画复制技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-131"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=293&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        293
+      ],
+      "document_id": "PROJECT-293"
+    },
+    {
+      "project_id": "Ⅷ-87",
+      "name": "蜡笺制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-132"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=294&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        294
+      ],
+      "document_id": "PROJECT-294"
+    },
+    {
+      "project_id": "Ⅷ-88",
+      "name": "江南园林营造技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-133",
+        "08-134"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=295&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        295,
+        296
+      ],
+      "document_id": "PROJECT-295"
+    },
+    {
+      "project_id": "Ⅷ-89",
+      "name": "玫瑰栽培技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-135"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=297&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        297
+      ],
+      "document_id": "PROJECT-297"
+    },
+    {
+      "project_id": "Ⅷ-90",
+      "name": "南派鸟笼制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-136"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=298&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        298
+      ],
+      "document_id": "PROJECT-298"
+    },
+    {
+      "project_id": "Ⅷ-91",
+      "name": "干肉制品加工技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-137"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=299&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        299
+      ],
+      "document_id": "PROJECT-299"
+    },
+    {
+      "project_id": "Ⅷ-92",
+      "name": "生煎馒头制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-138"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=300&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        300
+      ],
+      "document_id": "PROJECT-300"
+    },
+    {
+      "project_id": "Ⅷ-93",
+      "name": "崇明水仙栽培技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-139"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=301&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        301
+      ],
+      "document_id": "PROJECT-301"
+    },
+    {
+      "project_id": "Ⅷ-94",
+      "name": "崇明酒曲制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-140"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=302&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        302
+      ],
+      "document_id": "PROJECT-302"
+    },
+    {
+      "project_id": "Ⅷ-95",
+      "name": "花格榫卯制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-141"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=303&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        303
+      ],
+      "document_id": "PROJECT-303"
+    },
+    {
+      "project_id": "Ⅷ-96",
+      "name": "书画摹榻技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-142"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=304&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        304
+      ],
+      "mapping_note": "Official project code matches; registry title variant maps to 书画摹搨技艺",
+      "document_id": "PROJECT-304"
+    },
+    {
+      "project_id": "Ⅷ-97",
+      "name": "珐琅器制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-143"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=305&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        305
+      ],
+      "document_id": "PROJECT-305"
+    },
+    {
+      "project_id": "Ⅷ-98",
+      "name": "龙华禅食制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-144"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=306&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        306
+      ],
+      "document_id": "PROJECT-306"
+    },
+    {
+      "project_id": "Ⅷ-99",
+      "name": "丝毯织造技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-145"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=307&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        307
+      ],
+      "document_id": "PROJECT-307"
+    },
+    {
+      "project_id": "Ⅷ-100",
+      "name": "陶瓷修复技艺（锔瓷）",
+      "category": "传统技艺",
+      "units": [
+        "08-146"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=308&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        308
+      ],
+      "document_id": "PROJECT-308"
+    },
+    {
+      "project_id": "Ⅷ-101",
+      "name": "传统木船制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-147"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=309&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        309
+      ],
+      "document_id": "PROJECT-309"
+    },
+    {
+      "project_id": "Ⅷ-102",
+      "name": "芦苇编织",
+      "category": "传统技艺",
+      "units": [
+        "08-148"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=310&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        310
+      ],
+      "document_id": "PROJECT-310"
+    },
+    {
+      "project_id": "Ⅷ-103",
+      "name": "杆秤制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-149"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=311&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        311
+      ],
+      "document_id": "PROJECT-311"
+    },
+    {
+      "project_id": "Ⅷ-104",
+      "name": "古代漆器修复技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-150"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=389&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        389
+      ],
+      "document_id": "PROJECT-389"
+    },
+    {
+      "project_id": "Ⅷ-105",
+      "name": "囊匣制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-151"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=390&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        390
+      ],
+      "document_id": "PROJECT-390"
+    },
+    {
+      "project_id": "Ⅷ-106",
+      "name": "传统调香技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-152"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=391&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        391
+      ],
+      "document_id": "PROJECT-391"
+    },
+    {
+      "project_id": "Ⅷ-107",
+      "name": "手工皮鞋制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-153"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=392&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        392
+      ],
+      "document_id": "PROJECT-392"
+    },
+    {
+      "project_id": "Ⅷ-108",
+      "name": "黑陶制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-154"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=393&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        393
+      ],
+      "document_id": "PROJECT-393"
+    },
+    {
+      "project_id": "Ⅷ-109",
+      "name": "绿波廊点心制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-155"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=394&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        394
+      ],
+      "document_id": "PROJECT-394"
+    },
+    {
+      "project_id": "Ⅷ-110",
+      "name": "大富贵徽菜烹饪技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-156"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=395&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        395
+      ],
+      "document_id": "PROJECT-395"
+    },
+    {
+      "project_id": "Ⅷ-111",
+      "name": "沈大成点心制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-157"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=396&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        396
+      ],
+      "document_id": "PROJECT-396"
+    },
+    {
+      "project_id": "Ⅷ-112",
+      "name": "传统面点制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-158"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=397&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        397
+      ],
+      "document_id": "PROJECT-397"
+    },
+    {
+      "project_id": "Ⅷ-113",
+      "name": "哈氏海派糕点制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-159"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=398&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        398
+      ],
+      "document_id": "PROJECT-398"
+    },
+    {
+      "project_id": "Ⅷ-114",
+      "name": "酒酿制作技艺",
+      "category": "传统技艺",
+      "units": [
+        "08-160",
+        "08-161"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=399&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        399,
+        400
+      ],
+      "document_id": "PROJECT-399"
+    },
+    {
+      "project_id": "Ⅸ-1",
+      "name": "伤科疗法（石氏伤科疗法）",
+      "category": "传统医药",
+      "units": [
+        "09-001",
+        "09-002",
+        "09-003",
+        "09-004"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=312&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        312,
+        313,
+        314,
+        416
+      ],
+      "document_id": "PROJECT-312"
+    },
+    {
+      "project_id": "Ⅸ-2",
+      "name": "六神丸制作技艺",
+      "category": "传统医药",
+      "units": [
+        "09-008"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=318&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        318
+      ],
+      "document_id": "PROJECT-318"
+    },
+    {
+      "project_id": "Ⅸ-3",
+      "name": "余天成堂传统中药文化",
+      "category": "传统医药",
+      "units": [
+        "09-009"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=319&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        319
+      ],
+      "document_id": "PROJECT-319"
+    },
+    {
+      "project_id": "Ⅸ-4",
+      "name": "敛痔散制作技艺",
+      "category": "传统医药",
+      "units": [
+        "09-010"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=320&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        320
+      ],
+      "document_id": "PROJECT-320"
+    },
+    {
+      "project_id": "Ⅸ-5",
+      "name": "针灸疗法（陆氏针灸疗法）",
+      "category": "传统医药",
+      "units": [
+        "09-011"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=321&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        321,
+        419
+      ],
+      "document_id": "PROJECT-321"
+    },
+    {
+      "project_id": "Ⅸ-6",
+      "name": "朱氏一指禅推拿疗法",
+      "category": "传统医药",
+      "units": [
+        "09-021"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=327&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        327
+      ],
+      "document_id": "PROJECT-327"
+    },
+    {
+      "project_id": "Ⅸ-7",
+      "name": "外科疗法（顾氏外科疗法）",
+      "category": "传统医药",
+      "units": [
+        "09-022"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=328&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        328
+      ],
+      "document_id": "PROJECT-328"
+    },
+    {
+      "project_id": "Ⅸ-8",
+      "name": "张氏风科疗法",
+      "category": "传统医药",
+      "units": [
+        "09-025"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=330&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        330
+      ],
+      "document_id": "PROJECT-330"
+    },
+    {
+      "project_id": "Ⅸ-9",
+      "name": "竿山何氏中医文化",
+      "category": "传统医药",
+      "units": [
+        "09-026",
+        "09-027"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=331&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        331,
+        332
+      ],
+      "document_id": "PROJECT-331"
+    },
+    {
+      "project_id": "Ⅸ-10",
+      "name": "范氏眼科疗法",
+      "category": "传统医药",
+      "units": [
+        "09-028"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=333&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        333
+      ],
+      "document_id": "PROJECT-333"
+    },
+    {
+      "project_id": "Ⅸ-11",
+      "name": "益大中药饮片炮制技艺",
+      "category": "传统医药",
+      "units": [
+        "09-029"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=334&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        334
+      ],
+      "document_id": "PROJECT-334"
+    },
+    {
+      "project_id": "Ⅸ-12",
+      "name": "内科疗法（丁氏内科疗法）",
+      "category": "传统医药",
+      "units": [
+        "09-031",
+        "09-032"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=335&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        335,
+        423
+      ],
+      "document_id": "PROJECT-335"
+    },
+    {
+      "project_id": "Ⅸ-13",
+      "name": "妇科疗法（朱氏妇科疗法）",
+      "category": "传统医药",
+      "units": [
+        "09-035"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=337&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        337
+      ],
+      "document_id": "PROJECT-337"
+    },
+    {
+      "project_id": "Ⅸ-14",
+      "name": "推拿疗法（丁氏推拿疗法）",
+      "category": "传统医药",
+      "units": [
+        "09-039"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=341&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        341
+      ],
+      "document_id": "PROJECT-341"
+    },
+    {
+      "project_id": "Ⅸ-15",
+      "name": "徐氏儿科疗法",
+      "category": "传统医药",
+      "units": [
+        "09-041",
+        "09-042",
+        "09-043"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=343&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        343,
+        344,
+        425
+      ],
+      "document_id": "PROJECT-343"
+    },
+    {
+      "project_id": "Ⅸ-16",
+      "name": "喉吹药制作技艺",
+      "category": "传统医药",
+      "units": [
+        "09-044"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=345&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        345
+      ],
+      "document_id": "PROJECT-345"
+    },
+    {
+      "project_id": "Ⅸ-17",
+      "name": "蔡同德堂中药煎膏技艺",
+      "category": "传统医药",
+      "units": [
+        "09-045"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=346&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        346
+      ],
+      "document_id": "PROJECT-346"
+    },
+    {
+      "project_id": "Ⅵ-5",
+      "name": "中医导引法（古本易筋经十二势导引法）",
+      "category": "传统医药",
+      "units": [
+        "09-047"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=347&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        347
+      ],
+      "document_id": "PROJECT-347"
+    },
+    {
+      "project_id": "Ⅸ-18",
+      "name": "杞柳支具制作技艺",
+      "category": "传统医药",
+      "units": [
+        "09-049"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=415&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        415
+      ],
+      "document_id": "PROJECT-415"
+    },
+    {
+      "project_id": "Ⅹ-2",
+      "name": "庙会（上海龙华庙会）",
+      "category": "民俗",
+      "units": [
+        "10-001"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=349&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        349
+      ],
+      "document_id": "PROJECT-349"
+    },
+    {
+      "project_id": "Ⅹ-3",
+      "name": "元宵节（豫园灯会）",
+      "category": "民俗",
+      "units": [
+        "10-003"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=351&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        351
+      ],
+      "document_id": "PROJECT-351"
+    },
+    {
+      "project_id": "Ⅹ-4",
+      "name": "端午节（罗店划龙船习俗）",
+      "category": "民俗",
+      "units": [
+        "10-005"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=353&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        353
+      ],
+      "document_id": "PROJECT-353"
+    },
+    {
+      "project_id": "Ⅹ-5",
+      "name": "匾额习俗",
+      "category": "民俗",
+      "units": [
+        "10-007"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=355&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        355
+      ],
+      "document_id": "PROJECT-355"
+    },
+    {
+      "project_id": "Ⅹ-7",
+      "name": "阿婆茶",
+      "category": "民俗",
+      "units": [
+        "10-008"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=356&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        356
+      ],
+      "document_id": "PROJECT-356"
+    },
+    {
+      "project_id": "Ⅹ-8",
+      "name": "天气谚语及其应用",
+      "category": "民俗",
+      "units": [
+        "10-009"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=357&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        357
+      ],
+      "document_id": "PROJECT-357"
+    },
+    {
+      "project_id": "Ⅹ-9",
+      "name": "石库门里弄居住习俗",
+      "category": "民俗",
+      "units": [
+        "10-010"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=358&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        358
+      ],
+      "document_id": "PROJECT-358"
+    },
+    {
+      "project_id": "Ⅹ-10",
+      "name": "生肖文化",
+      "category": "民俗",
+      "units": [
+        "10-011"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=359&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        359,
+        360
+      ],
+      "document_id": "PROJECT-359"
+    },
+    {
+      "project_id": "Ⅹ-11",
+      "name": "小青龙舞龙会",
+      "category": "民俗",
+      "units": [
+        "10-012"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=361&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        361
+      ],
+      "document_id": "PROJECT-361"
+    },
+    {
+      "project_id": "Ⅹ-12",
+      "name": "羊肉烧酒食俗",
+      "category": "民俗",
+      "units": [
+        "10-013"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=362&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        362
+      ],
+      "document_id": "PROJECT-362"
+    },
+    {
+      "project_id": "Ⅹ-13",
+      "name": "圣堂庙会",
+      "category": "民俗",
+      "units": [
+        "10-014"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=363&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        363
+      ],
+      "document_id": "PROJECT-363"
+    },
+    {
+      "project_id": "Ⅹ-14",
+      "name": "规约习俗（钱氏家训家教）",
+      "category": "民俗",
+      "units": [
+        "10-015"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=364&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        364
+      ],
+      "mapping_note": "Official project code matches; registry title variant maps to 钱氏家训及其家教传承",
+      "document_id": "PROJECT-364"
+    },
+    {
+      "project_id": "Ⅹ-15",
+      "name": "海派膏方文化",
+      "category": "民俗",
+      "units": [
+        "10-016"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=365&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        365
+      ],
+      "document_id": "PROJECT-365"
+    },
+    {
+      "project_id": "Ⅹ-16",
+      "name": "珠算",
+      "category": "民俗",
+      "units": [
+        "10-017"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=366&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        366
+      ],
+      "document_id": "PROJECT-366"
+    },
+    {
+      "project_id": "Ⅹ-17",
+      "name": "三林老街民俗仪式",
+      "category": "民俗",
+      "units": [
+        "10-018"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=367&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        367
+      ],
+      "document_id": "PROJECT-367"
+    },
+    {
+      "project_id": "Ⅹ-18",
+      "name": "朱泾花灯会",
+      "category": "民俗",
+      "units": [
+        "10-019"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=368&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        368
+      ],
+      "document_id": "PROJECT-368"
+    },
+    {
+      "project_id": "Ⅹ-19",
+      "name": "金山嘴渔村生活习俗",
+      "category": "民俗",
+      "units": [
+        "10-020"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=369&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        369
+      ],
+      "document_id": "PROJECT-369"
+    },
+    {
+      "project_id": "Ⅹ-20",
+      "name": "楹联习俗",
+      "category": "民俗",
+      "units": [
+        "10-021"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=370&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        370
+      ],
+      "document_id": "PROJECT-370"
+    },
+    {
+      "project_id": "Ⅱ-7",
+      "name": "小白龙信俗",
+      "category": "民俗",
+      "units": [
+        "10-022"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=39&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        39
+      ],
+      "mapping_note": "Official project code matches; registry title variant maps to 吕巷小白龙",
+      "document_id": "PROJECT-39"
+    },
+    {
+      "project_id": "Ⅹ-21",
+      "name": "文人香道",
+      "category": "民俗",
+      "units": [
+        "10-023"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=427&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        427
+      ],
+      "document_id": "PROJECT-427"
+    },
+    {
+      "project_id": "Ⅹ-22",
+      "name": "茶艺",
+      "category": "民俗",
+      "units": [
+        "10-024",
+        "10-025"
+      ],
+      "status": "background_and_technique",
+      "sources": [
+        "https://www.ichshanghai.cn/#type=minglu&id=428&status=end"
+      ],
+      "attempted_at": "2026-10-22T14:53:36.380775+00:00",
+      "catalog_matches": [
+        428,
+        429
+      ],
+      "document_id": "PROJECT-428"
+    }
+  ],
+  "checked_at": "2026-11-27T15:55:35.266781+00:00"
+}

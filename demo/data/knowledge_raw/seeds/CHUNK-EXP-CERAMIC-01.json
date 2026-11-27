@@ -1,0 +1,75 @@
+{
+  "id": "CHUNK-EXP-CERAMIC-01",
+  "venue_id": "SHV-5B0EBC476F",
+  "project_id": "",
+  "title": "上海陶瓷科技艺术馆：陶艺拉坯与绘制体验候选",
+  "url": "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html",
+  "publisher": "上海市人民政府网站（来源：宝山区人民政府）",
+  "published_on": "2026-08-13",
+  "acquired_at": "2026-11-27T15:55:35.266781+00:00",
+  "kind": "venue_culture",
+  "text": "资料记载陶瓷艺术与科技展示，并设拉坯、杯体绘制等陶艺体验。体验需提前电话预约。",
+  "source_record": {
+    "source_id": "SRC-KB-BS-20260813",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html",
+    "title": "乐游宝山，清凉“遗”夏，来宝山邂逅非遗好时光",
+    "publisher": "上海市人民政府网站（来源：宝山区人民政府）",
+    "published_on": "2026-08-13",
+    "checked_on": "2026-10-22",
+    "evidence_scope": "Only the individually named venue section; dated introduction, not live availability.",
+    "rights_status": "reuse_not_cleared; concise fact paraphrase only; no full text"
+  },
+  "card": {
+    "venue_id": "SHV-5B0EBC476F",
+    "venue_name": "上海陶瓷科技艺术馆",
+    "activity_id": "ACT-EXP-CERAMIC",
+    "title": "陶艺拉坯与绘制体验候选",
+    "experience_modes": [
+      "exhibition",
+      "hands_on"
+    ],
+    "content_summary": "资料记载陶瓷艺术与科技展示，并设拉坯、杯体绘制等陶艺体验。体验需提前电话预约。",
+    "evidence_status": "source_documented",
+    "availability_status": "documented_not_live_confirmed",
+    "source_id": "SRC-KB-BS-20260813",
+    "source_section": "上海陶瓷科技艺术馆",
+    "fee_records": [
+      {
+        "fee_status": "no_fixed_fee_recorded",
+        "amount_cny": null,
+        "price_scope": "hands_on_activity",
+        "audience": "未限定",
+        "conditions": "所阅活动段落未列固定体验费，不表示免费或门票包含体验",
+        "source_id": "SRC-KB-BS-20260813",
+        "source_as_of": "2026-08-13"
+      }
+    ],
+    "duration_fact": {
+      "duration_status": "visitor_discretion",
+      "fixed_minutes": null,
+      "basis": "planning_default_when_not_specified",
+      "source_id": "SRC-KB-BS-20260813",
+      "note": "未明确规定停留时长，由游客安排，课程另核"
+    },
+    "duration_recommendation": {
+      "recommended_minutes_min": 60,
+      "recommended_minutes_max": 90,
+      "basis": "planning_suggestion",
+      "user_editable": true,
+      "note": "初步策划建议，不是官方课程时长"
+    },
+    "schedule_fact": {
+      "text": "来源记载9:30—17:00，体验项目需提前电话预约",
+      "source_id": "SRC-KB-BS-20260813",
+      "source_as_of": "2026-08-13"
+    },
+    "pending_checks": [
+      "课程、材料与收费",
+      "团体接待及年龄条件"
+    ],
+    "document_id": "DOC-EXP-CERAMIC",
+    "chunk_id": "CHUNK-EXP-CERAMIC-01",
+    "rag_status": "fact_summary_candidate_not_indexed"
+  },
+  "rights": "concise factual paraphrase; no full-page mirror"
+}

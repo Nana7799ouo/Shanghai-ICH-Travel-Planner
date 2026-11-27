@@ -1,0 +1,802 @@
+{
+  "schema_version": 1,
+  "translations": {
+    "bca03e8e051fe5b5dc71721bf1922055290912865687b2d792106e8ba98a1171": {
+      "source": "免费参观；具体开放安排请联系场馆",
+      "english": "Free admission; for specific opening arrangements, please contact the venue."
+    },
+    "b0d7e528d5ff48caf43068c79f999a4efd5243fda18a44354f5fcf841a2772ca": {
+      "source": "活动内容、费用、可预约日期与项目时长需要用户亲自联系场馆核查。",
+      "english": "Activity content, fees, bookable dates, and project duration: You need to contact the venue yourself to verify this."
+    },
+    "8a2da91c7c07fc1da4da88458247dc9c40936ce0aefc8769475467cf5d6c7e93": {
+      "source": "仅有历史或节假日时段，需要用户亲自联系场馆核查。仅作范围或历史参考：09:00–16:30（所查资料为2026年中秋国庆安排）；16:00停止入场；日常闭馆日未确认。",
+      "english": "Only historical or holiday-period time slots are available; You need to contact the venue yourself to verify this. For scope or historical reference only: 09:00–16:30 (the information checked is the 2026 Mid-Autumn Festival and National Day arrangement); admission stops at 16:00; regular closing days are not confirmed."
+    },
+    "249e7c356189f4dacafb5511017ffd1b1598c8d2ca677760c86de8d320bb9fc6": {
+      "source": "高桥绒绣馆免费参观，位于高桥西街139号",
+      "english": "Gaoqiao Woolen Embroidery Museum is free to visit, located at 139 Gaoqiao West Street."
+    },
+    "c48dca998756bd438b313342046c14074ff4c42eb73d7c4fbee67d7183940504": {
+      "source": "周二至周日09:00–16:00；周一未列为开放日；末次入场未公布；绒绣体验课另按报名安排；到访前核实临时调整。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Tuesday to Sunday 09:00–16:00; Monday is not listed as an open day; last admission is not announced; woolen embroidery experience classes are arranged separately according to registration; verify temporary adjustments before visiting. For unspecified open days, last admission, and booking conditions: You need to contact the venue yourself to verify this."
+    },
+    "384c2245c2aa2fa5f6b92d59fc613f10f1195adb142d3b4d7a345599b1ffac80": {
+      "source": "体验馆免费参观，锦绣路2769号",
+      "english": "The Experience Hall is free to visit, 2769 Jinxiu Road."
+    },
+    "bc1bcfca39793149d766ea750d79da50cae9c1b15b05321908eaabf0ff7d2a5d": {
+      "source": "周二至周五09:00–18:00；周六、周日及法定节假日09:00–20:00；每周一闭馆；体验课程分场预约；本行记录的是场馆开放时间，课程不是全天随到随做。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Tuesday to Friday 09:00–18:00; Saturday, Sunday, and statutory holidays 09:00–20:00; closed every Monday; experience courses are booked by session; this line records the venue's opening hours, and courses are not available all day on a drop-in basis. For unspecified open days, last admission, and booking conditions: You need to contact the venue yourself to verify this."
+    },
+    "99d22b6686b2495d97b26af1892e4cce9d195a681f67fa67a134b9cf3d7e379f": {
+      "source": "大世界传艺中心免费参观；此结论不包含大世界内另售票的剧场演出",
+      "english": "Great World Traditional Arts Center is free to visit; this conclusion does not include separately ticketed theater performances within Great World."
+    },
+    "f61e108d14595842e37effaaee547f955beb85492f7e26095be084d3627d39a8": {
+      "source": "2026年10月预告列出多场免费茶艺、香事等体验；仅适用于所列场次，现已结束。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "The 2026/10 preview lists multiple free tea art, incense, and other experiences; this applies only to the listed sessions and has now ended. Current bookable items, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "624bfb56eaf1ee0ac3c8742fe0c40806eac24015d1e4780c8900928af9da36ee": {
+      "source": "周一至周日10:00–16:00；固定闭馆日、末次入场未另列；仅适用于重庆南路308号502非遗展厅及503教室；大世界剧场演出另按票面场次。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Monday to Sunday 10:00–16:00; fixed closing days and last admission are not separately listed; this applies only to the 502 Intangible Cultural Heritage Exhibition Hall and 503 Classroom at 308 Chongqing South Road; Great World theater performances follow the session on the ticket separately. For unspecified open days, last admission, and booking conditions: You need to contact the venue yourself to verify this."
+    },
+    "dfca34e7cbfb974a58d07bf3ccbae505253f455d94544c45adc7d0c12aa37248": {
+      "source": "皓古文化艺术馆免费参观；体验活动需另看报名",
+      "english": "Haogu Culture and Art Museum is free to visit; experience activities require checking registration separately."
+    },
+    "655a14d54357805a90926888e8698e00b5e21a4a0adff4b7c322bb82a5ae80f0": {
+      "source": "10:00–16:00（正常开放日）；每周一、国定节假日闭馆；2026年1月1日起执行；手作活动另需看报名时间",
+      "english": "10:00–16:00 (normal opening days); closed every Monday and on national statutory holidays; effective from 2026/1/1; handmade activities require checking the registration time separately."
+    },
+    "894c182c254a124dbed407efb68ac824d46cb54abc009eb2c31a7c9c8657a3e4": {
+      "source": "瑞金二路156号文献馆免费参观；团队讲解另需预约",
+      "english": "The Document Library at 156 Ruijin Second Road is free to visit; group guided tours require separate booking."
+    },
+    "d4af739b836ac4ebf23d947b6b2836e82d9ac6c53cabd1d9887d9d3119710bc4": {
+      "source": "2026年7月8日“合香珠趣味解密”免费，限15人；活动已结束，不代表所有课程免费。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "On 2026/7/8, 'Fun Decoding of Hexiang Beads' is free, limited to 15 people; the activity has ended and does not mean all courses are free. Current bookable items, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "22d5842db8a3fbd78dbc4245275b363ebbc2c4d389aae576fe22815e0a6b9e78": {
+      "source": "08:30–16:00；“每周一闭馆”；法定节假日休息；讲解服务均需预约。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "08:30–16:00; 'closed every Monday'; rest on statutory holidays; all guided tour services require booking. For unspecified open days, last admission, and booking conditions: You need to contact the venue yourself to verify this."
+    },
+    "3ff5764976b820c26e10e929e1226d25f40bf24609cbb4cfbdc1b0792480b529": {
+      "source": "免费参观，团体需要提前预约",
+      "english": "Free to visit; groups need to book in advance."
+    },
+    "5e2293117045aa60f7b38563d69354e28f0b85ce13b253a5f192dc5bc39ec33c": {
+      "source": "部分非遗体验项目收取材料费；未公开统一金额。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "Some intangible cultural heritage experience programs charge a materials fee; no uniform amount has been made public. Current bookable items, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "2140f2f95c23c69bdc5a762d575e9deac0203a30f00fa7a25d43e6c88b896fd2": {
+      "source": "每天09:00–17:00；末次入场及临时闭馆日未明确；团体参观和体验活动需另预约；核对为静安区文化馆二号楼3楼会客厅。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Every day 09:00–17:00; last admission and temporary closing days are not specified; group visits and experience activities require separate booking; verified as the reception room on floor 3 of Building Two, Jing'an District Cultural Center. For unspecified open days, last admission, and booking conditions: You need to contact the venue yourself to verify this."
+    },
+    "5b2b838b9ac48dac96a863aa88963d0a6c8e2bf27fea2e1f0363867ae4a251ed": {
+      "source": "国际传媒港非遗街区免费参观，手作课程另行计费",
+      "english": "The International Media Port Intangible Cultural Heritage Block is free to visit; handmade courses are charged separately."
+    },
+    "3b18d354119f964335f20027890d649f8bb5b5beaeac7b7215071b8c996d6862": {
+      "source": "香囊DIY：材料60元起/份。小儿推拿团课：普通讲师1800元/场、传承人2500元/场，15组家庭30人/15份，追加材料90元/份；五行香囊团课1200或2000元/场，15份，追加材料60元/份。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "Sachet DIY: materials from 60 yuan per materials set. Pediatric Tuina group class: ordinary instructor 1800 yuan per session, inheritor 2500 yuan per session, 15 families, 30 people/15 materials sets, additional materials 90 yuan per materials set; Five Elements sachet group class 1200 or 2000 yuan per session, 15 materials sets, additional materials 60 yuan per materials set. Current bookable items, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "7c64ce5bc02f4651bc2108106c396641e674f20e1a335a1b6b5e222de3429f8f": {
+      "source": "周一至周日11:00–18:00；固定闭馆日、末次入场未另列；街区时段与课程不同：香囊DIY周一至周五10:30–12:00、13:00–16:00；预约前确认开门及课程衔接。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Monday to Sunday 11:00–18:00; fixed closing days and last admission are not separately listed; block hours differ from courses: Sachet DIY Monday to Friday 10:30–12:00, 13:00–16:00; confirm opening and course connection before booking. For unspecified open days, last admission, and booking conditions: You need to contact the venue yourself to verify this."
+    },
+    "d690dcb20d44671bae43376ddf430507c3fb5faf2d4c302180b1ce69884cfc9a": {
+      "source": "黄道婆纪念公园及其纪念展示参观免费",
+      "english": "Huang Daopo Memorial Park and its memorial exhibition are free to visit."
+    },
+    "6cc7b932e27a8a5cb07c7db1c2fa124162bf8d2ff86295c59926b2b75939479e": {
+      "source": "仅有园内部分区域时段，需要用户亲自联系场馆核查。仅作范围或历史参考：园内黄道婆墓/纪念展示：周二至周日09:00–16:30；16:00停止入馆；周一未列开放。",
+      "english": "Only time slots for some areas within the park are available; You need to contact the venue yourself to verify this. For scope or historical reference only: Huang Daopo Tomb/Memorial Exhibition in the park: Tuesday to Sunday 09:00–16:30; entry stops at 16:00; Monday is not listed as open."
+    },
+    "f5128dd9d53dd17eaf439f474cb53d1d66fbc11676b15f9d5a21d28ab0087a98": {
+      "source": "对应研究所运营的上海工艺美术博物馆：成人8元；60—64岁5元；65岁及以上4元；学生等优惠4元；10人以上团队5元；儿童免票条件见",
+      "english": "Corresponding to the Shanghai Arts and Crafts Museum operated by the institute: adults 8 yuan; ages 60–64 5 yuan; ages 65 and above 4 yuan; students and other concessions 4 yuan; groups of 10 or more 5 yuan; children's free admission conditions see"
+    },
+    "cfec57b540fff166e030621ee1462dd7843782dfb55731768605f96f828ec94b": {
+      "source": "成人98元；学生/老人82元，现场购票",
+      "english": "Adult 98 yuan; students/seniors 82 yuan, purchase tickets on site."
+    },
+    "fa97bc98842a15b5c6a63ca47b837b65b334b5d5560f36796904311e43136f21": {
+      "source": "2026年7月18日小讲解员Vlog活动99元/人，含师资、物料、证书及视频拍摄剪辑；该场次已结束。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "2026/7/18 Little Docent Vlog activity 99 yuan/person, includes instructors, materials, certificate, and video shooting and editing; this session has ended. Current bookable items, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "2bbd044abe67ecafbefff873bfe7914c2c5e180e3b56a9bb694518dff629ab15": {
+      "source": "周二至周日09:00–16:00；15:30停止入场；周一未列开放；制笔/制墨等体验及团队需另预约，现场临时调整以馆方为准。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Tuesday to Sunday 09:00–16:00; last entry at 15:30; Monday is not listed as open; experiences such as brush making/ink making and groups require separate booking; on-site temporary adjustments are subject to the museum. Unspecified opening days, last entry, and booking conditions: You need to contact the venue yourself to verify this."
+    },
+    "73c15bd82307caf9c4e37d6ddc73c8a15ca2bd6eccfd21b06cac191e419cffc9": {
+      "source": "查到杨浦文化艺术中心二楼香囊技艺主题展免费；限该展览，非全馆所有演出。具体适用范围及票价需要用户亲自联系场馆核查。",
+      "english": "It was found that the sachet craftsmanship themed exhibition on the second floor of Yangpu Culture and Art Center is free; limited to this exhibition, not all performances in the whole venue. Specific scope and ticket prices: You need to contact the venue yourself to verify this."
+    },
+    "b7eb54429f0b5f4076036bbcd1a4296da8fe17585d92af0682d67795f33b153f": {
+      "source": "仅有所在中心或景区时段，需要用户亲自联系场馆核查。仅作范围或历史参考：中心整体08:30–20:30；非遗展厅独立闭馆日和末次入场未公布。",
+      "english": "Only the hours of the center or scenic area where it is located are available. You need to contact the venue yourself to verify this. For scope or historical reference only: the center overall 08:30–20:30; the independent closing day and last entry of the intangible cultural heritage exhibition hall have not been announced."
+    },
+    "e013321dff9818bf5d1588512335979fed3e6144f9634b7f95f857aef3828464": {
+      "source": "成人30元；学生及60—65岁老人15元；65岁以上老人、1.3米以下儿童免费。年龄边界按场馆当日规则确认",
+      "english": "Adult 30 yuan; students and seniors aged 60–65 15 yuan; seniors over 65 and children under 1.3 meters free. Age boundaries are confirmed according to the venue's rules on the day."
+    },
+    "eef3e69759dc199d7dd201457e3d26b469cfebabfca39e841b7fb80d52f3f3ec": {
+      "source": "2025年8月的葫芦灯制作80元/人（赠参观门票）；历史活动信息，未确认目前可订。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "2025/8 gourd lamp making 80 yuan/person (includes an admission ticket); historical activity information, not confirmed as currently bookable. Current bookable items, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "5184419e909d0b0ebbc2b1f085883ae93964cf4ea8d82db91f77c681a15ee801": {
+      "source": "周二至周日09:00–16:00；周一闭馆；15:30停止入馆；法定节假日及临时展览调整，以当日为准",
+      "english": "Tuesday to Sunday 09:00–16:00; closed on Monday; last entry at 15:30; adjustments for statutory holidays and temporary exhibitions are subject to the day."
+    },
+    "f3e0a58163d463ae59f2d8a655f8ec84bf5a0b7c242c6d4995106510624fb486": {
+      "source": "陈列馆有预约免费开放的官方记录；不同年份开放日有变化，需联系敦煌国乐确认",
+      "english": "The exhibition hall has an official record of free opening by reservation; opening days vary in different years, and confirmation with Dunhuang Guoyue is required."
+    },
+    "df685b6f8e2072becc5cf604f01c0540ce7fe964eec5e6508b78f91936504f45": {
+      "source": "周二09:00–15:00；必须提前致电预约；已核对为联明路400号民族乐器一厂陈列馆/民族乐器博物馆；必须提前致电确认预约日，不套用上音东方乐器博物馆时间。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Tuesday 09:00–15:00; advance telephone booking is required; verified as the Exhibition Hall of the First National Musical Instrument Factory / National Musical Instrument Museum, 400 Lianming Road; you must call in advance to confirm the booking day, and do not apply the hours of the Shanghai Conservatory of Music Oriental Musical Instrument Museum. Unspecified opening days, last entry, and booking conditions: You need to contact the venue yourself to verify this."
+    },
+    "3f82ae70b6346f101345a0e164f5603525b2fcfa9cfa76fe22a5c656c85edeae": {
+      "source": "锦囊妙馆展厅免费向公众开放，位于闵行新虹桥社区文化活动中心",
+      "english": "The Jinnang Miaoguan exhibition hall is free and open to the public, located at Minhang Xinhongqiao Community Cultural Activity Center."
+    },
+    "e358d86c8bbbaf59119e4e524a28ca246d0ccbce0cd7599180b5cf863bc1c864": {
+      "source": "周一至周日09:00–11:00、13:00–16:00；午间11:00–13:00不在公开开放时段内；采用2026年介绍；体验活动与参观分开安排，咨询021-54143173",
+      "english": "Monday to Sunday 09:00–11:00, 13:00–16:00; the midday 11:00–13:00 period is not within the publicly listed opening hours; based on the 2026 introduction; experience activities and visits are arranged separately; inquire at 021-54143173."
+    },
+    "0b493fb7cce7e2b30d964d875c00f531854c35adda8baf572935a9e293e1489f": {
+      "source": "成人18元/人；学生半价；65岁及以上、6岁及以下或1.2米以下儿童等凭证免票",
+      "english": "Adult 18 yuan/person; students half price; people aged 65 and above, children aged 6 and below, or children under 1.2 meters, etc., are free with proof."
+    },
+    "7a2b3839600c263247dde0f1a28389853b2ba2db3f02a5e08019f56afb8b35cd": {
+      "source": "2026年10月留言福利中草编杯垫/草编体验限额免费；限入选名额，已结束。普通体验价格未查到。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "In the 2026/10 comment benefit, straw-woven coasters/straw-weaving experience are free for a limited quota; limited to selected slots, and has ended. The regular experience price was not found. Current bookable items, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "73da8c47649f893d0e82308e157f6ff2ad4937bd56651b07d0c60db1c14f1205": {
+      "source": "2026年10月预告列出的非遗体验及公益讲解免费；仅适用于所列场次，已结束。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "The intangible cultural heritage experiences and public welfare guided tours listed in the 2026/10 preview are free; this applies only to the listed sessions and has ended. Current bookable items, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "3d3a73231f56d95022e1ea0f2b7532d12107339bda9444d57fdac032e553507d": {
+      "source": "周二至周日09:00–11:30、13:00–16:30；周一闭馆；11:00和16:00分别停止入场；按该研究所运营的上海工艺美术博物馆参观项目记录；午间11:30–13:00不开放",
+      "english": "Tuesday to Sunday 09:00–11:30, 13:00–16:30; closed on Monday; last entry at 11:00 and 16:00 respectively; according to the records of the Shanghai Arts and Crafts Museum visitor program operated by this institute; not open during midday 11:30–13:00"
+    },
+    "efb5c784078a2459c5ba91116324291234ba63f9fed913ada66e9a4cc43f009b": {
+      "source": "土山湾博物馆免费参观",
+      "english": "Tushanwan Museum is free to visit."
+    },
+    "ea1242dd013d32cb489cb15a324e3d3ba2654880c5ec774e1601d053124be8fe": {
+      "source": "周二至周日09:00–16:30；16:00停止入场；国家法定假日另行；周一未列为开放日；体验课程另需报名，不等于开放时间内均有课程",
+      "english": "Tuesday to Sunday 09:00–16:30; last entry at 16:00; national statutory holidays are separate; Monday is not listed as an open day; experience courses require separate registration, and this does not mean courses are available at all times during opening hours."
+    },
+    "6ead381035b46d3b4542cf52b3cfdd1f0ad28b61e6ee8ac2801bf3c4758f6ae7": {
+      "source": "2023年6月10—11日木版水印展厅“绝技千年”展览免费；仅为该历史开放日，日常现行票价未确认。当前参观费用需要用户亲自联系场馆核查。",
+      "english": "The 'A Millennium of Master Skills' exhibition in the woodblock watermark exhibition hall on 2023/6/10–11 is free; this is only for that historical open day, and the current regular admission price is unconfirmed. Current admission costs: You need to contact the venue yourself to verify this."
+    },
+    "3a12df60d5bdf0113b9f4064ebd821dab8b2cbcc06209456d56f00cd948dfd71": {
+      "source": "仅有历史或节假日时段，需要用户亲自联系场馆核查。仅作范围或历史参考：2023年6月10–11日10:00–17:00（历史展览开放）；该历史展16:30停止入场；目前常设开放日未查到。",
+      "english": "There are only historical or holiday time slots; You need to contact the venue yourself to verify this. For scope or historical reference only: 2023/6/10–11, 10:00–17:00 (historical exhibition open); last entry for that historical exhibition was at 16:30; no current permanent open days have been found."
+    },
+    "6d2a24da0b6e72cc153ea64150519e6df205f2e0533bfad2fbc7b0a5ea421949": {
+      "source": "长宁公共文化免费场馆指南列明的参观空间；参观免费，活动费用须分别确认",
+      "english": "A visitable space listed in the Changning Public Culture Free Venue Guide; admission is free, activity fees must be confirmed separately."
+    },
+    "ab47c919c175e0b2b8b77d7d3bc27a7b83028865684f986fae2f7957e921274c": {
+      "source": "周一至周日08:30–17:30；固定闭馆日、末次入场未另列；北渔路95号非遗传承体验中心常设服务时段；具体体验和讲解另预约。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Monday to Sunday 08:30–17:30; fixed closing days and last entry are not separately listed; this is the regular service period of the Intangible Cultural Heritage Inheritance Experience Center at 95 Beiyu Road; specific experiences and guided tours require separate booking. Unspecified opening days, last entry, and booking conditions: You need to contact the venue yourself to verify this."
+    },
+    "eb405b14e8edb9527f96bd416a2b13c6b37d1d27e52e5357386c5f2e22c8e407": {
+      "source": "普陀区公共文化设施免费开放；馆内部分活动另需抢票报名，不能据此认定所有活动无费用",
+      "english": "Putuo District public cultural facilities are open free of charge; some activities in the venue require separate ticket-grabbing registration, and this cannot be used to conclude that all activities are free of charge."
+    },
+    "df14d862980d33eb3813784633b628e65198c517ef4f41ea6351b44df5c2a2eb": {
+      "source": "每日08:30–17:30；延时开放视项目安排；节假日/具体项目调整须向馆方确认；采用文旅局政民互动公布的访客开放时段；另有直属单位页面列办公08:30–16:30，未把办公时间混作参观时间。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Every day 08:30–17:30; extended opening depends on project arrangements; holiday/specific project adjustments must be confirmed with the venue; this uses the visitor opening hours published in the Culture and Tourism Bureau's government-citizen interaction; separately, a directly affiliated unit page lists office hours 08:30–16:30, and office hours have not been confused with visiting hours. Unspecified opening days, last entry, and booking conditions: You need to contact the venue yourself to verify this."
+    },
+    "3f6137028f40868f215514ebb6159e4ea3b7ef6325640b1d910ec4e8165d32ef": {
+      "source": "孙佳沐容古今传承非遗生活馆免费参观",
+      "english": "Sun Jiamu Rong Ancient and Modern Inheritance Intangible Cultural Heritage Life Hall is free to visit."
+    },
+    "1bb119be7a98cb6e1f66fe3feed18951585595e94c42a9812b280a94d098874c": {
+      "source": "澡豆、艾草膏、浴球、口红、零拷洗发水、研磨皂等体验各标价199元；原文未明确按人还是按份，预约前须确认单位及包含内容。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "Experiences such as bath beans, mugwort ointment, bath bombs, lipstick, refill shampoo, and milled soap are each priced at 199 yuan; the original text does not specify whether this is per person or per portion, so the unit and included contents must be confirmed before booking. Current bookable items, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "e8d1a71245e2ae5ba76245ae7d47ce84409f912fb2b34709697bb7e025c7a15b": {
+      "source": "周一至周日10:00–22:00；固定闭馆日、末次入场未另列；对应凯德龙之梦A座四楼非遗生活馆；各体验项目以现场及预约为准。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Monday to Sunday 10:00–22:00; fixed closing days and last entry are not separately listed; this corresponds to the Intangible Cultural Heritage Life Hall on the fourth floor of Building A of CapitaLand Dream; each experience item is subject to on-site availability and booking. Unspecified opening days, last entry, and booking conditions: You need to contact the venue yourself to verify this."
+    },
+    "8f249ed755487cda6171e004950a6620b345f85388627a88a9c1ad2dbbb5d2a5": {
+      "source": "2026年7月3、10、17、24、31日“博物馆小课堂”免费；需报名，活动已结束。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "On 2026/7/3, 10, 17, 24, 31, \"Museum Mini Class\" is free; registration is required, and the event has ended. Currently bookable items, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "8e27529d2370972f4afa46f5c46a8439b33421e5ad9c62ede6396f19ff55005d": {
+      "source": "周二至周日09:30–16:00；周一闭馆，节假日除外；草编手作有独立的报名/预约场次；勿把活动起始时间当作全天开馆时间。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Tuesday to Sunday 09:30–16:00; closed on Monday, except holidays; straw weaving handicrafts have separate registration/reservation sessions; do not take the activity start time as the all-day opening time. Unclear opening days, last entry, and reservation conditions: You need to contact the venue yourself to verify this."
+    },
+    "2504c4725684f83c8cba6eb0911691e5d950bf16095d52e867c506e34c59684d": {
+      "source": "2026秋季社区（老年）学校在娄塘中大街56号设非遗传承馆教学点，课程不收学费；面向符合条件社区居民，不能当作散客体验报价。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "In 2026 fall, the community (senior) school sets up an intangible cultural heritage inheritance hall teaching site at No. 56 Zhongdajie, Lutang; courses do not charge tuition; it is for eligible community residents and cannot be treated as a quotation for individual visitor experience. Currently reservable items, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "79c3d81396a2a90152ea9f6ae85c22a5ee91a751a2e5d5a118b5535a5d81d58a": {
+      "source": "周一至周六09:00–16:30；周日未列开放；末次入场未公布；团队预约电话13651771776；公益课程不定期开设。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Monday to Saturday 09:00–16:30; Sunday is not listed as open; last entry is not announced; group reservation phone 13651771776; public welfare courses are offered irregularly. Unclear opening days, last entry, and reservation conditions: You need to contact the venue yourself to verify this."
+    },
+    "c5745d1ca0da1099d2e162af9b2b59f40046a5b463727e99abbb5df07648d6be": {
+      "source": "正缘红木非遗艺术馆免费参观，嘉定镇西大街56号",
+      "english": "Zhengyuan Rosewood Intangible Cultural Heritage Art Museum offers free admission, No. 56 Xidajie, Jiading Town."
+    },
+    "0e830095f27be89e3eb2897214d0288106dee8f3eb8981e6f1ff0b39a15fde9a": {
+      "source": "按人：书签/筷子60元，按摩梳88元，发簪98元，榫卯98元起，手串/算盘/毛笔架158元。需提前2天预约。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "Per person: bookmark/chopsticks 60 yuan, massage comb 88 yuan, hairpin 98 yuan, mortise-and-tenon 98 yuan and up, bracelet/abacus/brush rack 158 yuan. Reservation is required 2 days in advance. Currently reservable items, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "188299311aca332f5ab03e188837b74821b81cd5ff38330ee68ca7613a34b3d2": {
+      "source": "周一至周日08:30–17:00；固定闭馆日、末次入场未另列；2026年10月资料列嘉定西大街56号；2025资料曾列张顾路地址，预约时需同时确认当前地址。体验提前2天预约。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Monday to Sunday 08:30–17:00; fixed closing days and last entry are not separately listed; 2026/10 materials list No. 56 Xidajie, Jiading; 2025 materials once listed a Zhanggu Road address, and the current address needs to be confirmed at the same time when reserving. Experiences require reservation 2 days in advance. Unclear opening days, last entry, and reservation conditions: You need to contact the venue yourself to verify this."
+    },
+    "a76be450b3d93f03b67626f260de81224be5adff08e7b73cff7b680248c254b5": {
+      "source": "老街免费；室内展馆成人票32，儿童学生票（1.3m-1.5m）18，亲自一大一小票48。具体适用范围及票价需要用户亲自联系场馆核查。",
+      "english": "Old street is free; indoor exhibition hall adult ticket 32, child/student ticket (1.3m-1.5m) 18, one-adult-and-one-child family ticket 48. Specific scope of application and ticket prices: You need to contact the venue yourself to verify this."
+    },
+    "a165f7b1395c734981233d26a9ba2b3fd005fbdc6fc1566fc9e69a78afb4c608": {
+      "source": "2026年9月25日—10月30日曾售40元/人联票，含门票与三项非遗体验；已过期，不代表当前套餐。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "From 2026/9/25 to 10/30, a 40 yuan/person combo ticket was once sold, including admission and three intangible cultural heritage experiences; it has expired and does not represent the current package. Currently reservable items, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "143c803f05212669cda58009daede8cace2dba3158a392d666301e9b74fa138c": {
+      "source": "每日9:00-16:30；16:00停止入园；已确认。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Daily 9:00–16:30; entry stops at 16:00; confirmed. Unclear opening days, last entry, and reservation conditions: You need to contact the venue yourself to verify this."
+    },
+    "1467d39b3a3bdd036b5489d06ca38ad644cdee16849924691c140140ae6657fa": {
+      "source": "免费参观，需提前预约",
+      "english": "Free admission; advance reservation required."
+    },
+    "ef4b0d3ce6731d953b6df81fcb3d7a154c2380453cb51703a073c40d2d51782b": {
+      "source": "传统丝毯样图绘制、编制体验50元/人；需电话预约，公开资料较早。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "Traditional silk rug sample pattern drawing and weaving experience 50 yuan/person; telephone reservation required, and the public information is relatively old. Currently reservable items, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "e9cd09cafe703b3185eee4fbd25e1f1f71394256669c49e662baf7d7c947f53e": {
+      "source": "08:30–11:00、13:00–16:30；午间11:00–13:00不开放；具体开放星期未公布；免费参观须预约，课程也需电话预约。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "08:30–11:00, 13:00–16:30; closed at midday 11:00–13:00; specific open weekdays are not announced; free admission requires reservation, and courses also require telephone reservation. Unclear opening days, last entry, and reservation conditions: You need to contact the venue yourself to verify this."
+    },
+    "1a7da56da8a7143735edc08567985b5586212076e3b2ec5038b95f63975a239a": {
+      "source": "吕巷干溪街258号保护中心免费参观",
+      "english": "The protection center at No. 258 Ganxi Street, Lüxiang, offers free admission."
+    },
+    "7cab2da53ba0b2cfbfd6d989c6b5ff19f9e5193fc73edf64851444fcc955b7ee": {
+      "source": "庄行老街东兴楼公益演出不收门票，并提供免费茶水；不同日期节目须确认",
+      "english": "The public-benefit performance at Dongxinglou on Zhuanghang Old Street charges no admission and provides free tea; programs on different dates must be confirmed."
+    },
+    "40c20da50bcd81ef0bed440adb0f201d1a720c5bad8c2cab10148a8545326a2d": {
+      "source": "“相约星期六，快乐东兴楼”等社区公益曲艺演出免费；属于所述公益项目。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "Community public-benefit quyi performances such as “Meet on Saturday, Happy Dongxinglou” are free; they belong to the public-benefit project described. Current bookable items, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "f1a2b955053c18115a6630b6c89c76534ddd0ac3716db6d338e78d6954619726": {
+      "source": "仅有活动安排，非每日开放时间，需要用户亲自联系场馆核查。仅作范围或历史参考：较早报道：每周六上午公益曲艺；每日完整开门/关门时段未公开；当前演出与闭馆日未确认。",
+      "english": "Only the activity schedule is available; it is not daily opening hours. You need to contact the venue yourself to verify this. For scope or historical reference only: an earlier report: public-benefit quyi on Saturday mornings; the complete daily opening/closing hours have not been made public; the current performances and closing days have not been confirmed."
+    },
+    "4834be20e033fe285ebae09f4b76e8a0b5fd3346b3eeeca6da856bc5d86a5be0": {
+      "source": "50元/位，带讲解",
+      "english": "50 yuan/person, with guided commentary."
+    },
+    "b66ce89eb11db8df0cca46cb44be698a78dd46a038a81ba5cd5e934d56616faf": {
+      "source": "常态体验：生肖挂件128元/位；线戏198元/位；擀棉条纺纱80元/位；梭织198元（单位请确认）。上述项目均含馆内参观；植物染电话询价。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "Regular experiences: Chinese zodiac pendant 128 yuan/person; string puppet show 198 yuan/person; cotton sliver rolling and spinning 80 yuan/person; shuttle weaving 198 yuan (please confirm the unit). All the above items include a museum visit; for plant dyeing, inquire by telephone. Current bookable items, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "1886927ca5ff49e1a502417144f8e9f6f4b1c9e557f34fca42c37ad85059fda7": {
+      "source": "每日09:00–11:30、13:30–16:00；午间11:30–13:30不开放；线戏、植物染、梭织等需电话提前预约；参观时段不等于每个项目都有即时库存。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Daily 09:00–11:30 and 13:30–16:00; closed during midday 11:30–13:30; string puppet show, plant dyeing, shuttle weaving, etc. require advance booking by telephone; visiting hours do not mean every item has immediate availability. Unclear opening days, last admission, and booking conditions: You need to contact the venue yourself to verify this."
+    },
+    "83b6cecac6190b105a0c45d17555255adf167ca161316152714702755074c58e": {
+      "source": "普陀区非物质文化遗产馆免费参观，兰溪路138号",
+      "english": "Putuo District Intangible Cultural Heritage Museum offers free admission, 138 Lanxi Road."
+    },
+    "73699fcc3d532f7e38d902f191896a55522219125dd13e8678eee6bf2ab35c64": {
+      "source": "周二至周日08:30–16:30；周一展休；16:00起停止入场；采用2026年9月区政府明确；另有10月转载只写周二至周四，未据此删去周末",
+      "english": "Tuesday to Sunday 08:30–16:30; Monday closed for exhibition; admission stops at 16:00; based on the district government clarification in 2026/9; another reprint from month 10 only wrote Tuesday to Thursday, and weekends were not deleted on that basis."
+    },
+    "d9e5fa44a6daf6419d0644479ff01f103b2a46cb03f1f519c3d82ac02c64acf4": {
+      "source": "开放安排未明确，需要用户亲自联系场馆核查。",
+      "english": "The opening arrangements are not clear. You need to contact the venue yourself to verify this."
+    },
+    "c771e6a5aeb462b9e7f67baf1ded51c673941dedce8f465e91ca4f70cf93b291": {
+      "source": "需预约，具体时段未明确，需要用户亲自联系场馆核查。仅作范围或历史参考：未公开固定每日时段，参观需事先预约确认；闭馆日、末次入场未查到。",
+      "english": "Advance booking is required; the specific time slots are not clear. You need to contact the venue yourself to verify this. For scope or historical reference only: no fixed daily time slots have been made public; visits require prior booking confirmation; closing days and last admission have not been found."
+    },
+    "4bf71f7e6ee2746f8f9832f14bd4d5709fa787fc5687bf9a49d5a925ef82133b": {
+      "source": "2026-03-28资料载明：‘取消门票收费，免费向公众开放’",
+      "english": "The material dated 2026-03-28 states: ‘Admission fees are cancelled, and it is open to the public free of charge.’"
+    },
+    "9e41baff16810c58555cfd4deb8e3915b2fe839e4e21d4a9e8425b35e6c6948b": {
+      "source": "开放时段资料较早，需要用户亲自联系场馆核查。仅作范围或历史参考：2021年旧馆资料：08:00–16:30；2026新展馆现行时段未确认；现行闭馆日与停止入场时间未查到。",
+      "english": "The opening-hours information is earlier. You need to contact the venue yourself to verify this. For scope or historical reference only: 2021 old-venue material: 08:00–16:30; the current hours of the 2026 new exhibition hall have not been confirmed; the current closing days and admission stop time have not been found."
+    },
+    "76018e13126ecd26bf49b9795ca3fa316d985a383ad8b75b3a00187812128522": {
+      "source": "新场海派中医基地免费参观，非瑞金二路文献馆本馆",
+      "english": "The Xinchang Shanghai-style Traditional Chinese Medicine Base offers free admission; it is not the main venue of the Ruijin Second Road Literature Museum."
+    },
+    "a5a248dfa4f42ffdcdfe27ace92f109f7f8c4aab5215416a5f11d89e4b26afd5": {
+      "source": "周二至周日09:00–16:00；每周一及法定节假日闭馆；新场基地与瑞金二路文献馆为不同地点；讲解均需预约。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Tuesday to Sunday 09:00–16:00; closed every Monday and on statutory holidays; the Xinchang Base and the Ruijin Second Road Literature Museum are different locations; all guided tours require booking. Unclear opening days, last admission, and booking conditions: You need to contact the venue yourself to verify this."
+    },
+    "60d9ef3844d2cee288bd7c304343cb0b248e2273f95f8140c19a845bd91b537d": {
+      "source": "2026年7月4日农民画彩伞、7月11日盘扣、7月25日扎染等场次免费，需预约；已结束。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "On 2026/7/4 farmer-painting colored umbrellas, 7/11 pankou (Chinese frog closures), 7/25 tie-dye and other sessions are free, reservation required; already ended. Current bookable items, pricing units and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "495a29202a7c0c7e8b77b06ce0b3be8ac31e6485e002c74d542504ba4865463c": {
+      "source": "周二至周日09:00–16:00；周一未列为开放日；末次入场未公布；非遗体验场次须报名；核对地址为吕巷干溪街258号。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Tuesday to Sunday 09:00–16:00; Monday is not listed as an open day; last admission is not announced; intangible cultural heritage experience sessions require registration; the address to check is 258 Ganxi Street, Lüxiang. Unspecified open days, last admission and reservation conditions: You need to contact the venue yourself to verify this."
+    },
+    "20e7e77754f386d63ba9023069b72d3edee6bb77760acb600b62a74da604f7ed": {
+      "source": "松江非物质文化遗产传习基地免费参观",
+      "english": "Songjiang Intangible Cultural Heritage Transmission and Learning Base offers free admission."
+    },
+    "fa961cd0c855f7831e39a1b00c33ae0f40d39beba4f599c073a2ded91897816f": {
+      "source": "2026年10月出的皮影、古陶瓷修复、戏曲体验等场次免费，名额有限、需预约；已结束。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "In 2026/10, shadow puppetry, ancient ceramic restoration, opera experience and other sessions are free, places are limited and reservation is required; already ended. Current bookable items, pricing units and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "f7a27856a380d05e1cdde695acef583b535c11a08d3189dcee1abda30b037387": {
+      "source": "周二至周日09:00–16:00；周一闭馆；具体展演与体验需预约，不保证开放时间内随到随做。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Tuesday to Sunday 09:00–16:00; closed on Monday; specific performances and experiences require reservation; walk-in participation during opening hours is not guaranteed. Unspecified open days, last admission and reservation conditions: You need to contact the venue yourself to verify this."
+    },
+    "e107fd51ae9edc1b20051586e7d3c1d89224d987f0ad04021e6006acaea9743a": {
+      "source": "普通参观门票免费；馆内动手体验另收材料费，特展和人工讲解另计",
+      "english": "General admission is free; hands-on experiences in the venue charge a separate materials fee; special exhibitions and staff-guided tours are charged separately."
+    },
+    "90460ab9b7573a0540c5aca1defc47c4902830b31b9a0dc7635b24e900e457a2": {
+      "source": "2026年7月1日起基础讲解400元/批（不超过20人，约60分钟）；“数刻龟兹”沉浸式导览常规78元/人、优惠39元/人（约30分钟）；一般印刷手作材料费未公布统一数额。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "From 2026/7/1, basic guided tour is 400 yuan/batch (no more than 20 people, about 60 minutes); “Shuke Qiuci” immersive guided tour is regular 78 yuan/person, discounted 39 yuan/person (about 30 minutes); no unified amount has been announced for the general printing handmade materials fee. Current bookable items, pricing units and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "3813151268ea966c59c6250664266cf19e5a87e44af5c81aa787b10043afd982": {
+      "source": "周二至周日09:00–11:00、13:00–16:00；周一闭馆；15:30停止入馆；法定节假日另通知；2026年7月1日起规则：散客微信预约；10人及以上团队须提前7天预约，讲解另约。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Tuesday to Sunday 09:00–11:00, 13:00–16:00; closed on Monday; entry stops at 15:30; statutory holidays will be notified separately; from 2026/7/1 the rules: individual visitors reserve via WeChat; groups of 10 people or more must reserve 7 days in advance, guided tours must be reserved separately. Unspecified open days, last admission and reservation conditions: You need to contact the venue yourself to verify this."
+    },
+    "d6c4b87d80eb695a66c30b19ea2251c2cc3d95770356c37b9b3fe4195ddee357": {
+      "source": "传统木作工具展、传统木作史展公开列为免费",
+      "english": "The Traditional Woodworking Tools Exhibition and the Traditional Woodworking History Exhibition are publicly listed as free."
+    },
+    "9085fca5a0c89b2baaf50908da8bad800407872915680b29e0e31535d69b2999": {
+      "source": "开放资料存在矛盾，需要用户亲自联系场馆核查。仅作范围或历史参考：09:00–16:00；2025曾列09:00–16:30；两来源闭馆时间不同，固定休馆日未明确。",
+      "english": "Opening information is contradictory. You need to contact the venue yourself to verify this. For scope or historical reference only: 09:00–16:00; in 2025 it was once listed as 09:00–16:30; the two sources have different closing times, and the fixed closing day is not specified."
+    },
+    "ed5b572aab5209943069b07384eacd019488f766e02b1d97375fc61383af3e87": {
+      "source": "海上贤韵非遗活态馆免费参观",
+      "english": "Haishang Xianyun Intangible Cultural Heritage Living Museum offers free admission."
+    },
+    "7132ff3194de5bb7b6ebdc7b8a9185a9e4c4b1492fbda55cec7ac808e91a9229": {
+      "source": "2025暑期风筝制作、织带/布艺等体验价150元/人；对应历史场次，不作为现行报价。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "2025 summer kite making, ribbon/fabric craft and other experience prices are 150 yuan/person; these correspond to historical sessions and are not current quotations. Current bookable items, pricing units and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "76bfb331636a28523ed7a86a6245b373afa5c3ed55c4921ac38da884bc6e991b": {
+      "source": "周一至周五09:00–16:00；节假日不开放；周末未列开放；团队请提前预约；体验课程时段需另询，13818082509。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Monday to Friday 09:00–16:00; closed on holidays; weekends are not listed as open; groups please reserve in advance; experience course times require separate inquiry, 13818082509. Unspecified open days, last admission and reservation conditions: You need to contact the venue yourself to verify this."
+    },
+    "419097fc1fb8b84e81f92b5f44e437f3b17a78bf0fee9ce873f4852d6d7863f4": {
+      "source": "2026年7月4、11、25日及8月1日夜场：体验木作工具免费；筷子、手镯、书签、三柱鲁班锁制作课收费但未列金额。均须电话预约，活动已结束。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "Evening sessions on 2026/7/4, 11, 25 and 8/1: experiencing woodworking tools is free; the making classes for chopsticks, bracelets, bookmarks and three-pillar Luban locks are charged, but the amounts are not listed. All require telephone reservation, and the event has ended. Current bookable items, pricing units and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "6a3049e5afad505f4a7287d6e0e13f9cab6fea1da83a85597d9decd31eefe0bd": {
+      "source": "周二至周日09:00–17:00；周一闭馆；通过“华山263老字号品牌馆”小程序提前预约。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Tuesday to Sunday 09:00–17:00; closed on Monday; make an advance reservation via the \"Huashan 263 Time-honored Brand Pavilion\" mini-program. Unspecified opening days, last entry, and reservation conditions: You need to contact the venue yourself to verify this."
+    },
+    "80e44a06ffdeaa3704de0cf1ab58039a8dc0d70fc97a8a8c5b821b4974c242c9": {
+      "source": "仅有所在中心或景区时段，需要用户亲自联系场馆核查。仅作范围或历史参考：所在雷允上药城门店09:00–21:00；医药健康馆独立时段未公布；24小时夜间值班仅指药店服务，不表示文化馆24小时开放。",
+      "english": "Only the time slots of the center or scenic area where it is located are available; You need to contact the venue yourself to verify this. For scope or historical reference only: the Leiyunshang Pharmacy City store where it is located is 09:00–21:00; independent hours for the Medicine and Health Hall are not published; the 24-hour night duty refers only to pharmacy services and does not mean the cultural center is open 24 hours."
+    },
+    "5cab504754726d995a2911e6e8772658baad0bfd8fe45340e4ee7d840e8df42e": {
+      "source": "周二至周日10:00–20:30；周一未列为开放日；节假日另看；仅指北渔路95号非遗主题书房，不与仙霞路艺术主题书房混用；手作需另报名",
+      "english": "Tuesday to Sunday 10:00–20:30; Monday is not listed as an opening day; holidays are separate; refers only to the Intangible Cultural Heritage Theme Study at No. 95 Beiyu Road and is not to be confused with the Art Theme Study on Xianxia Road; handicrafts require separate registration"
+    },
+    "8799d48969de48f2506d1f41c1a116b3495fada6da0c694399ad67cb316d2241": {
+      "source": "周一至周日09:00–16:30；固定闭馆日、末次入场未另列；博乐展堂展览及活动可单独调整；采用2026年场馆服务。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Monday to Sunday 09:00–16:30; fixed closure days and last entry are not separately listed; exhibitions and activities in Bole Exhibition Hall may be adjusted separately; uses 2026 venue services. Unspecified opening days, last entry, and reservation conditions: You need to contact the venue yourself to verify this."
+    },
+    "649a0fc7237ed893d24148112da8491acf0a9ad8ee114917d6822f2e8f95363c": {
+      "source": "免费",
+      "english": "Free"
+    },
+    "6e486548844232c633c3a34aa91f289768788d1f22881598080f59b79bc5b9ac": {
+      "source": "仅有所在中心或景区时段，需要用户亲自联系场馆核查。仅作范围或历史参考：所在上海市群众艺术馆：周一至周日09:00–17:00；会客厅单独闭馆日、末次入场未明确。",
+      "english": "Only the time slots of the center or scenic area where it is located are available; You need to contact the venue yourself to verify this. For scope or historical reference only: the Shanghai Mass Art Center where it is located: Monday to Sunday 09:00–17:00; independent closure days and last entry for the reception hall are not specified."
+    },
+    "821375eefa0029321830af0c398786d61268b234a65e731de0ef9663c751e2af": {
+      "source": "公共参观免门票；馆内各剧场、沉浸式演出另售票，不存在一个统一演出票价",
+      "english": "Public visits are free of admission; the various theaters and immersive performances inside are ticketed separately; there is no single unified performance ticket price."
+    },
+    "ad1b4c6df12410a0d159aa1d12b5c61aa135f36ab27ce774bef50108945052ac": {
+      "source": "各剧场演出单独售票，按剧目和场次定价；本轮未取得可通用的活动价。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "Performances in each theater are ticketed separately, priced by production and session; no generally applicable event price was obtained for this round. Current bookable items, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "13ca2624153a9457fadaf01df918afcc4af6402ad165e10d614dc7a4669ca458": {
+      "source": "开放时段资料较早，需要用户亲自联系场馆核查。仅作范围或历史参考：2024运营招标资料：周一至周日11:00–23:00；当前固定闭馆日与统一停止入场时间须确认。",
+      "english": "Opening-hours information is relatively old; You need to contact the venue yourself to verify this. For scope or historical reference only: 2024 operations tender materials: Monday to Sunday 11:00–23:00; the current fixed closure days and unified last admission time must be confirmed."
+    },
+    "9f4ad121da57a35fc2e1cda3aef6e53e24aab727077cabfecc18e7ca69f07a63": {
+      "source": "乐游上海导览标注‘门票：免费’，地址为生产街134号；制作体验费用另按场馆安排",
+      "english": "The Le You Shanghai guide marks 'Ticket: Free', address No. 134 Shengchan Street; craft-making experience fees are separate according to venue arrangements."
+    },
+    "10a168af6c6ae111991f6e44bbff818393b220dad394e2e35bd3bd5bb559cc74": {
+      "source": "2018年前后公开老街攻略：小笼DIY58元/张，DIY加景点联票80元/张；资料较早，不能作为现行可订价。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "Public old-street guides around 2018: xiaolongbao DIY 58 yuan/ticket, DIY plus scenic spot combo ticket 80 yuan/ticket; the information is relatively old and cannot be used as a currently bookable price. Current bookable items, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "f191def92155104fe9539ff4d067206a7f8cb034a0872645f5f4bb2467283938": {
+      "source": "公开2026亲子指南：07:30–17:30；固定休馆日未列；末次入场未公布；生产街134号小笼体验，须电话69120286预约；开放时段不代表DIY课程随到随开。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Public 2026 parent-child guide: 07:30–17:30; fixed closure days are not listed; last entry is not published; xiaolongbao experience at No. 134 Shengchan Street requires reservation by phone at 69120286; opening hours do not mean DIY classes start on a walk-in basis. Unspecified opening days, last entry, and reservation conditions: You need to contact the venue yourself to verify this."
+    },
+    "634298d2700ab2b38d5e5c3bea1b17ac04955b104e1748dc8a402cd315a8c64e": {
+      "source": "公开嘉定报道注明八分园中国百年搪瓷展览馆参观免费",
+      "english": "A public Jiading report states that admission to the Bafen Garden China Century Enamel Exhibition Hall is free."
+    },
+    "084095fdb390c911349cd1a3360fccc628164e6e0f113a80ae13139f7db622bb": {
+      "source": "开放时段资料较早，需要用户亲自联系场馆核查。仅作范围或历史参考：09:00–16:00（公开资料称常态化开放）；具体每周开放日未列明。",
+      "english": "Opening-hours information is relatively old; You need to contact the venue yourself to verify this. For scope or historical reference only: 09:00–16:00 (public information describes it as regularly open); the specific weekly opening days are not listed."
+    },
+    "938346147ab76ec9427870f1f08a2d0d712dd9211dfa1f5453f5460cbedb2963": {
+      "source": "官方镇刊注明参观免费、体验收费；费用标准请看“叶榭非遗馆”",
+      "english": "The official town publication notes that admission is free and experiences are charged; for the fee standards, please see 'Yexie Intangible Cultural Heritage Museum'."
+    },
+    "347c71fd75ae11007c6cd6f096a39c235e0104e7833f3ebc0a83427c672f8f31": {
+      "source": "体验课程收费，金额未在公开镇刊中列明。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "Experience courses are charged, and the amount is not listed in public town publications. Current bookable items, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "0b40c19dfe055305b0989b3b99fa7dc49a9ed406e70102e3b7ffcc8d951120ac": {
+      "source": "仅有历史或节假日时段，需要用户亲自联系场馆核查。仅作范围或历史参考：试运营旧每周二、周四09:30–16:00；当时其余日期未列开放；现行闭馆日未确认。",
+      "english": "Only historical or holiday-period time slots are available: You need to contact the venue yourself to verify this. For scope or historical reference only: during the old trial operation, every Tuesday and Thursday 09:30–16:00; at that time, other dates were not listed as open; current closing days have not been confirmed."
+    },
+    "2635cb446a0a292b9f33c69313d97e0e406d491d96f099ab28965a57b0a5bfc3": {
+      "source": "旧版上海游览指南注明免费参观；资料年代较早，需确认目前开放。当前参观费用需要用户亲自联系场馆核查。",
+      "english": "The old edition of the Shanghai tour guide notes free admission; the material is relatively old, and whether it is currently open needs to be confirmed. Current admission fees: You need to contact the venue yourself to verify this."
+    },
+    "d0de11093927b9dbdaad3221163ed65a4d299c682c7bce437dbedb0a8ac11124": {
+      "source": "开放时段资料较早，需要用户亲自联系场馆核查。仅作范围或历史参考：旧指南：09:00–11:30、13:30–17:00；午间11:30–13:30；开放星期未列明。",
+      "english": "The opening-hours information is relatively old: You need to contact the venue yourself to verify this. For scope or historical reference only: old guide: 09:00–11:30, 13:30–17:00; midday 11:30–13:30; opening weekdays are not listed."
+    },
+    "3e2b283ef2f78904fbac90ce22832ba5e91b420aedc792dfed3ca9d2fcf0eb2b": {
+      "source": "成人票25元，学生票15元。用户提供参考：同程‘成人票25／学生票15’，携程‘门票成人票25.00’。具体购票条件以官方说明为准",
+      "english": "Adult ticket 25 yuan, student ticket 15 yuan. User-provided reference: Tongcheng 'Adult ticket 25 / Student ticket 15', Ctrip 'Ticket adult ticket 25.00'. Specific ticket purchase conditions are subject to the official instructions."
+    },
+    "b0fe51a7e75bc19ab268db03bbbcf39398cd4719839f0e179df9a3bfd89bc1b8": {
+      "source": "途牛公开在售页：不烧制不带走拉坯68元起；釉上彩绘168元起；釉下彩绘/花纸拓印178元起；陶艺拉坯238元起。各套餐适用年龄/烧制/带走规则不同。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "Tuniu public on-sale page: wheel throwing without firing and without taking away starts at 68 yuan; overglaze painting starts at 168 yuan; underglaze painting / decal rubbing starts at 178 yuan; pottery wheel throwing starts at 238 yuan. The applicable age / firing / take-away rules differ for each package. Current bookable items, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "d986217dffce90bb360ccd8c68d4a4c9c19ce818876f4b007e213b92f0bf0154": {
+      "source": "开放资料存在矛盾，需要用户亲自联系场馆核查。仅作范围或历史参考：2026区政府线路：09:30–17:00；其他公开页列09:00–17:30或分午间时段；周一是否开放及午间休息存在来源差异。",
+      "english": "Opening information is contradictory: You need to contact the venue yourself to verify this. For scope or historical reference only: 2026 district government route: 09:30–17:00; other public pages list 09:00–17:30 or split midday time periods; whether it is open on Monday and the midday break differ by source."
+    },
+    "8cb5c2c13cbb4c9cb66f6c3cc674b6a7ecdb05295a8ecd2d33127ec3bd397095": {
+      "source": "政府公开参考成人60元、学生30元；同程有10人起订40元起的团队票，不能当作普通散客价",
+      "english": "Government public reference: adult 60 yuan, student 30 yuan; Tongcheng has group tickets with a minimum of 10 people starting at 40 yuan, which cannot be treated as the regular individual visitor price."
+    },
+    "5fc43f632659cfc89b2fc3274c1da7ae9870a4bbf2b4675f1ed5944bbba977e6": {
+      "source": "周二至周日09:00–17:00；周一闭馆（法定节假日除外）；16:30停止入场；匠作教室体验有独立课程安排，需另预约。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Tuesday to Sunday 09:00–17:00; closed on Monday (except statutory holidays); entry stops at 16:30; the craftsman classroom experience has an independent course schedule and requires separate booking. Unclear opening days, last entry, and booking conditions: You need to contact the venue yourself to verify this."
+    },
+    "1ef21ad6b838d415075834e4e0e72ee31cbe0d171fb09a237bbf59b3dfafd21a": {
+      "source": "09:30–18:00；开放星期、固定闭馆日未明确；2026政府旅游线路要求提前预约；电话13601682704。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "09:30–18:00; opening weekdays and fixed closing days are not clear; the 2026 government tourism route requires advance booking; phone 13601682704. Unclear opening days, last entry, and booking conditions: You need to contact the venue yourself to verify this."
+    },
+    "d906e20f632e59a819677095cb0281d6377914acff22c5d84544bea6031cbec8": {
+      "source": "需预约，具体时段未明确，需要用户亲自联系场馆核查。仅作范围或历史参考：未公开统一时段，到访前电话确认；具体开放日与体验时段需确认。",
+      "english": "Booking is required, and the specific time period is not clear: You need to contact the venue yourself to verify this. For scope or historical reference only: no unified time period is publicly available; confirm by phone before visiting; specific opening days and experience time periods need to be confirmed."
+    },
+    "80d76b5a974e4cf429d53335a1af803c35e70496adf4d4ae1f58bf17be0e9c74": {
+      "source": "周一至周日09:30–19:30；闭店及临时调整以门店为准；仅为云海路59号长滩观光塔B1文创店营业时段；登塔及非遗手作另约。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Monday to Sunday 09:30–19:30; store closure and temporary adjustments are subject to the store; this is only the business hours of the B1 cultural and creative store at Changtan Sightseeing Tower, 59 Yunhai Road; tower access and intangible cultural heritage handmade activities require separate booking. Unclear opening days, last entry, and booking conditions: You need to contact the venue yourself to verify this."
+    },
+    "6b17be95812f633a901427b231a5d01d2ff67d6bd6a4d0dc702b1ef3857d8cb3": {
+      "source": "向公众免费开放，建议在“华山263老字号品牌馆”小程序实名预约",
+      "english": "Open to the public free of charge; it is recommended to make a real-name reservation via the 'Huashan 263 Time-honored Brand Pavilion' mini program."
+    },
+    "024f03ca7bffe3652e8679d51b534db3971f78053390ecdcd18ac7671dbbf7c2": {
+      "source": "公开报道中每周六为失业女性、全职妈妈开设的公益苏绣课免费；限定项目和对象，非普通游客体验统一价。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "In public reports, the public welfare Su embroidery classes offered every Saturday for unemployed women and full-time mothers are free; they are limited to specific programs and target groups, and are not a unified price for ordinary visitor experiences. The currently bookable programs, pricing units, and available sessions require you to contact the venue yourself to verify this. You need to contact the venue yourself to verify this."
+    },
+    "8c82c143d703f6703ed5439e4ab1d1ba0ee1bcced43140785857c450e74e2d74": {
+      "source": "周四至周二09:30–17:00；周三未列为开放日；春节以实际安排为准；核对为洪德路115号众芳党群中心501室苏绣基地；游客体验预约另询。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Thursday to Tuesday 09:30–17:00; Wednesday is not listed as an open day; Spring Festival is subject to actual arrangements; verified as the Su embroidery base, Room 501, Zhongfang Party-Masses Center, 115 Hongde Road; visitor experience reservations inquire separately. Unspecified open days, last admission, and reservation conditions require you to contact the venue yourself to verify this. You need to contact the venue yourself to verify this."
+    },
+    "4cdaeea18ab83fa8d64740592d285a489d47509459fb30b1ef85bdf3d0b06a5c": {
+      "source": "仅有历史或节假日时段，需要用户亲自联系场馆核查。仅作范围或历史参考：只查到2019年6月1–30日08:30–16:30的活动开放记录；目前常态开放星期及闭馆日未查到。",
+      "english": "Only historical or holiday time periods are available; you need to contact the venue yourself to verify this. You need to contact the venue yourself to verify this. For scope or historical reference only: only event opening records for 2019/6/1–30 08:30–16:30 were found; current regular opening weekdays and closure days were not found."
+    },
+    "5efd96fa1eec624113d39de5979c8a98924a1c203d4d746170a621f1bccb1db3": {
+      "source": "渔民老宅、渔具馆属金山嘴联票展馆；2023公开单馆票10元/人、五馆联票40元/人。非老街整体免费。具体适用范围及票价需要用户亲自联系场馆核查。",
+      "english": "The Fisherman's Old Residence and the Fishing Gear Museum are Jinshanzui combo-ticket exhibition venues; in 2023, public single-venue tickets were 10 yuan/person and the five-venue combo ticket was 40 yuan/person. It is not that the entire old street is free. The specific applicable scope and ticket prices require you to contact the venue yourself to verify this. You need to contact the venue yourself to verify this."
+    },
+    "f467e4cc34eeb9835229dab7f6cc01a4ded5ffae1e216ceac5100a75d2973b09": {
+      "source": "开放时段资料较早，需要用户亲自联系场馆核查。仅作范围或历史参考：渔民老宅/渔具馆室内展馆08:30–17:00（较早）；末次入场、当期闭馆安排需确认。",
+      "english": "The opening-hours information is relatively early; you need to contact the venue yourself to verify this. You need to contact the venue yourself to verify this. For scope or historical reference only: the indoor exhibition halls of the Fisherman's Old Residence/Fishing Gear Museum 08:30–17:00 (relatively early); last admission and current closure arrangements need confirmation."
+    },
+    "a8afb44d05c1afd94db4d040fd18a7dbc9069bbac4b580c93653acfecd103dba": {
+      "source": "鲁庵印泥制作技艺传习所向社会免费开放",
+      "english": "The Lu'an ink paste making technique transmission and training institute is open to the public free of charge."
+    },
+    "9bb80bc82e9e856a724eb32601416056c2742f495cc931a68da3d8d7441e5964": {
+      "source": "周一至周五09:00–16:00；周六、周日及法定节假日闭馆；团体、技艺体验及讲解请事先确认；对应鲁庵印泥传习所。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Monday to Friday 09:00–16:00; closed on Saturday, Sunday, and statutory holidays; groups, technique experiences, and guided tours please confirm in advance; corresponds to the Lu'an Ink Paste Training Institute. Unspecified open days, last admission, and reservation conditions require you to contact the venue yourself to verify this. You need to contact the venue yourself to verify this."
+    },
+    "a00599737afbe13df886a555588fbfb3aff9c1211785343bb1aaccbefe522325": {
+      "source": "仅有所在中心或景区时段，需要用户亲自联系场馆核查。仅作范围或历史参考：所在中心：周一至周日08:30–20:30；节假日及具体教室/展厅安排另行确认。",
+      "english": "Only the hours of the center or scenic area where it is located are available; you need to contact the venue yourself to verify this. You need to contact the venue yourself to verify this. For scope or historical reference only: the center where it is located: Monday to Sunday 08:30–20:30; holiday and specific classroom/exhibition hall arrangements to be confirmed separately."
+    },
+    "be489a32f49273f9998ad983afb99adeaa3e23d5a9114a97ec10c3280f16a2ae": {
+      "source": "文化云场馆页明确标注免费；指公共场馆参观，不等于所有培训、材料及体育设施免费",
+      "english": "The Culture Cloud venue page clearly marks it as free; this refers to visiting the public venue and does not mean all training, materials, and sports facilities are free."
+    },
+    "255eb3781f5c2798849e63fe082506bbff028cd887d55acbdbdac95ed5c41218": {
+      "source": "仅有所在中心或景区时段，需要用户亲自联系场馆核查。仅作范围或历史参考：所在中心：周一至周日08:00–20:30；节假日及具体教室/展厅安排另行确认。",
+      "english": "Only the hours of the center or scenic area where it is located are available; you need to contact the venue yourself to verify this. You need to contact the venue yourself to verify this. For scope or historical reference only: the center where it is located: Monday to Sunday 08:00–20:30; holiday and specific classroom/exhibition hall arrangements to be confirmed separately."
+    },
+    "986d48d9b240ea1d470064459a900772d10db07096502bb42c23dd9323ecc5ab": {
+      "source": "仅有所在中心或景区时段，需要用户亲自联系场馆核查。仅作范围或历史参考：所在中心：周一至周日07:30–19:30；节假日及具体教室/展厅安排另行确认。",
+      "english": "Only the hours of the center or scenic area where it is located are available; you need to contact the venue yourself to verify this. You need to contact the venue yourself to verify this. For scope or historical reference only: the center where it is located: Monday to Sunday 07:30–19:30; holiday and specific classroom/exhibition hall arrangements to be confirmed separately."
+    },
+    "70259521fb8135872a18e66501ad2f7165f536c55b63ee7a90c60265de38c282": {
+      "source": "仅有所在中心或景区时段，需要用户亲自联系场馆核查。仅作范围或历史参考：所在中心：周一至周五07:30–16:30；周六、周日08:30–16:00；节假日及具体教室/展厅安排另行确认。",
+      "english": "Only the hours of the center or scenic area where it is located are available; you need to contact the venue yourself to verify this. You need to contact the venue yourself to verify this. For scope or historical reference only: the center where it is located: Monday to Friday 07:30–16:30; Saturday, Sunday 08:30–16:00; holiday and specific classroom/exhibition hall arrangements to be confirmed separately."
+    },
+    "7d75710ad33ea64008adac453f0a2f2335fd80d74bbc36056cca633ceebdd2f5": {
+      "source": "仅有所在中心或景区时段，需要用户亲自联系场馆核查。仅作范围或历史参考：所在中心：周一至周五08:00–17:00；周六、周日08:30–16:00；节假日及具体教室/展厅安排另行确认。",
+      "english": "Only the hours of the center or scenic area where it is located are available; you need to contact the venue yourself to verify this. You need to contact the venue yourself to verify this. For scope or historical reference only: the center where it is located: Monday to Friday 08:00–17:00; Saturday, Sunday 08:30–16:00; holiday and specific classroom/exhibition hall arrangements to be confirmed separately."
+    },
+    "0e3a9caacf489136ad2f004e99d7298f1139ca05bf19579c6e0e030787054d99": {
+      "source": "仅有所在中心或景区时段，需要用户亲自联系场馆核查。仅作范围或历史参考：所在中心：周一至周日08:30–18:30；节假日及具体教室/展厅安排另行确认。",
+      "english": "Only the hours of the center or scenic area where it is located are available; you need to contact the venue yourself to verify this. You need to contact the venue yourself to verify this. For scope or historical reference only: the center where it is located: Monday to Sunday 08:30–18:30; holiday and specific classroom/exhibition hall arrangements to be confirmed separately."
+    },
+    "fe6d97ce9d7ebe7c1f7cdf22a289e4163d58777c241438f6d53303888f9944b4": {
+      "source": "卢氏心意拳已纳入市民夜校等课程；报道写明“低费用”，没有列出该课程具体学费。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "Lu-style Xinyiquan has been included in courses such as the citizens' night school; the report states 'low cost' and does not list the specific tuition for that course. The currently bookable items, pricing unit, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "fe7faf7c3e0ef127da9e4606b2ceeb84050be8434f5d4dff745ca460aee55798": {
+      "source": "仅有所在中心或景区时段，需要用户亲自联系场馆核查。仅作范围或历史参考：所在中心：周一至周日08:30–21:00；节假日及具体教室/展厅安排另行确认。",
+      "english": "Only the hours of the center or scenic area where it is located are available; You need to contact the venue yourself to verify this. For scope or historical reference only: the center where it is located: Monday to Sunday 08:30–21:00; arrangements for public holidays and specific classrooms/exhibition halls are to be confirmed separately."
+    },
+    "0fb0cc7480566b923d81b727909683828decb10e52c3240cce1d48271b9c5c14": {
+      "source": "崇明区文化馆三楼非遗展厅、底楼临时展厅全部免费对外开放",
+      "english": "The third-floor intangible cultural heritage exhibition hall and the ground-floor temporary exhibition hall of Chongming District Cultural Center are all open to the public free of charge."
+    },
+    "494834d3f8d0504f20d5075d2a37ed8da5f66cfc53c81b6393e62e73e1fb6959": {
+      "source": "开放资料存在矛盾，需要用户亲自联系场馆核查。仅作范围或历史参考：政府区情页：周一至周五09:00–16:30；另有文旅表列08:30开始；周六、周日不开放（三楼非遗展厅）。",
+      "english": "Opening information is contradictory; You need to contact the venue yourself to verify this. For scope or historical reference only: government district profile page: Monday to Friday 09:00–16:30; another culture and tourism table lists a start at 08:30; not open on Saturday and Sunday (third-floor intangible cultural heritage exhibition hall)."
+    },
+    "b9226fcb0f3d12e31234c8fec814b12c920c4e9a26d9e7b8b1ba2b0e02eebad7": {
+      "source": "仅有历史或节假日时段，需要用户亲自联系场馆核查。仅作范围或历史参考：2024暑期预约：10:00–16:00；8月起每周二、周四开放预约；目前固定开放日未确认。",
+      "english": "Only historical or public holiday hours are available; You need to contact the venue yourself to verify this. For scope or historical reference only: 2024 summer reservations: 10:00–16:00; from month 8 onward, reservations are open every Tuesday and Thursday; the current fixed opening days are not confirmed."
+    },
+    "2feb3b84e60f5cc7fb7aabbbf8a2fa284c7b3b03b6e3b6e0efb4e497a2178925": {
+      "source": "市文旅局资料标注‘参观方式：免费参观’；体验项目80元另计，计价单位和包含内容请咨询官方",
+      "english": "Municipal Culture and Tourism Bureau materials mark 'Visit method: free visit'; the experience program is 80 yuan extra; for the pricing unit and included content, please consult the official."
+    },
+    "640836dc9fef0ada1e4e56461a9ebba0ef621a7a95f1287ab6f5dd849d92b9f5": {
+      "source": "体验项目80元，另行收费；用户未提供计价单位、包含内容及具体预约条件，请咨询官方。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "The experience program is 80 yuan and is charged separately; the user did not provide the pricing unit, included content, or specific reservation conditions; please consult the official. The currently bookable items, pricing unit, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "64c5133a03375c974d9606948a54a43de7532ce60ed4a221590dbd55b71bdf9d": {
+      "source": "嘉定竹刻陈列免费参观",
+      "english": "The Jiading bamboo carving exhibition is free to visit."
+    },
+    "037da70deb0166463a994eab85e73696dddd9ecc354aa2c9c80cfbcce8e77ab0": {
+      "source": "08:00–16:30；周一闭馆；建议致电嘉定博物馆确认竹刻馆当期时间；不把本馆或法华塔假日直接套用。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "08:00–16:30; closed on Monday; it is recommended to call the Jiading Museum to confirm the bamboo carving hall's current hours; do not directly apply this venue's or the Fahua Pagoda's holiday arrangements. For unspecified opening days, last entry, and reservation conditions: You need to contact the venue yourself to verify this."
+    },
+    "d8b79a2f3f92eeccc6acaaf811b7b7e45ba1ea1373e138dc6d23b400c513c5dd": {
+      "source": "08:30–16:30（场馆页称全年开放，参观须预约）；开放日与预约接待日需电话确认；需提前2天预约；接受预约联系时间为周一至周五，37910285；不等于每个周末均可直接到访。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "08:30–16:30 (the venue page states it is open year-round; visits require reservation); opening days and reservation reception days need to be confirmed by phone; reservations must be made 2 days in advance; the contact time for accepting reservations is Monday to Friday, 37910285; this does not mean you can visit directly every weekend. For unspecified opening days, last entry, and reservation conditions: You need to contact the venue yourself to verify this."
+    },
+    "98e1772c2626222c10bc5322553836b0beeee3e82ed70c9bbf0b56431d5a10a1": {
+      "source": "未检索到可确认的场馆活动价格或明确免费依据。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "No confirmed venue activity price or clear basis for being free was found. The currently bookable items, pricing unit, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "75768b037344b503569bbef5c03dd37698b5bc5434bb6aebc3f01cc2a08bf11f": {
+      "source": "仅有所在中心或景区时段，需要用户亲自联系场馆核查。仅作范围或历史参考：所在吕巷水果公园08:30–16:30；土布馆独立时段未查到；园内独立体验点闭馆及临时调整需确认。",
+      "english": "Only the hours of the center or scenic area where it is located are available; You need to contact the venue yourself to verify this. For scope or historical reference only: the Lüxiang Fruit Park where it is located is 08:30–16:30; the independent hours of the homespun cloth hall were not found; closures and temporary adjustments of independent experience points in the park need to be confirmed."
+    },
+    "2fd38ebb3a32920eba121b10b2a699f323fd234df5c6bb6bc684175964636147": {
+      "source": "导览中‘松江布展示馆’标注‘门票：免费’，地址为中山西路203号；本次按用户提供的场馆对应关系更新",
+      "english": "In the guide, 'Songjiang Cloth Exhibition Hall' is marked 'Ticket: free'; the address is 203 Zhongshan West Road; this update follows the venue correspondence provided by the user."
+    },
+    "f265b81ed40ea038a1d821041eb062c4f1f431cc3989d85b5165f40a016706f6": {
+      "source": "公开微游指南注明虹桥香事馆免费开放；课程另行收费",
+      "english": "A public micro-tour guide notes that the Hongqiao Xiangshi Hall is open free of charge; courses are charged separately."
+    },
+    "c4fc1c272c741cfd72b1e8f7769aa5ec3615942a806a2f28b3e4c8d6aed1377c": {
+      "source": "微游指南列“免费开放，课程收费”，未公布课程金额；另有较早免费公益课报道，不能当作全课程免费。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "The Micro Tour Guide lists “free admission, courses charged,” and does not publish course amounts; there is also an earlier report of free public-benefit classes, which cannot be taken as all courses being free. The currently bookable items, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "e8451ec38eb04f6cdfe87934610f444052fb8861bc5a320181d29cdab909399e": {
+      "source": "开放时段资料较早，需要用户亲自联系场馆核查。仅作范围或历史参考：旧公开微游指南：周五至周日10:00–16:00；其余日期未列开放；现行状态需确认。",
+      "english": "The opening-hours information is relatively old. You need to contact the venue yourself to verify this. For range or historical reference only: the old publicly available Micro Tour Guide: Friday to Sunday 10:00–16:00; other dates are not listed as open; current status needs confirmation."
+    },
+    "fe7e80b1366f6d87c48e865c7a27d78905ab4639e617c4ff82a63b778963c7f7": {
+      "source": "人民网导览中‘长宁非遗保护中心’标注‘门票：免费’，地址为北渔路95号；本次按用户提供的场馆对应关系更新",
+      "english": "In the People's Daily Online guide, “Changning Intangible Cultural Heritage Protection Center” is marked “Tickets: free”; the address is 95 Beiyu Road; this entry is updated according to the venue correspondence provided by the user"
+    },
+    "e7928d7a46f785e9fde49cbf911e75c50ab06c12379fec747d7f0e8d6858316e": {
+      "source": "仅有所在中心或景区时段，需要用户亲自联系场馆核查。仅作范围或历史参考：所在长宁文化艺术中心周一至周日08:30–17:30；具体民间美术展示区闭馆日未明确。",
+      "english": "Only the hours of the center or scenic area where it is located are available. You need to contact the venue yourself to verify this. For range or historical reference only: the Changning Culture and Art Center where it is located is open Monday to Sunday 08:30–17:30; the specific closing days of the folk art exhibition area are not clear."
+    },
+    "b87e5fb56775ef500c81d442fa9f75e515c725e0fb9c5b7b6c5b7052957cc1f7": {
+      "source": "所在江南三民文化村成人标准票公开参考60元；老人/儿童/学生票30元，1.2米以下儿童免票；土布馆有无独立收费未明确，故金额列不填单馆价。具体适用范围及票价需要用户亲自联系场馆核查。",
+      "english": "The adult standard ticket at the Jiangnan Sanmin Culture Village where it is located is publicly referenced at 60 yuan; tickets for the elderly/children/students are 30 yuan, and children under 1.2 meters are free; it is not clear whether the Homespun Cloth Museum has a separate charge, so the amount column does not list a single-museum price. The specific scope of application and ticket prices: You need to contact the venue yourself to verify this."
+    },
+    "b6e437bd6720615e2558b3310e3ff7c75acf01af26861057abf137ba250175f8": {
+      "source": "仅有所在中心或景区时段，需要用户亲自联系场馆核查。仅作范围或历史参考：所在江南三民文化村08:00–17:00；土布馆独立闭馆安排、末次入场未明确。",
+      "english": "Only the hours of the center or scenic area where it is located are available. You need to contact the venue yourself to verify this. For range or historical reference only: the Jiangnan Sanmin Culture Village where it is located is open 08:00–17:00; the Homespun Cloth Museum's independent closing arrangements and last admission time are not clear."
+    },
+    "cbf8e91ef5ce1b5cd60f50f2902fcba5a13a7792ad804bbb280cc58ed3eb4853": {
+      "source": "用户提供的浦东新场7个打卡点将本馆列为免费参观",
+      "english": "The 7 check-in points in Xinchang, Pudong, provided by the user list this museum as free to visit"
+    },
+    "27e169b3992316fe91c56f1ba12c2e73a5dba27acf54873497f7a331b3b9b2bf": {
+      "source": "同一浦东新场打卡点标注‘印象大理（免费参观）’",
+      "english": "The same Xinchang, Pudong check-in point is marked “Impression Dali (free visit)”"
+    },
+    "ed0ead5d13d02b8bde2bc6e1e4f64ca9f8d5c9eb6dee4ed773fe877a9affe914": {
+      "source": "上海京剧传习馆线上实名预约免费参观",
+      "english": "Shanghai Peking Opera Transmission and Learning Center: online real-name reservation for free visit"
+    },
+    "c5aefdd7066ba0f2716904c57e571d3e55fac7f442df3ec0c32c42b9a4b6ed9b": {
+      "source": "市文旅局2026年春日指南注明每月第二个周六10:00“四季艺术行走课堂”免费；名额及最新安排需预约确认。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "The Municipal Culture and Tourism Bureau's 2026 spring guide notes that the “Four Seasons Art Walking Class” is free at 10:00 on the second Saturday of every month; places and the latest arrangements need to be confirmed by reservation. The currently bookable items, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "4553a3a4ee02823a54348b44b4fb78a9003314a7be3078405d7e3458cc092448": {
+      "source": "每周二、周五10:00–16:00；法定节假日闭馆；较早官方指南列15:30停止入场；微信“上海京剧传习馆”实名登记；每月公益课堂单独报名，不等于其余日期常规开馆",
+      "english": "Every Tuesday and Friday 10:00–16:00; closed on statutory public holidays; earlier official guides list last entry at 15:30; real-name registration via WeChat “Shanghai Peking Opera Transmission and Learning Center”; the monthly public-benefit class requires separate registration and does not mean regular opening on other dates"
+    },
+    "049717eb6fbe0edbb3052ddf304212b9c7167c0ccdf53bdd8ef366f4c308050e": {
+      "source": "白公馆一楼沪剧传习馆有预约免费开放的公开记录；不包含所有演出、研学服务",
+      "english": "There is a public record that the Shanghai Opera Transmission and Learning Center on the first floor of Bai Mansion is open free of charge by reservation; this does not include all performances or study-tour services"
+    },
+    "8bde5082ba43e1f40c502704fedf7667c312d6535658267eff6d132e0ccac66a": {
+      "source": "需预约，具体时段未明确，需要用户亲自联系场馆核查。仅作范围或历史参考：公开资料称预约制，未公开固定每日时段；不能根据沪剧院办公或演出票时间推定参观开放日。",
+      "english": "Reservation is required, the specific time slots are not clear. You need to contact the venue yourself to verify this. For range or historical reference only: public materials state a reservation system, and no fixed daily time slots are published; visiting opening days cannot be inferred from the office or performance ticket times of the Shanghai Opera House."
+    },
+    "de98cb25abbf6de131287b47abb6ca6c4635d72a188814b1f7fad6b2e5dde06d": {
+      "source": "清禄书院香事非遗工坊常年对外免费开放；课程另行核实",
+      "english": "The Qinglu Academy Incense Culture Intangible Cultural Heritage Workshop is open to the public free of charge all year round; courses are to be verified separately"
+    },
+    "82213f8bcfe433146f098c6d77fd7be8ab0dcca776b190a07b950dc22fb42307": {
+      "source": "用户提供的长宁区政府介绍载明‘常年对外免费开放’；具体体验项目费用另询",
+      "english": "The Changning District Government introduction provided by the user states 'open to the public free of charge all year round'; for the cost of specific experience programs, inquire separately."
+    },
+    "7e24076cd537a54ce966ed0f224a969442fe8fe9d4c07bca10d73d89a8a616f2": {
+      "source": "官方介绍有上海丝绣历史、技艺、纹样公益教学和宣讲；未公布普通游客刺绣实操体验统一价格。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "The official introduction includes public-benefit teaching and lectures on the history, techniques, and patterns of Shanghai silk embroidery; no uniform price has been announced for hands-on embroidery experience for ordinary visitors. The currently bookable programs, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "8c91e9b2ec537a4d5323526b09c380c20ac2413db9a524967d37113ec2f082f9": {
+      "source": "仅有所在中心或景区时段，需要用户亲自联系场馆核查。仅作范围或历史参考：所在程家桥文化中心：工作日08:00–17:00；双休日、节假日08:30–17:00；4楼工坊独立开放日未公布。",
+      "english": "Only the hours of the center or scenic area where it is located are available; You need to contact the venue yourself to verify this. For scope or historical reference only: the Chengjiaqiao Cultural Center where it is located: weekdays 08:00–17:00; weekends and public holidays 08:30–17:00; the independent opening days of the 4th-floor workshop have not been announced."
+    },
+    "7aa63d30259240aa920eb2c788677a067037a8cf2cffb050ceaef64c4d33573c": {
+      "source": "2023年政府开放月报道列有可免费参与的社区非遗体验等活动；只说明特定公益项目，不保证所有课程免费。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "A 2023 Government Open Month report listed community intangible cultural heritage experience and other activities that could be participated in free of charge; this only indicates specific public-benefit programs and does not guarantee that all courses are free. The currently bookable programs, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "28732d0b86f289181638a63b372835b502d2749db2126b42ad59b37669e8aa65": {
+      "source": "仅有所在中心或景区时段，需要用户亲自联系场馆核查。仅作范围或历史参考：所在中心：周一至周日08:30–22:00；节假日及具体教室/展厅安排另行确认。",
+      "english": "Only the hours of the center or scenic area where it is located are available; You need to contact the venue yourself to verify this. For scope or historical reference only: the center where it is located: Monday to Sunday 08:30–22:00; arrangements for public holidays and specific classrooms/exhibition halls are to be confirmed separately."
+    },
+    "89429a288b28e07b28472f70124ec6583cf0dc62e686fd12b2047bb87c6a3c35": {
+      "source": "2026年8月所列非遗课堂的材料和工具免费提供；没有据此确认全部服务或学费均免收，活动现已结束。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "For the intangible cultural heritage classes listed in 2026/8, materials and tools are provided free of charge; this does not confirm that all services or tuition fees are free of charge, and the activity has now ended. The currently bookable programs, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "c7bfda3b5e93d79945fdba18873cf7ec63682862d69c7976eba3845e7a4f081d": {
+      "source": "仅有活动安排，非每日开放时间，需要用户亲自联系场馆核查。仅作范围或历史参考：只查到指定日期的非遗手作课堂，没有统一每日开放时段；场馆常规休馆日未公开。",
+      "english": "Only event arrangements are available, not daily opening hours; You need to contact the venue yourself to verify this. For scope or historical reference only: only intangible cultural heritage handmade classes on specified dates were found, and there is no uniform daily opening period; the venue's regular closing days have not been made public."
+    },
+    "1ea4d76a0c2b738042fe328a7af7cc71625939b8e5201a7c44ac8459cfaec94c": {
+      "source": "仅有所在中心或景区时段，需要用户亲自联系场馆核查。仅作范围或历史参考：所在中心：周一13:30–20:30；周二至周日08:30–20:30；节假日及具体教室/展厅安排另行确认。",
+      "english": "Only the hours of the center or scenic area where it is located are available; You need to contact the venue yourself to verify this. For scope or historical reference only: the center where it is located: Monday 13:30–20:30; Tuesday to Sunday 08:30–20:30; arrangements for public holidays and specific classrooms/exhibition halls are to be confirmed separately."
+    },
+    "10617ab13a36805c440ae44b2e9c56352ea13c1dcc2bc3486a1d462c7cb701ee": {
+      "source": "金山区政府展览信息标注‘看展免费’，适用于展期至2027年2月的所述展览；免费范围限该展览。具体适用范围及票价需要用户亲自联系场馆核查。",
+      "english": "The Jinshan District Government exhibition information marks 'free admission to the exhibition', applicable to the stated exhibition whose exhibition period runs until 2027/2; the free scope is limited to that exhibition. The specific applicable scope and ticket prices: You need to contact the venue yourself to verify this."
+    },
+    "9224ab0bd32355fe81055f1df31e3d657bfc19464f59eae4a92421366cc830ab": {
+      "source": "仅有所在中心或景区时段，需要用户亲自联系场馆核查。仅作范围或历史参考：所在中心：周一至周日07:00–21:00；节假日及具体教室/展厅安排另行确认。",
+      "english": "Only the hours of the center or scenic area where it is located are available; You need to contact the venue yourself to verify this. For scope or historical reference only: the center where it is located: Monday to Sunday 07:00–21:00; arrangements for public holidays and specific classrooms/exhibition halls are to be confirmed separately."
+    },
+    "85c43089303ac3479846dd8b4fd8adf9d6c4ad55d26f0691f0dc77457fd93cec": {
+      "source": "免费开放项目",
+      "english": "Free open-access program"
+    },
+    "e6d1564e132228ca02692e95b2011b96924892be2950c23daa82b5c1f4aea090": {
+      "source": "周二至周日08:30–17:00；周一闭馆，法定节假日除外；16:30停止入场；针对蒋庄路2067号-1盐文化博物馆；团队及活动另预约。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "Tuesday to Sunday 08:30–17:00; closed on Monday, except statutory public holidays; last entry at 16:30; for the Salt Culture Museum at 2067-1 Jiangzhuang Road; groups and activities require separate reservation. Unspecified opening days, last entry, and reservation conditions: You need to contact the venue yourself to verify this."
+    },
+    "c03f5777d4728392d4f45fd01c7dfd643834f609c1954ea21a836d1b4df22b1a": {
+      "source": "泗泾马家厅传习基地免费开放；展览免费，付费演出另计",
+      "english": "The Sijing Majiating Transmission and Practice Base is open free of charge; the exhibition is free, and paid performances are charged separately."
+    },
+    "1c1557f775c3c8107557f548fe5ae13452fe61a49b8590081681c620b0ec58e5": {
+      "source": "2026年6月“泗泾有戏”皮影演出优惠29元/人（原价49元），约40分钟；展览免费。活动月已结束，不能当作现价。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "2026/6 'Sijing Youxi' shadow puppet performance discount 29 yuan/person (original price 49 yuan), about 40 minutes; the exhibition is free. The activity month has ended and cannot be taken as the current price. The currently bookable programs, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "b347844c892d5195b761c3848c464922498302a5a76d965638308ff02a4684c3": {
+      "source": "仅有活动安排，非每日开放时间，需要用户亲自联系场馆核查。仅作范围或历史参考：较早报道：每周开放5天、周四可观摩排练；未公布完整每天起止时刻；具体开放的5天及开闭馆时间未确认。",
+      "english": "Only event arrangements are available, not daily opening hours; You need to contact the venue yourself to verify this. For scope or historical reference only: an earlier report stated that it was open 5 days per week and that rehearsals could be observed on Thursday; the complete daily start and end times were not published; the specific 5 open days and the opening and closing times have not been confirmed."
+    },
+    "35cc2a10e0a55bc668474a2e44387e923e3273ff7337721a7261686e38690826": {
+      "source": "免费参观",
+      "english": "Free admission"
+    },
+    "9a36721e8ff603b34b3f3cb0fce94ff91d691504f7c8d5ad82d28bbc59f118ca": {
+      "source": "09:00–17:00；周一闭馆；末次入场未公布；布艺手作活动另预约。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "09:00–17:00; closed on Monday; last entry not published; fabric handcraft activities require separate reservation. For unspecified opening days, last entry, and reservation conditions: You need to contact the venue yourself to verify this."
+    },
+    "58593bc72e57cb3d8830c0dbe0a596834bbb8b352912e634ce7c8a5aa76d3ce9": {
+      "source": "海派连环画传承馆向公众免费开放；年代较早，需确认开放日期。当前参观费用需要用户亲自联系场馆核查。",
+      "english": "The Shanghai-style lianhuanhua heritage museum is open to the public free of charge; the material is from an earlier period, and the opening dates need to be confirmed. Current admission cost: You need to contact the venue yourself to verify this."
+    },
+    "a8d1c660be5d348afefee880ce21d7e0fa63e6051369a829403dffc79a3e137d": {
+      "source": "仅有历史或节假日时段，需要用户亲自联系场馆核查。仅作范围或历史参考：2021年主题展曾列周二至周日09:00–16:30；当前固定休馆日、末次入场未查到。",
+      "english": "Only historical or holiday time periods are available; You need to contact the venue yourself to verify this. For scope or historical reference only: the 2021 thematic exhibition once listed Tuesday to Sunday 09:00–16:30; the current regular closing day and last entry were not found."
+    },
+    "bddda9c67be407d66599e85a4e4533ebd924be93a95d3ab7b5d6cc1037cd97e0": {
+      "source": "字体展示馆被市文旅局列为免费开放项目；不含收费字艺体验",
+      "english": "The Font Exhibition Hall was listed by the municipal culture and tourism bureau as a free-admission item; it does not include paid character-art experiences."
+    },
+    "98c93d32059b59339f0235b4b3d06583a5d5a95d9159746700eee74578fe37df": {
+      "source": "2025年暑期博物馆奇妙夜：字体展示馆导览含讲解免费；“字在舒写之神奇的书法”等另收费，金额未公开。活动已结束。当前可预约项目、计价单位及可用场次需要用户亲自联系场馆核查。",
+      "english": "2025 summer Museum Magic Night: the Font Exhibition Hall guided tour, including commentary, was free; “Zi Zai Shu Xie: Magical Calligraphy” and others were charged separately, and the amounts were not disclosed. The event has ended. Current bookable items, pricing units, and available sessions: You need to contact the venue yourself to verify this."
+    },
+    "d8571ff7807859dfb3dd7c1cfe68d7a7bb49dd745d284730e2be81c91551279e": {
+      "source": "开放资料存在矛盾，需要用户亲自联系场馆核查。仅作范围或历史参考：周二至周六09:00–11:00、12:00–16:00；15:45停止入场；周日未列开放，周一另有展览资料称开放。",
+      "english": "Opening information is contradictory; You need to contact the venue yourself to verify this. For scope or historical reference only: Tuesday to Saturday 09:00–11:00, 12:00–16:00; entry stops at 15:45; Sunday is not listed as open, while other exhibition material states that Monday is open."
+    },
+    "4a400a1bb87e4cabfdaece920020db62e6d31695ca1d0eac6bee476012aa2404": {
+      "source": "仅有活动安排，非每日开放时间，需要用户亲自联系场馆核查。仅作范围或历史参考：宝韵手工坊按每次招募确定，没有可靠统一每日时段；中心公共参观时段与课程时段不同，闭馆日未确认。",
+      "english": "Only event arrangements are available, not daily opening hours; You need to contact the venue yourself to verify this. For scope or historical reference only: Baoyun Handcraft Workshop is determined by each recruitment, and there are no reliable uniform daily time periods; the center’s public visiting time periods differ from class time periods, and the closing day has not been confirmed."
+    },
+    "3ce91896a0da6af105f3d3e539e7a9dc9b9fd2cc0ee06a35d57c084024f64a13": {
+      "source": "周二至周五09:00–11:00、13:30–16:30；周一、周六13:30–16:30；周日未列开放；周一上午、周六上午未列开放；采用2026年莘庄钩针STUDIO介绍，未混用同文锦囊妙馆周表；体验课程另报名",
+      "english": "Tuesday to Friday 09:00–11:00, 13:30–16:30; Monday and Saturday 13:30–16:30; Sunday is not listed as open; Monday morning and Saturday morning are not listed as open; based on the 2026 Xinzhuang crochet STUDIO introduction, the weekly schedule in the same text for Jinnang Miaoguan was not mixed in; experience courses require separate registration."
+    },
+    "cf3c1f0f1638a3af5c39bb02e5ad75cb926234e31e88b0f14de63c74680f7caa": {
+      "source": "2026年社区游玩介绍明确中心免费开放，活动需关注“观潮新江湾”预约",
+      "english": "The 2026 community outing introduction clearly states that the center is open free of charge; for activities, follow “Guanchao Xinjiangwan” to make a reservation."
+    },
+    "afda720018f8ac8a5dd741ba7d18782694cfe97188b5cf17b90ed66ef3328232": {
+      "source": "仅有所在中心或景区时段，需要用户亲自联系场馆核查。仅作范围或历史参考：所在中心：周一至周日08:30–17:00；节假日及具体教室/展厅安排另行确认。",
+      "english": "Only the time periods of the center or scenic area where it is located are available; You need to contact the venue yourself to verify this. For scope or historical reference only: the center where it is located: Monday to Sunday 08:30–17:00; holiday and specific classroom/exhibition hall arrangements are to be confirmed separately."
+    },
+    "7d278256914c78b5004229fa3bdeb0934d2415989f22cfb95b13393726f2e8a8": {
+      "source": "仅有所在中心或景区时段，需要用户亲自联系场馆核查。仅作范围或历史参考：全年全天开放；室内展陈现行时段未确认；室内闭馆、末次入场未明确。",
+      "english": "Only the time periods of the center or scenic area where it is located are available; You need to contact the venue yourself to verify this. For scope or historical reference only: open all day throughout the year; the current time periods for the indoor exhibition are not confirmed; the indoor closure and last entry are not specified."
+    },
+    "58be6f4d0bf3409db4398506e11d2415653752753461b6312d076931934815fd": {
+      "source": "2021年重开报道明确免费开展；资料较早，仅证明当时免费政策。当前参观费用需要用户亲自联系场馆核查。",
+      "english": "The 2021 reopening report clearly stated that it opened free of charge; the material is from an earlier period and only proves the free policy at that time. Current admission cost: You need to contact the venue yourself to verify this."
+    },
+    "2d399ca96f5d3ec2921161d55e745e44f66d0cb78903cb6711dd0a8f1885d8de": {
+      "source": "09:30–15:30；15:30停止入园；开放星期及休馆日未公布；别名上海海派漆器艺术馆，并匹配纪翟路1688号；以馆方当日确认作准。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "09:30–15:30; last entry at 15:30; opening weekdays and closure days not announced; also known as Shanghai Haipai Lacquerware Art Museum, and matches 1688 Jidi Road; subject to the venue's confirmation on the day. Unclear opening days, last entry and reservation conditions: You need to contact the venue yourself to verify this."
+    },
+    "0011839cf9e75ba63d7c5fbf92afcfe581d91bf15c3ea596eb8d1da7a9389f15": {
+      "source": "向化灶文化博物馆常年免费对外开放",
+      "english": "Xianghua Zao Culture Museum is open to the public free of charge year-round."
+    },
+    "722d9e4f8c95723c0209afc6ac7f07216efe61181d33e179edb2fd5d6db58e0b": {
+      "source": "08:30–11:30、13:00–16:00；午间11:30–13:00不在公开开放时段；开放星期未明；馆方临时活动与灶花体验需另约；出发前确认当日开放。未明确的开放日、末次入场及预约条件需要用户亲自联系场馆核查。",
+      "english": "08:30–11:30, 13:00–16:00; the midday period 11:30–13:00 is not within the publicly listed opening hours; opening weekdays are unclear; the venue's temporary activities and Zao Hua experience require separate booking; confirm same-day opening before departure. Unclear opening days, last entry and reservation conditions: You need to contact the venue yourself to verify this."
+    },
+    "ff22014cc1dbc2430cde8e8cf6baaae52272cc9be2d87a553a943549f937407e": {
+      "source": "仅有活动安排，非每日开放时间，需要用户亲自联系场馆核查。仅作范围或历史参考：2026秋季罗泾十字挑花课程：每周五18:15–19:45，9月11日开课、共12次；中心每日开闭馆时段未查到；课程不等于散客开放。",
+      "english": "Only event arrangements are available, not daily opening hours; You need to contact the venue yourself to verify this. For scope or historical reference only: 2026 autumn Luojing cross-stitch course: every Friday 18:15–19:45, starts on 9/11, 12 sessions in total; the center's daily opening and closing hours were not found; the course does not equal opening to individual visitors."
+    },
+    "f41af445efc0a413acf358f91a15c0723ee14f3af551c305d548a4fbb5bde717": {
+      "source": "周一13:30–16:30；周二至周日08:30–16:30；周一上午未列开放；具体课程另按报名；记录儿童友好阅读空间独立时间；成人阅览室延时到晚上不能套用到此空间，非遗体验另报名",
+      "english": "Monday 13:30–16:30; Tuesday to Sunday 08:30–16:30; Monday morning is not listed as open; specific courses are according to separate registration; note the child-friendly reading space's independent hours; the adult reading room's extended hours to the evening cannot be applied to this space, and intangible cultural heritage experiences require separate registration."
+    },
+    "b3ff46301e61ee41c239365ac479a5071c78e56bb64f53e33472738062a4b5bb": {
+      "source": "明珠湖公园目前免费；不含园内收费体验",
+      "english": "Mingzhu Lake Park is currently free; does not include paid experiences inside the park."
+    },
+    "cdc4db5146b8913e2bd69ee14462d79e7fa6bd7bc5e505e35d9d3a91b5b5e011": {
+      "source": "仅有所在中心或景区时段，需要用户亲自联系场馆核查。仅作范围或历史参考：母景区：4–10月工作日08:30–16:30、周末08:30–17:00；11–3月工作日08:30–16:00、周末08:30–16:30；分别于闭园前30分钟停止入园；法定节假日另看景区。",
+      "english": "Only the hours of the center or scenic area where it is located are available; You need to contact the venue yourself to verify this. For scope or historical reference only: parent scenic area: months 4–10 weekdays 08:30–16:30, weekends 08:30–17:00; months 11–3 weekdays 08:30–16:00, weekends 08:30–16:30; entry stops 30 minutes before park closing respectively; for statutory holidays, refer separately to the scenic area."
+    },
+    "c2fa8f53b027f1a277efc758f01c1e779063a3b8fa3f14d81b3813a7621b65f0": {
+      "source": "参观收费需要用户亲自联系场馆核查；未知不代表免费。",
+      "english": "Admission fees for visiting: You need to contact the venue yourself to verify this. Unknown does not mean free."
+    }
+  },
+  "updated_at": "2026-11-07T11:09:05.004304+00:00"
+}

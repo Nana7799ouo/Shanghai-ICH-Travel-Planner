@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "version_id": "knowledge-seed-20261022-v1",
+  "status": "internal_research_candidate",
+  "checked_on": "2026-10-22",
+  "address_version": "shanghai-address-final-20261022-v1",
+  "specification": "docs/KNOWLEDGE_BASE_SPEC.md",
+  "collection_method": "Public official pages read using web retrieval; concise factual paraphrases manually reviewed against the page. No full-page mirror or bulk crawler.",
+  "sources": [
+    {
+      "source_id": "SRC-KB-BS-20260813",
+      "url": "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html",
+      "title": "乐游宝山，清凉“遗”夏，来宝山邂逅非遗好时光",
+      "publisher": "上海市人民政府网站（来源：宝山区人民政府）",
+      "published_on": "2026-08-13",
+      "checked_on": "2026-10-22",
+      "evidence_scope": "Dated venue and activity introduction; does not establish availability or prices for a future visit.",
+      "rights_status": "reuse_not_cleared; source link and concise factual paraphrase only; full text not ingested"
+    },
+    {
+      "source_id": "SRC-KB-JA-20260727",
+      "url": "https://www.shanghai.gov.cn/nw17239/20260727/914bb8373be9470cba60fc9359097ab3.html",
+      "title": "静安时光：一场非遗与“烟火申活”的邂逅",
+      "publisher": "上海市人民政府网站（来源：静安区人民政府）",
+      "published_on": "2026-07-27",
+      "checked_on": "2026-10-22",
+      "evidence_scope": "Only the section about 静安非遗会客厅; activities elsewhere in the article are not attributed to this venue.",
+      "rights_status": "reuse_not_cleared; source link and concise factual paraphrase only; full text not ingested"
+    },
+    {
+      "source_id": "SRC-KB-YP-OVERVIEW",
+      "url": "https://www.shanghai.gov.cn/yangpu/index.html",
+      "title": "杨浦区（笔墨宫坊专题段落）",
+      "publisher": "上海市人民政府网站",
+      "published_on": null,
+      "checked_on": "2026-10-22",
+      "evidence_scope": "Only the 笔墨宫坊 section; page publication date not established.",
+      "rights_status": "reuse_not_cleared; source link and concise factual paraphrase only; full text not ingested"
+    }
+  ],
+  "venues": [
+    {
+      "venue_id": "SHV-942EDAA13E",
+      "venue_name": "上海木文化博物馆",
+      "activity_id": "ACT-SEED-MU-WOODWORK",
+      "title": "木文化参观与木艺手工体验候选",
+      "experience_modes": ["exhibition", "hands_on"],
+      "content_summary": "资料记载可观摩传统榫卯，馆内匠作教室设木艺手作体验。具体课程及接待需另行确认。",
+      "evidence_status": "source_documented",
+      "availability_status": "documented_not_live_confirmed",
+      "source_id": "SRC-KB-BS-20260813",
+      "source_section": "上海木文化博物馆",
+      "fee_records": [
+        {"fee_status": "published_fixed_price", "amount_cny": 60, "price_scope": "venue_admission", "audience": "成人", "conditions": "来源所列成人入馆票价；未证明包含木艺课程或材料", "source_id": "SRC-KB-BS-20260813", "source_as_of": "2026-08-13"},
+        {"fee_status": "published_fixed_price", "amount_cny": 30, "price_scope": "venue_admission", "audience": "学生", "conditions": "来源所列学生入馆票价；资格与当前价另核", "source_id": "SRC-KB-BS-20260813", "source_as_of": "2026-08-13"},
+        {"fee_status": "no_fixed_fee_recorded", "amount_cny": null, "price_scope": "hands_on_activity", "audience": "未限定", "conditions": "所阅段落未列木艺体验固定费用；不能视为免费或包含在门票内", "source_id": "SRC-KB-BS-20260813", "source_as_of": "2026-08-13"}
+      ],
+      "duration_fact": {"duration_status": "visitor_discretion", "fixed_minutes": null, "basis": "planning_default_when_not_specified", "source_id": "SRC-KB-BS-20260813", "note": "资料未规定游览或手作时长；游客自定停留，预约课程仍须核对"},
+      "duration_recommendation": {"recommended_minutes_min": 60, "recommended_minutes_max": 90, "basis": "planning_suggestion", "user_editable": true, "note": "初步参观安排建议，不含已确认的课程或交通时长"},
+      "schedule_fact": {"text": "来源记载周二至周日9:00—17:00，16:30停止入场；周一闭馆，法定节假日除外", "source_id": "SRC-KB-BS-20260813", "source_as_of": "2026-08-13"},
+      "pending_checks": ["出行日开放情况", "实际课程、预约和体验费", "接待人数与年龄要求", "能否到酒店开展活动未获证实"],
+      "document_id": "DOC-SEED-MU",
+      "chunk_id": "CHUNK-SEED-MU-01",
+      "rag_status": "fact_summary_candidate_not_indexed"
+    },
+    {
+      "venue_id": "SHV-B93B3E8A24",
+      "venue_name": "上海宝山国际民间艺术博览馆",
+      "activity_id": "ACT-SEED-BS-FOLK",
+      "title": "民间艺术展览与互动参观候选",
+      "experience_modes": ["exhibition", "cultural_experience"],
+      "content_summary": "资料记载世界民间艺术展示及投壶、方言配音等互动内容。同期临展另核，不据此承诺固定手作课。",
+      "evidence_status": "source_documented",
+      "availability_status": "documented_not_live_confirmed",
+      "source_id": "SRC-KB-BS-20260813",
+      "source_section": "上海宝山国际民间艺术博览馆",
+      "fee_records": [
+        {"fee_status": "published_fixed_price", "amount_cny": 30, "price_scope": "venue_admission", "audience": "成人", "conditions": "来源所列成人票，未证明包含另收费活动", "source_id": "SRC-KB-BS-20260813", "source_as_of": "2026-08-13"},
+        {"fee_status": "published_fixed_price", "amount_cny": 15, "price_scope": "venue_admission", "audience": "学生及60—65岁老人", "conditions": "原文票种边界及资格按场馆当前规则确认", "source_id": "SRC-KB-BS-20260813", "source_as_of": "2026-08-13"},
+        {"fee_status": "explicit_free", "amount_cny": 0, "price_scope": "venue_admission", "audience": "65岁以上老人及1.3米以下儿童", "conditions": "仅适用原文指定人群，年龄与身高边界按场馆确认；不扩展至全体游客", "source_id": "SRC-KB-BS-20260813", "source_as_of": "2026-08-13"},
+        {"fee_status": "no_fixed_fee_recorded", "amount_cny": null, "price_scope": "interactive_activity", "audience": "未限定", "conditions": "未找到互动内容的独立固定收费说明，不推定门票已包含全部互动", "source_id": "SRC-KB-BS-20260813", "source_as_of": "2026-08-13"}
+      ],
+      "duration_fact": {"duration_status": "visitor_discretion", "fixed_minutes": null, "basis": "planning_default_when_not_specified", "source_id": "SRC-KB-BS-20260813", "note": "资料未规定参观时长，按游客自行安排"},
+      "duration_recommendation": {"recommended_minutes_min": 60, "recommended_minutes_max": 90, "basis": "planning_suggestion", "user_editable": true, "note": "初步展览与互动停留建议，不是官方体验时长"},
+      "schedule_fact": {"text": "来源记载周二至周日9:00—16:00，15:30停止入馆，周一闭馆", "source_id": "SRC-KB-BS-20260813", "source_as_of": "2026-08-13"},
+      "pending_checks": ["出行日门票和优惠条件", "互动内容是否开放及是否另收费", "临展与团体接待安排"],
+      "document_id": "DOC-SEED-BS",
+      "chunk_id": "CHUNK-SEED-BS-01",
+      "rag_status": "fact_summary_candidate_not_indexed"
+    },
+    {
+      "venue_id": "SHV-FF56161693",
+      "venue_name": "静安非遗会客厅",
+      "activity_id": "ACT-SEED-JA-EXHIBITION",
+      "title": "静安非遗展示与数字导览候选",
+      "experience_modes": ["exhibition", "learning"],
+      "content_summary": "资料记载集中展示静安非遗项目，并提供扫码了解技艺的数字内容。志愿讲解按特定日期安排，不视为全天随到服务。",
+      "evidence_status": "source_documented",
+      "availability_status": "documented_not_live_confirmed",
+      "source_id": "SRC-KB-JA-20260727",
+      "source_section": "静安非遗会客厅",
+      "fee_records": [
+        {"fee_status": "no_fixed_fee_recorded", "amount_cny": null, "price_scope": "venue_visit", "audience": "未限定", "conditions": "所阅场馆段落未公布固定票价，不写免费", "source_id": "SRC-KB-JA-20260727", "source_as_of": "2026-07-27"}
+      ],
+      "duration_fact": {"duration_status": "visitor_discretion", "fixed_minutes": null, "basis": "planning_default_when_not_specified", "source_id": "SRC-KB-JA-20260727", "note": "资料未规定参观时长，按游客自行安排；讲解安排另核"},
+      "duration_recommendation": {"recommended_minutes_min": 30, "recommended_minutes_max": 60, "basis": "planning_suggestion", "user_editable": true, "note": "初步展览与数字导览停留建议，不是官方时长"},
+      "schedule_fact": {"text": "来源记载每天9:00—17:00，每月第二个周六有“小主人”志愿讲解员；未给出具体讲解场次与时长", "source_id": "SRC-KB-JA-20260727", "source_as_of": "2026-07-27"},
+      "pending_checks": ["出行日开放与预约条件", "讲解具体时段", "不将同篇报道其他场馆的手作或演出归入此场馆"],
+      "document_id": "DOC-SEED-JA",
+      "chunk_id": "CHUNK-SEED-JA-01",
+      "rag_status": "fact_summary_candidate_not_indexed"
+    },
+    {
+      "venue_id": "SHV-8762613D4E",
+      "venue_name": "笔墨宫坊",
+      "activity_id": "ACT-SEED-BM-INK",
+      "title": "笔墨技艺观摩、拓印与描金体验候选",
+      "experience_modes": ["exhibition", "hands_on", "learning"],
+      "content_summary": "官方介绍列出周虎臣制笔、曹素功制墨技艺，记载可观摩制作，并有拓印、描金和墨锭制作体验。具体可预约内容另核。",
+      "evidence_status": "source_documented",
+      "availability_status": "documented_not_live_confirmed",
+      "source_id": "SRC-KB-YP-OVERVIEW",
+      "source_section": "杨浦文旅—笔墨宫坊",
+      "fee_records": [
+        {"fee_status": "no_fixed_fee_recorded", "amount_cny": null, "price_scope": "visit_and_activity", "audience": "未限定", "conditions": "所阅段落未公布入场及体验固定价，不据此判断免费或活动全包", "source_id": "SRC-KB-YP-OVERVIEW", "source_as_of": null}
+      ],
+      "duration_fact": {"duration_status": "visitor_discretion", "fixed_minutes": null, "basis": "planning_default_when_not_specified", "source_id": "SRC-KB-YP-OVERVIEW", "note": "资料未规定参观或课程时长；实际课程如有固定安排则以其为准"},
+      "duration_recommendation": {"recommended_minutes_min": 60, "recommended_minutes_max": 90, "basis": "planning_suggestion", "user_editable": true, "note": "初步参观与体验安排建议，不是已确认的课程时长"},
+      "schedule_fact": {"text": "来源记载周二至周日9:00—16:00，15:30停止入场", "source_id": "SRC-KB-YP-OVERVIEW", "source_as_of": null},
+      "pending_checks": ["当前体验菜单、预约与费用", "传承人演示具体时段", "课程人数与年龄限制", "场外酒店活动合作未获证实"],
+      "document_id": "DOC-SEED-BM",
+      "chunk_id": "CHUNK-SEED-BM-01",
+      "rag_status": "fact_summary_candidate_not_indexed"
+    }
+  ]
+}

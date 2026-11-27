@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-BBBC935FAE-5b7376bb67",
+    "venue_id": "SHV-BBBC935FAE",
+    "project_id": "",
+    "title": "新页书房·非遗主题馆：文化背景资料",
+    "url": "https://baike.baidu.com/item/%E9%9D%9E%E9%81%97%C2%B7%E6%96%B0%E9%A1%B5%E4%B9%A6%E6%88%BF/62962063",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.046995+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面记载，非遗·新页书房于2023年4月23日长宁区读书节开幕式亮相并启动试运行，成为长宁非遗主题阅读空间。\n该空间设智能借阅区、非遗文献典藏与研究区、少儿民俗阅览专区、普通阅览区四大功能区，并配置六大主题专架。",
+    "sha256": "8e1c189201377232c66d095324bb50e9aef94de18c25bcb22c30f8edfb9f60be",
+    "source_sha256": "54b28a4f2cf39b64b9c4bffb919610565d76055d55535cd928a19466a72d7a7a",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 48,
+      "original_url": "https://baike.baidu.com/item/%E9%9D%9E%E9%81%97%C2%B7%E6%96%B0%E9%A1%B5%E4%B9%A6%E6%88%BF/62962063",
+      "content_url": "https://bkso.baidu.com/item/%E9%9D%9E%E9%81%97%C2%B7%E6%96%B0%E9%A1%B5%E4%B9%A6%E6%88%BF/62962063",
+      "original_title": "非遗·新页书房_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2023年4月23日，作为2023年长宁区读书节开幕式的重头戏，“非遗·新页书房”在北新泾街道正式亮相并启动试运行",
+        "书房设置智能借阅区、非遗文献典藏与研究区、少儿民俗阅览专区、普通阅览区四大功能区，开设“非遗典藏、上海习俗、古典文学、旅游天地、科创手工、饮食生活”六大主题专架"
+      ],
+      "identity_evidence": "非遗·新页书房是位于上海市长宁区北渔路95号的非遗主题智慧图书馆，由长宁非遗保护中心与长宁区图书馆合作改造升级"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-BBBC935FAE-5b7376bb67",
+    "venue_id": "SHV-BBBC935FAE",
+    "project_id": "",
+    "title": "Cultural background: 新页书房·非遗主题馆",
+    "url": "https://baike.baidu.com/item/%E9%9D%9E%E9%81%97%C2%B7%E6%96%B0%E9%A1%B5%E4%B9%A6%E6%88%BF/62962063",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.046995+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that the Intangible Cultural Heritage · Xinye Study opened and began trial operation at the 2023 Changning Reading Festival opening.\nIt contains four functional areas—smart borrowing, intangible-heritage document collection and research, children's folklore reading, and general reading—plus six themed shelves.",
+    "sha256": "8e1c189201377232c66d095324bb50e9aef94de18c25bcb22c30f8edfb9f60be",
+    "source_sha256": "54b28a4f2cf39b64b9c4bffb919610565d76055d55535cd928a19466a72d7a7a",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 48,
+      "original_url": "https://baike.baidu.com/item/%E9%9D%9E%E9%81%97%C2%B7%E6%96%B0%E9%A1%B5%E4%B9%A6%E6%88%BF/62962063",
+      "content_url": "https://bkso.baidu.com/item/%E9%9D%9E%E9%81%97%C2%B7%E6%96%B0%E9%A1%B5%E4%B9%A6%E6%88%BF/62962063",
+      "original_title": "非遗·新页书房_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2023年4月23日，作为2023年长宁区读书节开幕式的重头戏，“非遗·新页书房”在北新泾街道正式亮相并启动试运行",
+        "书房设置智能借阅区、非遗文献典藏与研究区、少儿民俗阅览专区、普通阅览区四大功能区，开设“非遗典藏、上海习俗、古典文学、旅游天地、科创手工、饮食生活”六大主题专架"
+      ],
+      "identity_evidence": "非遗·新页书房是位于上海市长宁区北渔路95号的非遗主题智慧图书馆，由长宁非遗保护中心与长宁区图书馆合作改造升级"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面记载，非遗·新页书房于2023年4月23日长宁区读书节开幕式亮相并启动试运行，成为长宁非遗主题阅读空间。",
+      "en": "The page records that the Intangible Cultural Heritage · Xinye Study opened and began trial operation at the 2023 Changning Reading Festival opening.",
+      "support": "2023年4月23日，作为2023年长宁区读书节开幕式的重头戏，“非遗·新页书房”在北新泾街道正式亮相并启动试运行"
+    },
+    {
+      "zh": "该空间设智能借阅区、非遗文献典藏与研究区、少儿民俗阅览专区、普通阅览区四大功能区，并配置六大主题专架。",
+      "en": "It contains four functional areas—smart borrowing, intangible-heritage document collection and research, children's folklore reading, and general reading—plus six themed shelves.",
+      "support": "书房设置智能借阅区、非遗文献典藏与研究区、少儿民俗阅览专区、普通阅览区四大功能区，开设“非遗典藏、上海习俗、古典文学、旅游天地、科创手工、饮食生活”六大主题专架"
+    }
+  ]
+}

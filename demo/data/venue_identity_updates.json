@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-07T14:48:59.147689+00:00",
+  "aliases": {
+    "SHV-2A8DB07516": "SHV-5B0EBC476F"
+  },
+  "overrides": {
+    "SHV-5B0EBC476F": {
+      "name": "上海陶瓷科技艺术馆",
+      "address": "上海市宝山区淞发路578号（淞南公园内，淞南镇社区党群服务中心一楼）"
+    }
+  },
+  "evidence_urls": [
+    "https://whlyj.sh.gov.cn/gqfc/20240724/b6ea92c8379a453da708bb4a4cbe17e7.html",
+    "https://www.shanghai.gov.cn/nw17239/20260730/b115fd438e82414f8273ad34a0e61458.html"
+  ],
+  "coordinate_policy": "Same street number as both accepted records; preserve existing road_centroid reference coordinates and precision, not a newly verified building point."
+}

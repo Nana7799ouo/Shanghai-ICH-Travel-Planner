@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-8784A7970A-a5e2c2a92a",
+    "venue_id": "SHV-8784A7970A",
+    "project_id": "",
+    "title": "宝山区新时代文明实践中心（宝韵非遗手工坊教学点）：文化背景资料",
+    "url": "https://www.sohu.com/a/883776081_120823584",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.157690+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页报道，4月13日下午宝山区新时代文明实践中心举办罗泾十字挑花活动，15组家庭和非遗爱好者参与并赞叹其精妙。\n网页记载，非遗传承人郑晓蓉现场执针演示罗泾十字挑花，呈现正面十字交叉、背面一字排布的技艺。",
+    "sha256": "5ad7a4d59021b21d0ee720dbf1730abefef3b585cc7c1c903ece0ea80b01997d",
+    "source_sha256": "6e5e53a9f2bdffb37aae1d7b60f1b69094b41ba860ef30b7139422cc63eca041",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 112,
+      "original_url": "https://www.sohu.com/a/883776081_120823584",
+      "content_url": "https://www.sohu.com/a/883776081_120823584",
+      "original_title": "宝山巧手传匠心 “宝韵”非遗手工坊点亮文明实践新图景_活动_文化_中心",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "4月13日下午，一阵掌声从宝山区新时代文明实践中心传来，15组家庭和非遗爱好者正为“罗泾十字挑花”的精妙赞叹不已。",
+        "宝山区道德模范、非遗传承人郑晓蓉老师手执绣针，演示着正面十字交叉、背面一字排布的精湛技艺。"
+      ],
+      "identity_evidence": "“宝韵”非遗手工坊系列活动由宝山区文明办、区文旅局指导，区新时代文明实践中心、区图书馆、各街镇新时代文明实践分中心联合举办。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-8784A7970A-a5e2c2a92a",
+    "venue_id": "SHV-8784A7970A",
+    "project_id": "",
+    "title": "Cultural background: 宝山区新时代文明实践中心（宝韵非遗手工坊教学点）",
+    "url": "https://www.sohu.com/a/883776081_120823584",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.157690+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page reported that on the afternoon of April 13, the center held a Luojing cross-stitch event, with 15 families and heritage enthusiasts attending and admiring the craft.\nThe page recorded that heritage inheritor Zheng Xiaorong demonstrated Luojing cross-stitch on site, with crosses on the front and a single-line arrangement on the back.",
+    "sha256": "5ad7a4d59021b21d0ee720dbf1730abefef3b585cc7c1c903ece0ea80b01997d",
+    "source_sha256": "6e5e53a9f2bdffb37aae1d7b60f1b69094b41ba860ef30b7139422cc63eca041",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 112,
+      "original_url": "https://www.sohu.com/a/883776081_120823584",
+      "content_url": "https://www.sohu.com/a/883776081_120823584",
+      "original_title": "宝山巧手传匠心 “宝韵”非遗手工坊点亮文明实践新图景_活动_文化_中心",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "4月13日下午，一阵掌声从宝山区新时代文明实践中心传来，15组家庭和非遗爱好者正为“罗泾十字挑花”的精妙赞叹不已。",
+        "宝山区道德模范、非遗传承人郑晓蓉老师手执绣针，演示着正面十字交叉、背面一字排布的精湛技艺。"
+      ],
+      "identity_evidence": "“宝韵”非遗手工坊系列活动由宝山区文明办、区文旅局指导，区新时代文明实践中心、区图书馆、各街镇新时代文明实践分中心联合举办。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页报道，4月13日下午宝山区新时代文明实践中心举办罗泾十字挑花活动，15组家庭和非遗爱好者参与并赞叹其精妙。",
+      "en": "The page reported that on the afternoon of April 13, the center held a Luojing cross-stitch event, with 15 families and heritage enthusiasts attending and admiring the craft.",
+      "support": "4月13日下午，一阵掌声从宝山区新时代文明实践中心传来，15组家庭和非遗爱好者正为“罗泾十字挑花”的精妙赞叹不已。"
+    },
+    {
+      "zh": "网页记载，非遗传承人郑晓蓉现场执针演示罗泾十字挑花，呈现正面十字交叉、背面一字排布的技艺。",
+      "en": "The page recorded that heritage inheritor Zheng Xiaorong demonstrated Luojing cross-stitch on site, with crosses on the front and a single-line arrangement on the back.",
+      "support": "宝山区道德模范、非遗传承人郑晓蓉老师手执绣针，演示着正面十字交叉、背面一字排布的精湛技艺。"
+    }
+  ]
+}

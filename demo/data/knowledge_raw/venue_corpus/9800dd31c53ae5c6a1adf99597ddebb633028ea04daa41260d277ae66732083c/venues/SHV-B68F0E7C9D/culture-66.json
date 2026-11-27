@@ -1,0 +1,79 @@
+{
+  "document": {
+    "id": "VCORP-SHV-B68F0E7C9D-53c54a0f2e",
+    "venue_id": "SHV-B68F0E7C9D",
+    "project_id": "",
+    "title": "朱家角镇社区文化活动中心（船拳传承点）：文化背景资料",
+    "url": "https://www.sccsa.org.cn/organizations/2020/06/05/32822174.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.072011+00:00",
+    "kind": "venue_culture",
+    "scope": "general_project_background",
+    "text": "关联技艺一般文化背景，不证明该场馆历史或现有服务。\n网页记载，江南船拳于2010年列为青浦区非物质文化遗产保护项目，2013年列为上海市非物质文化遗产保护项目，并被称作朱家角镇特色项目之一。\n网页记载，江南船拳先后在镇消防队、珠溪中学和朱家角中学开设培训班，由船拳传承人丁裕春教学。",
+    "sha256": "8b00b13789a72140e1319d00ef9f35d2af7813391f8a1de8d7353d5c19e85d49",
+    "source_sha256": "11da7df546d73a76e563889c6376c0e93e1ef979e22bf25a1a008fc060b24cfe",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "source_table_recorded",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 66,
+      "original_url": "https://www.sccsa.org.cn/organizations/2020/06/05/32822174.html",
+      "content_url": "https://www.sccsa.org.cn/organizations/2020/06/05/32822174.html",
+      "original_title": "上海社区体育协会",
+      "summary_scope": "general_project_background",
+      "source_witnesses": [
+        "2010年，江南船拳被列为青浦区非物质文化遗产保护项目，2013年，被列为上海市非物质文化遗产保护项目，是朱家角镇特色项目之一。",
+        "江南船拳先后在镇消防队、珠溪中学、朱家角中学开设培训班，由船拳传承人、青浦武术协会会长丁裕春亲自教学。"
+      ],
+      "identity_evidence": "2010年，江南船拳被列为青浦区非物质文化遗产保护项目，2013年，被列为上海市非物质文化遗产保护项目，是朱家角镇特色项目之一。"
+    },
+    "related_venue_id": "SHV-B68F0E7C9D"
+  },
+  "english": {
+    "id": "VCORP-SHV-B68F0E7C9D-53c54a0f2e",
+    "venue_id": "SHV-B68F0E7C9D",
+    "project_id": "",
+    "title": "Cultural background: 朱家角镇社区文化活动中心（船拳传承点）",
+    "url": "https://www.sccsa.org.cn/organizations/2020/06/05/32822174.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.072011+00:00",
+    "kind": "venue_culture",
+    "scope": "general_project_background",
+    "text": "Related craft background; not evidence of this venue history or current services.\nThe page records that Jiangnan boat boxing was listed as a Qingpu District intangible cultural heritage item in 2010 and a Shanghai municipal one in 2013, and is described as a distinctive project of Zhujiajiao Town.\nThe page records that Jiangnan boat boxing training classes were held at the town fire brigade, Zhuxi Middle School and Zhujiajiao Middle School, taught by inheritor Ding Yuchun.",
+    "sha256": "8b00b13789a72140e1319d00ef9f35d2af7813391f8a1de8d7353d5c19e85d49",
+    "source_sha256": "11da7df546d73a76e563889c6376c0e93e1ef979e22bf25a1a008fc060b24cfe",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "source_table_recorded",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 66,
+      "original_url": "https://www.sccsa.org.cn/organizations/2020/06/05/32822174.html",
+      "content_url": "https://www.sccsa.org.cn/organizations/2020/06/05/32822174.html",
+      "original_title": "上海社区体育协会",
+      "summary_scope": "general_project_background",
+      "source_witnesses": [
+        "2010年，江南船拳被列为青浦区非物质文化遗产保护项目，2013年，被列为上海市非物质文化遗产保护项目，是朱家角镇特色项目之一。",
+        "江南船拳先后在镇消防队、珠溪中学、朱家角中学开设培训班，由船拳传承人、青浦武术协会会长丁裕春亲自教学。"
+      ],
+      "identity_evidence": "2010年，江南船拳被列为青浦区非物质文化遗产保护项目，2013年，被列为上海市非物质文化遗产保护项目，是朱家角镇特色项目之一。"
+    },
+    "related_venue_id": "SHV-B68F0E7C9D",
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页记载，江南船拳于2010年列为青浦区非物质文化遗产保护项目，2013年列为上海市非物质文化遗产保护项目，并被称作朱家角镇特色项目之一。",
+      "en": "The page records that Jiangnan boat boxing was listed as a Qingpu District intangible cultural heritage item in 2010 and a Shanghai municipal one in 2013, and is described as a distinctive project of Zhujiajiao Town.",
+      "support": "2010年，江南船拳被列为青浦区非物质文化遗产保护项目，2013年，被列为上海市非物质文化遗产保护项目，是朱家角镇特色项目之一。"
+    },
+    {
+      "zh": "网页记载，江南船拳先后在镇消防队、珠溪中学和朱家角中学开设培训班，由船拳传承人丁裕春教学。",
+      "en": "The page records that Jiangnan boat boxing training classes were held at the town fire brigade, Zhuxi Middle School and Zhujiajiao Middle School, taught by inheritor Ding Yuchun.",
+      "support": "江南船拳先后在镇消防队、珠溪中学、朱家角中学开设培训班，由船拳传承人、青浦武术协会会长丁裕春亲自教学。"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-2B9E6F8B9F-3222d51435",
+    "venue_id": "SHV-2B9E6F8B9F",
+    "project_id": "",
+    "title": "崇明区文化馆非遗展厅：文化背景资料",
+    "url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%B4%87%E6%98%8E%E5%8C%BA%E6%96%87%E5%8C%96%E9%A6%86/24200022",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.080077+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页介绍上海市崇明区文化馆的馆内设施包括风瀛洲剧场与非遗展厅，非遗展厅设于该馆内。\n2019年11月，上海市崇明区文化馆被文化和旅游部认定为国家级非物质文化遗产代表性项目“琵琶艺术（瀛洲古调派）”的保护单位。",
+    "sha256": "3994ca92867a0467c93caa0d425e7e64648a4907b53b5396bfcb5e53166dec7e",
+    "source_sha256": "11df7bfc4e5c104273e8b92f8903d8ddaee55d8a784c42dc4f5489faf6df2544",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 70,
+      "original_url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%B4%87%E6%98%8E%E5%8C%BA%E6%96%87%E5%8C%96%E9%A6%86/24200022",
+      "content_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%B4%87%E6%98%8E%E5%8C%BA%E6%96%87%E5%8C%96%E9%A6%86/24200022",
+      "original_title": "上海市崇明区文化馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "馆内设有风瀛洲剧场、非遗展厅等设施 [8] [12] [21]",
+        "2019年11月，上海市崇明区文化馆被文化和旅游部认定为国家级非物质文化遗产代表性项目“琵琶艺术（瀛洲古调派）”的保护单位。"
+      ],
+      "identity_evidence": "馆内设有风瀛洲剧场、非遗展厅等设施"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-2B9E6F8B9F-3222d51435",
+    "venue_id": "SHV-2B9E6F8B9F",
+    "project_id": "",
+    "title": "Cultural background: 崇明区文化馆非遗展厅",
+    "url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%B4%87%E6%98%8E%E5%8C%BA%E6%96%87%E5%8C%96%E9%A6%86/24200022",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.080077+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The webpage states that the Shanghai Chongming District Cultural Center includes the Fengyingzhou Theater and an intangible cultural heritage exhibition hall among its facilities.\nIn November 2019, the Shanghai Chongming District Cultural Center was recognized by the Ministry of Culture and Tourism as a protection unit for the national intangible cultural heritage item Pipa Art (Yingzhou Ancient Tune School).",
+    "sha256": "3994ca92867a0467c93caa0d425e7e64648a4907b53b5396bfcb5e53166dec7e",
+    "source_sha256": "11df7bfc4e5c104273e8b92f8903d8ddaee55d8a784c42dc4f5489faf6df2544",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 70,
+      "original_url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%B4%87%E6%98%8E%E5%8C%BA%E6%96%87%E5%8C%96%E9%A6%86/24200022",
+      "content_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%B4%87%E6%98%8E%E5%8C%BA%E6%96%87%E5%8C%96%E9%A6%86/24200022",
+      "original_title": "上海市崇明区文化馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "馆内设有风瀛洲剧场、非遗展厅等设施 [8] [12] [21]",
+        "2019年11月，上海市崇明区文化馆被文化和旅游部认定为国家级非物质文化遗产代表性项目“琵琶艺术（瀛洲古调派）”的保护单位。"
+      ],
+      "identity_evidence": "馆内设有风瀛洲剧场、非遗展厅等设施"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页介绍上海市崇明区文化馆的馆内设施包括风瀛洲剧场与非遗展厅，非遗展厅设于该馆内。",
+      "en": "The webpage states that the Shanghai Chongming District Cultural Center includes the Fengyingzhou Theater and an intangible cultural heritage exhibition hall among its facilities.",
+      "support": "馆内设有风瀛洲剧场、非遗展厅等设施 [8] [12] [21]"
+    },
+    {
+      "zh": "2019年11月，上海市崇明区文化馆被文化和旅游部认定为国家级非物质文化遗产代表性项目“琵琶艺术（瀛洲古调派）”的保护单位。",
+      "en": "In November 2019, the Shanghai Chongming District Cultural Center was recognized by the Ministry of Culture and Tourism as a protection unit for the national intangible cultural heritage item Pipa Art (Yingzhou Ancient Tune School).",
+      "support": "2019年11月，上海市崇明区文化馆被文化和旅游部认定为国家级非物质文化遗产代表性项目“琵琶艺术（瀛洲古调派）”的保护单位。"
+    }
+  ]
+}

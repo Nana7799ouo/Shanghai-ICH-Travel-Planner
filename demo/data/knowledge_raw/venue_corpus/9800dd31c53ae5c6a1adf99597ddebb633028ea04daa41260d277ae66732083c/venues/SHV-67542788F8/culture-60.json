@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-67542788F8-b4f8e05d5a",
+    "venue_id": "SHV-67542788F8",
+    "project_id": "",
+    "title": "国宝鲁庵印泥制作技艺传习所：文化背景资料",
+    "url": "https://sghexport.shobserver.com/html/baijiahao/2024/09/21/1427861.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.068009+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "2008年，鲁庵印泥制作技艺被国务院公布为国家级非物质文化遗产。\n2012年11月，国宝鲁庵印泥制作技艺传习所正式挂牌并向社会免费开放，网页记载了这一传习场所的建立。",
+    "sha256": "541ad927105833c8a5b4b6aea017bb4995c999ea383bd28fa9aa5c4b5fabbd08",
+    "source_sha256": "dc69c8a23afc6180494eea2c1696885ea3a7269fa344a7ef5a04dfcb1a88e4c2",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 60,
+      "original_url": "https://sghexport.shobserver.com/html/baijiahao/2024/09/21/1427861.html",
+      "content_url": "https://sghexport.shobserver.com/html/baijiahao/2024/09/21/1427861.html",
+      "original_title": "家门口的宝藏地丨国之瑰宝——鲁庵印泥诞生记",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2008年，鲁庵印泥制作技艺被国务院公布为国家级非物质文化遗产。",
+        "2012年11月，国宝鲁庵印泥制作技艺传习所正式挂牌并向社会免费开放。"
+      ],
+      "identity_evidence": "2012年11月，国宝鲁庵印泥制作技艺传习所正式挂牌并向社会免费开放。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-67542788F8-b4f8e05d5a",
+    "venue_id": "SHV-67542788F8",
+    "project_id": "",
+    "title": "Cultural background: 国宝鲁庵印泥制作技艺传习所",
+    "url": "https://sghexport.shobserver.com/html/baijiahao/2024/09/21/1427861.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.068009+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "In 2008, China's State Council officially listed the Lu'an ink paste making technique as a national-level intangible cultural heritage item.\nIn November 2012, the Guobao Lu'an Ink Paste Making Technique Training Institute was officially inaugurated and, as recorded, opened free to the public, marking the establishment of this training venue.",
+    "sha256": "541ad927105833c8a5b4b6aea017bb4995c999ea383bd28fa9aa5c4b5fabbd08",
+    "source_sha256": "dc69c8a23afc6180494eea2c1696885ea3a7269fa344a7ef5a04dfcb1a88e4c2",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 60,
+      "original_url": "https://sghexport.shobserver.com/html/baijiahao/2024/09/21/1427861.html",
+      "content_url": "https://sghexport.shobserver.com/html/baijiahao/2024/09/21/1427861.html",
+      "original_title": "家门口的宝藏地丨国之瑰宝——鲁庵印泥诞生记",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2008年，鲁庵印泥制作技艺被国务院公布为国家级非物质文化遗产。",
+        "2012年11月，国宝鲁庵印泥制作技艺传习所正式挂牌并向社会免费开放。"
+      ],
+      "identity_evidence": "2012年11月，国宝鲁庵印泥制作技艺传习所正式挂牌并向社会免费开放。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "2008年，鲁庵印泥制作技艺被国务院公布为国家级非物质文化遗产。",
+      "en": "In 2008, China's State Council officially listed the Lu'an ink paste making technique as a national-level intangible cultural heritage item.",
+      "support": "2008年，鲁庵印泥制作技艺被国务院公布为国家级非物质文化遗产。"
+    },
+    {
+      "zh": "2012年11月，国宝鲁庵印泥制作技艺传习所正式挂牌并向社会免费开放，网页记载了这一传习场所的建立。",
+      "en": "In November 2012, the Guobao Lu'an Ink Paste Making Technique Training Institute was officially inaugurated and, as recorded, opened free to the public, marking the establishment of this training venue.",
+      "support": "2012年11月，国宝鲁庵印泥制作技艺传习所正式挂牌并向社会免费开放。"
+    }
+  ]
+}

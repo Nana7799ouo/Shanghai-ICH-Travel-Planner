@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-AC391F2E75-d6c43f57d7",
+    "venue_id": "SHV-AC391F2E75",
+    "project_id": "",
+    "title": "杨浦文化艺术中心：文化背景资料",
+    "url": "https://whlyj.sh.gov.cn/gqfc/20241125/c80d1941f052477984a57a853bf5dfe8.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.984399+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面记载，中心二楼设有杨浦区非物质文化遗产展示厅，以“YOUNG+匠”为主题，承担保存保护、传承传播、展示展演等功能。\n报道介绍，展示厅设“时光匠忆”时光隧道与“良工匠承”主展厅，参观者可点击屏幕了解各非遗项目的历史故事。",
+    "sha256": "ecb0d042afc52da5cc85223c2cc93418b3ca96c5fb60ad79ce669e4d42f6b1dd",
+    "source_sha256": "ebf1ef8a843639cfca0460c0394b2bed824da9637681791e057001eef9f5af30",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 18,
+      "original_url": "https://whlyj.sh.gov.cn/gqfc/20241125/c80d1941f052477984a57a853bf5dfe8.html",
+      "content_url": "https://whlyj.sh.gov.cn/gqfc/20241125/c80d1941f052477984a57a853bf5dfe8.html",
+      "original_title": "点亮群众文化的“星语心愿” 杨浦文化艺术中心开馆_各区风采_上海市文化和旅游局",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "全新亮相的杨浦区非物质文化遗产展示厅以“YOUNG+匠”为主题，承担着保存保护、传承传播、展示展演等多项功能",
+        "走过“时光匠忆”的时光隧道，就来到主展厅“良工匠承”。参观者可以点击屏幕了解各非遗项目的历史故事"
+      ],
+      "identity_evidence": "杨浦文化艺术中心（原杨浦区文化馆）以全新的面貌回到市民身边"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-AC391F2E75-d6c43f57d7",
+    "venue_id": "SHV-AC391F2E75",
+    "project_id": "",
+    "title": "Cultural background: 杨浦文化艺术中心",
+    "url": "https://whlyj.sh.gov.cn/gqfc/20241125/c80d1941f052477984a57a853bf5dfe8.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.984399+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that the center’s second floor houses the Yangpu intangible cultural heritage exhibition hall, themed “YOUNG+ Craftsman,” serving preservation, transmission, display and performance functions.\nThe report describes a “Craftsman Memories” time tunnel and a “Inheriting Craftsmanship” main hall, where visitors can tap screens to learn the histories of intangible heritage items.",
+    "sha256": "ecb0d042afc52da5cc85223c2cc93418b3ca96c5fb60ad79ce669e4d42f6b1dd",
+    "source_sha256": "ebf1ef8a843639cfca0460c0394b2bed824da9637681791e057001eef9f5af30",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 18,
+      "original_url": "https://whlyj.sh.gov.cn/gqfc/20241125/c80d1941f052477984a57a853bf5dfe8.html",
+      "content_url": "https://whlyj.sh.gov.cn/gqfc/20241125/c80d1941f052477984a57a853bf5dfe8.html",
+      "original_title": "点亮群众文化的“星语心愿” 杨浦文化艺术中心开馆_各区风采_上海市文化和旅游局",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "全新亮相的杨浦区非物质文化遗产展示厅以“YOUNG+匠”为主题，承担着保存保护、传承传播、展示展演等多项功能",
+        "走过“时光匠忆”的时光隧道，就来到主展厅“良工匠承”。参观者可以点击屏幕了解各非遗项目的历史故事"
+      ],
+      "identity_evidence": "杨浦文化艺术中心（原杨浦区文化馆）以全新的面貌回到市民身边"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面记载，中心二楼设有杨浦区非物质文化遗产展示厅，以“YOUNG+匠”为主题，承担保存保护、传承传播、展示展演等功能。",
+      "en": "The page records that the center’s second floor houses the Yangpu intangible cultural heritage exhibition hall, themed “YOUNG+ Craftsman,” serving preservation, transmission, display and performance functions.",
+      "support": "全新亮相的杨浦区非物质文化遗产展示厅以“YOUNG+匠”为主题，承担着保存保护、传承传播、展示展演等多项功能"
+    },
+    {
+      "zh": "报道介绍，展示厅设“时光匠忆”时光隧道与“良工匠承”主展厅，参观者可点击屏幕了解各非遗项目的历史故事。",
+      "en": "The report describes a “Craftsman Memories” time tunnel and a “Inheriting Craftsmanship” main hall, where visitors can tap screens to learn the histories of intangible heritage items.",
+      "support": "走过“时光匠忆”的时光隧道，就来到主展厅“良工匠承”。参观者可以点击屏幕了解各非遗项目的历史故事"
+    }
+  ]
+}

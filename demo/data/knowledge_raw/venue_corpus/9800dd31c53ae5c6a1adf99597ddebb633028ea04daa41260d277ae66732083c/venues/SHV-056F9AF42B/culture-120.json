@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-056F9AF42B-835d639184",
+    "venue_id": "SHV-056F9AF42B",
+    "project_id": "",
+    "title": "香艺非遗工坊：文化背景资料",
+    "url": "https://news.10jqka.com.cn/20260909/c679748392.shtml",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.176056+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "香艺非遗工坊主要依托区级非物质文化遗产“古法合香”。\n工坊恪守“炮制十三要”古法，并依“君臣佐辅”原则配伍天然香材。",
+    "sha256": "2ee0dbd48e5bae9c1a2ae42e67ecde6d59d51af5ea96447f2f00ae7a3cf306b6",
+    "source_sha256": "f72a312027f049df0d4967f2069c0075a86f7a6b98bf0a2c8ad5571f82a0cb4c",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 120,
+      "original_url": "https://www.toutiao.com/article/7684643259099922990/",
+      "content_url": "https://news.10jqka.com.cn/20260909/c679748392.shtml",
+      "original_title": "最新名单出炉！28家单位入选2026年第二批上海市级非遗工坊",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "工坊主要依托区级非遗“古法合香”。",
+        "工坊恪守“炮制十三要”古法，依 “君臣佐辅”配伍天然香材"
+      ],
+      "identity_evidence": "香艺非遗工坊由上海司香文化传播有限公司运营"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-056F9AF42B-835d639184",
+    "venue_id": "SHV-056F9AF42B",
+    "project_id": "",
+    "title": "Cultural background: 香艺非遗工坊",
+    "url": "https://news.10jqka.com.cn/20260909/c679748392.shtml",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.176056+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The Xiangyi intangible cultural heritage workshop mainly draws on the district-level heritage “Ancient Method Incense Blending.”\nThe workshop adheres to the traditional “Thirteen Essentials of Processing” method and blends natural incense materials according to the “jun-chen-zuo-fu” compatibility principle.",
+    "sha256": "2ee0dbd48e5bae9c1a2ae42e67ecde6d59d51af5ea96447f2f00ae7a3cf306b6",
+    "source_sha256": "f72a312027f049df0d4967f2069c0075a86f7a6b98bf0a2c8ad5571f82a0cb4c",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 120,
+      "original_url": "https://www.toutiao.com/article/7684643259099922990/",
+      "content_url": "https://news.10jqka.com.cn/20260909/c679748392.shtml",
+      "original_title": "最新名单出炉！28家单位入选2026年第二批上海市级非遗工坊",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "工坊主要依托区级非遗“古法合香”。",
+        "工坊恪守“炮制十三要”古法，依 “君臣佐辅”配伍天然香材"
+      ],
+      "identity_evidence": "香艺非遗工坊由上海司香文化传播有限公司运营"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "香艺非遗工坊主要依托区级非物质文化遗产“古法合香”。",
+      "en": "The Xiangyi intangible cultural heritage workshop mainly draws on the district-level heritage “Ancient Method Incense Blending.”",
+      "support": "工坊主要依托区级非遗“古法合香”。"
+    },
+    {
+      "zh": "工坊恪守“炮制十三要”古法，并依“君臣佐辅”原则配伍天然香材。",
+      "en": "The workshop adheres to the traditional “Thirteen Essentials of Processing” method and blends natural incense materials according to the “jun-chen-zuo-fu” compatibility principle.",
+      "support": "工坊恪守“炮制十三要”古法，依 “君臣佐辅”配伍天然香材"
+    }
+  ]
+}

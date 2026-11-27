@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-8762613D4E-030bd95d48",
+    "venue_id": "SHV-8762613D4E",
+    "project_id": "",
+    "title": "笔墨宫坊：文化背景资料",
+    "url": "https://whlyj.sh.gov.cn/gqfc/20230328/77ab17da54ef4517b245ee38416110d0.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.982399+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页记载，2022年笔墨博物馆迁址、扩展展陈后，更名为“笔墨宫坊”。\n报道介绍了曹素功制墨和周虎臣制笔的生产流程，包括点烟、制墨、翻晾、描金、制笔等环节。这是报道中的技艺记录，不代表当前可预约的体验项目。",
+    "sha256": "c745d66ea04dfada913cad32257140b83ddee97bea0d27a6e17f0c346050a0dc",
+    "source_sha256": "0f054e9412edb8fe937275217e0a7cfdd4b03ff15d47b2ea6951031785dfbc3a",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 17,
+      "original_url": "https://whlyj.sh.gov.cn/gqfc/20230328/77ab17da54ef4517b245ee38416110d0.html",
+      "content_url": "https://whlyj.sh.gov.cn/gqfc/20230328/77ab17da54ef4517b245ee38416110d0.html",
+      "original_title": "“非遗+”解锁传统文化新体验，在笔墨宫坊感受“造物之功”的神奇_各区风采_上海市文化和旅游局",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2022年整体搬迁至军工路并扩大展陈面积，融入手作体验与智慧展陈手法，更名“笔墨宫坊”",
+        "游客能透过透明玻璃窗近距离观赏“曹素功制墨”“周虎臣制笔”的生产流程，直观感受“点烟”“制墨”“翻晾”“描金”“制笔”等重要生产环节"
+      ],
+      "identity_evidence": "“笔墨宫坊”拥有“周虎臣毛笔制作技艺”、“曹素功墨锭制作技艺”两项国家级非物质文化遗产代表性项目"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-8762613D4E-030bd95d48",
+    "venue_id": "SHV-8762613D4E",
+    "project_id": "",
+    "title": "Cultural background: 笔墨宫坊",
+    "url": "https://whlyj.sh.gov.cn/gqfc/20230328/77ab17da54ef4517b245ee38416110d0.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.982399+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that in 2022 the brush-and-ink museum relocated, expanded its displays and was renamed Bimo Gongfang.\nThe report describes Cao Sugong ink-making and Zhou Huchen brush-making processes, including soot collection, ink-making, drying, gilding and brush-making. These are documented craft processes, not confirmation of currently bookable activities.",
+    "sha256": "c745d66ea04dfada913cad32257140b83ddee97bea0d27a6e17f0c346050a0dc",
+    "source_sha256": "0f054e9412edb8fe937275217e0a7cfdd4b03ff15d47b2ea6951031785dfbc3a",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 17,
+      "original_url": "https://whlyj.sh.gov.cn/gqfc/20230328/77ab17da54ef4517b245ee38416110d0.html",
+      "content_url": "https://whlyj.sh.gov.cn/gqfc/20230328/77ab17da54ef4517b245ee38416110d0.html",
+      "original_title": "“非遗+”解锁传统文化新体验，在笔墨宫坊感受“造物之功”的神奇_各区风采_上海市文化和旅游局",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2022年整体搬迁至军工路并扩大展陈面积，融入手作体验与智慧展陈手法，更名“笔墨宫坊”",
+        "游客能透过透明玻璃窗近距离观赏“曹素功制墨”“周虎臣制笔”的生产流程，直观感受“点烟”“制墨”“翻晾”“描金”“制笔”等重要生产环节"
+      ],
+      "identity_evidence": "“笔墨宫坊”拥有“周虎臣毛笔制作技艺”、“曹素功墨锭制作技艺”两项国家级非物质文化遗产代表性项目"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页记载，2022年笔墨博物馆迁址、扩展展陈后，更名为“笔墨宫坊”。",
+      "en": "The page records that in 2022 the brush-and-ink museum relocated, expanded its displays and was renamed Bimo Gongfang.",
+      "support": "2022年整体搬迁至军工路并扩大展陈面积，融入手作体验与智慧展陈手法，更名“笔墨宫坊”"
+    },
+    {
+      "zh": "报道介绍了曹素功制墨和周虎臣制笔的生产流程，包括点烟、制墨、翻晾、描金、制笔等环节。这是报道中的技艺记录，不代表当前可预约的体验项目。",
+      "en": "The report describes Cao Sugong ink-making and Zhou Huchen brush-making processes, including soot collection, ink-making, drying, gilding and brush-making. These are documented craft processes, not confirmation of currently bookable activities.",
+      "support": "游客能透过透明玻璃窗近距离观赏“曹素功制墨”“周虎臣制笔”的生产流程，直观感受“点烟”“制墨”“翻晾”“描金”“制笔”等重要生产环节"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-427D1AD3E9-f2379f6003",
+    "venue_id": "SHV-427D1AD3E9",
+    "project_id": "",
+    "title": "上海市金山农民画院：文化背景资料",
+    "url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E9%87%91%E5%B1%B1%E5%86%9C%E6%B0%91%E7%94%BB%E9%99%A2/2627456",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.089631+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页记载，上海市金山农民画院于1989年1月成立，这一信息见于该场馆介绍。\n网页记载，金山农民画于2007年列入首批上海市非物质文化遗产代表性项目名录，保护单位为上海市金山农民画院。",
+    "sha256": "4217878a57c60e05a38c239a0fb4650be610a2e28604f6ea9d7eadbe487deacf",
+    "source_sha256": "16866938d617882c32bab3ebebaafcb8b48eddfaf89ce170cc69d0c10879e208",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 74,
+      "original_url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E9%87%91%E5%B1%B1%E5%86%9C%E6%B0%91%E7%94%BB%E9%99%A2/2627456",
+      "content_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E9%87%91%E5%B1%B1%E5%86%9C%E6%B0%91%E7%94%BB%E9%99%A2/2627456",
+      "original_title": "上海金山农民画院_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "上海市金山农民画院成立于1989年1月",
+        "2007年，金山农民画被列入首批上海市非物质文化遗产代表性项目名录，保护单位为上海市金山农民画院"
+      ],
+      "identity_evidence": "上海市金山农民画院是隶属于上海市金山区文化和旅游局的公益性文化事业单位。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-427D1AD3E9-f2379f6003",
+    "venue_id": "SHV-427D1AD3E9",
+    "project_id": "",
+    "title": "Cultural background: 上海市金山农民画院",
+    "url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E9%87%91%E5%B1%B1%E5%86%9C%E6%B0%91%E7%94%BB%E9%99%A2/2627456",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.089631+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that the Shanghai Jinshan Farmers Painting Institute was established in January 1989, as stated in the venue introduction.\nThe page records that in 2007 Jinshan farmers' painting was listed among the first Shanghai intangible cultural heritage representative items, with the institute as its protection unit.",
+    "sha256": "4217878a57c60e05a38c239a0fb4650be610a2e28604f6ea9d7eadbe487deacf",
+    "source_sha256": "16866938d617882c32bab3ebebaafcb8b48eddfaf89ce170cc69d0c10879e208",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 74,
+      "original_url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E9%87%91%E5%B1%B1%E5%86%9C%E6%B0%91%E7%94%BB%E9%99%A2/2627456",
+      "content_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E9%87%91%E5%B1%B1%E5%86%9C%E6%B0%91%E7%94%BB%E9%99%A2/2627456",
+      "original_title": "上海金山农民画院_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "上海市金山农民画院成立于1989年1月",
+        "2007年，金山农民画被列入首批上海市非物质文化遗产代表性项目名录，保护单位为上海市金山农民画院"
+      ],
+      "identity_evidence": "上海市金山农民画院是隶属于上海市金山区文化和旅游局的公益性文化事业单位。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页记载，上海市金山农民画院于1989年1月成立，这一信息见于该场馆介绍。",
+      "en": "The page records that the Shanghai Jinshan Farmers Painting Institute was established in January 1989, as stated in the venue introduction.",
+      "support": "上海市金山农民画院成立于1989年1月"
+    },
+    {
+      "zh": "网页记载，金山农民画于2007年列入首批上海市非物质文化遗产代表性项目名录，保护单位为上海市金山农民画院。",
+      "en": "The page records that in 2007 Jinshan farmers' painting was listed among the first Shanghai intangible cultural heritage representative items, with the institute as its protection unit.",
+      "support": "2007年，金山农民画被列入首批上海市非物质文化遗产代表性项目名录，保护单位为上海市金山农民画院"
+    }
+  ]
+}

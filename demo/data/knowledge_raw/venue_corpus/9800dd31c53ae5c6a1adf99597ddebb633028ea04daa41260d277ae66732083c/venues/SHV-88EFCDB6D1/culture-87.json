@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-88EFCDB6D1-5b436c4b85",
+    "venue_id": "SHV-88EFCDB6D1",
+    "project_id": "",
+    "title": "上海沪剧传习馆（白公馆）：文化背景资料",
+    "url": "https://www.sohu.com/a/914324411_121106832",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.119173+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "2019年，修复后的白公馆成为上海沪剧院传习、展示交流的重要场所，馆内可通过图文、影像了解海派文化与沪剧经典。\n页面记载，沪剧《日出》自1982年首登沪剧舞台，经几代沪剧人打磨传承，成为沪剧西装旗袍戏的代表剧目。",
+    "sha256": "90d61445ef8efe8b6b344d231918a9f4c04c319db464cc394d77ac5738726aa8",
+    "source_sha256": "32bc94fbf9283d5ffc1d232bf139bf9808a79a95984f041da465de494ef04de4",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 87,
+      "original_url": "https://www.sohu.com/a/914324411_121106832",
+      "content_url": "https://www.sohu.com/a/914324411_121106832",
+      "original_title": "重磅回归！“梧桐区”这座百年老洋房体验焕新_沪剧_上海_白公馆",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2019年，修复后的白公馆，成为上海沪剧院传习、展示交流的重要场所。大家不仅能欣赏“有板有眼，有腔有调”的沪剧演出，还可以走进沪剧传习馆，透过图文、影像等多种方式，深入了解海派文化和沪剧经典。",
+        "《日出》作为上海沪剧院的经典之作，自1982年首登沪剧舞台便备受赞誉。几代沪剧人的打磨传承，早已让这部作品成为沪剧舞台上西装旗袍戏的代表剧目。"
+      ],
+      "identity_evidence": "2019年，修复后的白公馆，成为上海沪剧院传习、展示交流的重要场所。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-88EFCDB6D1-5b436c4b85",
+    "venue_id": "SHV-88EFCDB6D1",
+    "project_id": "",
+    "title": "Cultural background: 上海沪剧传习馆（白公馆）",
+    "url": "https://www.sohu.com/a/914324411_121106832",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.119173+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "In 2019, the restored White House became an important site for the Shanghai Hu Opera House's training and exhibition exchanges, where visitors could learn about Shanghai culture and Hu Opera classics through texts and images.\nThe page notes that the Hu Opera 'Sunrise' first entered the Hu Opera stage in 1982 and, through generations of performers, became a representative 'Western suit and qipao' Hu Opera play.",
+    "sha256": "90d61445ef8efe8b6b344d231918a9f4c04c319db464cc394d77ac5738726aa8",
+    "source_sha256": "32bc94fbf9283d5ffc1d232bf139bf9808a79a95984f041da465de494ef04de4",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 87,
+      "original_url": "https://www.sohu.com/a/914324411_121106832",
+      "content_url": "https://www.sohu.com/a/914324411_121106832",
+      "original_title": "重磅回归！“梧桐区”这座百年老洋房体验焕新_沪剧_上海_白公馆",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2019年，修复后的白公馆，成为上海沪剧院传习、展示交流的重要场所。大家不仅能欣赏“有板有眼，有腔有调”的沪剧演出，还可以走进沪剧传习馆，透过图文、影像等多种方式，深入了解海派文化和沪剧经典。",
+        "《日出》作为上海沪剧院的经典之作，自1982年首登沪剧舞台便备受赞誉。几代沪剧人的打磨传承，早已让这部作品成为沪剧舞台上西装旗袍戏的代表剧目。"
+      ],
+      "identity_evidence": "2019年，修复后的白公馆，成为上海沪剧院传习、展示交流的重要场所。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "2019年，修复后的白公馆成为上海沪剧院传习、展示交流的重要场所，馆内可通过图文、影像了解海派文化与沪剧经典。",
+      "en": "In 2019, the restored White House became an important site for the Shanghai Hu Opera House's training and exhibition exchanges, where visitors could learn about Shanghai culture and Hu Opera classics through texts and images.",
+      "support": "2019年，修复后的白公馆，成为上海沪剧院传习、展示交流的重要场所。大家不仅能欣赏“有板有眼，有腔有调”的沪剧演出，还可以走进沪剧传习馆，透过图文、影像等多种方式，深入了解海派文化和沪剧经典。"
+    },
+    {
+      "zh": "页面记载，沪剧《日出》自1982年首登沪剧舞台，经几代沪剧人打磨传承，成为沪剧西装旗袍戏的代表剧目。",
+      "en": "The page notes that the Hu Opera 'Sunrise' first entered the Hu Opera stage in 1982 and, through generations of performers, became a representative 'Western suit and qipao' Hu Opera play.",
+      "support": "《日出》作为上海沪剧院的经典之作，自1982年首登沪剧舞台便备受赞誉。几代沪剧人的打磨传承，早已让这部作品成为沪剧舞台上西装旗袍戏的代表剧目。"
+    }
+  ]
+}

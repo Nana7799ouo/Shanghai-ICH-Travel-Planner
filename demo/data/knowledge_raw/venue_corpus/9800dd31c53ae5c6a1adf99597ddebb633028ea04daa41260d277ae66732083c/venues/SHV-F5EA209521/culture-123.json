@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-F5EA209521-09edd2b230",
+    "venue_id": "SHV-F5EA209521",
+    "project_id": "",
+    "title": "上海崇明向化灶文化博物馆：文化背景资料",
+    "url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B4%87%E6%98%8E%E5%90%91%E5%8C%96%E7%81%B6%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86/53589952",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.182056+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页记载，上海崇明向化灶文化博物馆的投用时间为2010年10月15日。\n馆内展示与灶头、餐饮有关的文字和实物资料，关注行将消失的灶文化。",
+    "sha256": "5f6dc6e5cf6463ba6ec6169262cb72fa1ce9a0358b73dd338c11c1e3a4f87011",
+    "source_sha256": "f2470050a8c757759924ce6bee1119a2fdb6b8a786363f56763120003b9d4bb4",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 123,
+      "original_url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B4%87%E6%98%8E%E5%90%91%E5%8C%96%E7%81%B6%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86/53589952",
+      "content_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B4%87%E6%98%8E%E5%90%91%E5%8C%96%E7%81%B6%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86/53589952",
+      "original_title": "上海崇明向化灶文化博物馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "投用时间2010年10月15日",
+        "向大家展示行将消失的各种与灶头、餐饮有关的文字、实物资料"
+      ],
+      "identity_evidence": "上海崇明向化灶文化博物馆位于上海市"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-F5EA209521-09edd2b230",
+    "venue_id": "SHV-F5EA209521",
+    "project_id": "",
+    "title": "Cultural background: 上海崇明向化灶文化博物馆",
+    "url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B4%87%E6%98%8E%E5%90%91%E5%8C%96%E7%81%B6%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86/53589952",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.182056+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The webpage records that Shanghai Chongming Xianghua Stove Culture Museum was put into use on October 15, 2010, as its opening date.\nThe museum displays written and material records related to stoves and dining, focusing on disappearing stove culture.",
+    "sha256": "5f6dc6e5cf6463ba6ec6169262cb72fa1ce9a0358b73dd338c11c1e3a4f87011",
+    "source_sha256": "f2470050a8c757759924ce6bee1119a2fdb6b8a786363f56763120003b9d4bb4",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 123,
+      "original_url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B4%87%E6%98%8E%E5%90%91%E5%8C%96%E7%81%B6%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86/53589952",
+      "content_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B4%87%E6%98%8E%E5%90%91%E5%8C%96%E7%81%B6%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86/53589952",
+      "original_title": "上海崇明向化灶文化博物馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "投用时间2010年10月15日",
+        "向大家展示行将消失的各种与灶头、餐饮有关的文字、实物资料"
+      ],
+      "identity_evidence": "上海崇明向化灶文化博物馆位于上海市"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页记载，上海崇明向化灶文化博物馆的投用时间为2010年10月15日。",
+      "en": "The webpage records that Shanghai Chongming Xianghua Stove Culture Museum was put into use on October 15, 2010, as its opening date.",
+      "support": "投用时间2010年10月15日"
+    },
+    {
+      "zh": "馆内展示与灶头、餐饮有关的文字和实物资料，关注行将消失的灶文化。",
+      "en": "The museum displays written and material records related to stoves and dining, focusing on disappearing stove culture.",
+      "support": "向大家展示行将消失的各种与灶头、餐饮有关的文字、实物资料"
+    }
+  ]
+}

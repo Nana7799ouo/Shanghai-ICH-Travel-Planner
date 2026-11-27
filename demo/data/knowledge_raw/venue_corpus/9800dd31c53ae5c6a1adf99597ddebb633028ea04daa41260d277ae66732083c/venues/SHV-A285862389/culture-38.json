@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-A285862389-d85add7908",
+    "venue_id": "SHV-A285862389",
+    "project_id": "",
+    "title": "新场海派中医文化基地：文化背景资料",
+    "url": "https://www.thepaper.cn/newsDetail_forward_27670821",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.024938+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面记载2024年张氏住宅成为海派中医文博馆，采用实体展馆与元宇宙结合展示中医药发展历史与海派中医历程。\n页面记载参观者在馆内见到一套丁氏膏药完整包装，其展示丁氏内科外治传统，体现海派中医兼容并蓄特色。",
+    "sha256": "665067382d634a9ac633ab5e3179fb293e1288e4360abfcdd29d99b331b8200d",
+    "source_sha256": "1b9e47503ee899dee924c051bddc492e144a85b795e30560f0087865bb91bd2b",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 38,
+      "original_url": "https://www.thepaper.cn/newsDetail_forward_27670821",
+      "content_url": "https://www.thepaper.cn/newsDetail_forward_27670821",
+      "original_title": "【活动报道】探寻海派中医之魂，品味传统文化之韵_澎湃号·政务_澎湃新闻-The Paper",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2024年张氏住宅成为海派中医文博馆，正式对社会免费开放。该馆采用实体展馆与元宇宙结合的多参观平台，全方位、多角度、全景式展现中医药发展历史脉络、海派中医的发展历程",
+        "实践团被一套丁氏膏药的完整包装所吸引。这套膏药不仅展示了丁氏内科在外治方面的传统，更体现了海派中医“海纳百川、兼容并蓄”的特色"
+      ],
+      "identity_evidence": "新场海派中医文化基地位于新场大街283号，是由上海市中医文献馆和新场镇政府共同打造的"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-A285862389-d85add7908",
+    "venue_id": "SHV-A285862389",
+    "project_id": "",
+    "title": "Cultural background: 新场海派中医文化基地",
+    "url": "https://www.thepaper.cn/newsDetail_forward_27670821",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.024938+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that in 2024 the Zhang residence became the Shanghai-style Chinese Medicine Museum, using physical displays and a metaverse platform to present the history of Chinese medicine and Shanghai-style practice.\nThe page records that visitors saw a complete Ding's plaster package, showing the Ding internal-medicine school's external-treatment tradition and the inclusive character of Shanghai-style Chinese medicine.",
+    "sha256": "665067382d634a9ac633ab5e3179fb293e1288e4360abfcdd29d99b331b8200d",
+    "source_sha256": "1b9e47503ee899dee924c051bddc492e144a85b795e30560f0087865bb91bd2b",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 38,
+      "original_url": "https://www.thepaper.cn/newsDetail_forward_27670821",
+      "content_url": "https://www.thepaper.cn/newsDetail_forward_27670821",
+      "original_title": "【活动报道】探寻海派中医之魂，品味传统文化之韵_澎湃号·政务_澎湃新闻-The Paper",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2024年张氏住宅成为海派中医文博馆，正式对社会免费开放。该馆采用实体展馆与元宇宙结合的多参观平台，全方位、多角度、全景式展现中医药发展历史脉络、海派中医的发展历程",
+        "实践团被一套丁氏膏药的完整包装所吸引。这套膏药不仅展示了丁氏内科在外治方面的传统，更体现了海派中医“海纳百川、兼容并蓄”的特色"
+      ],
+      "identity_evidence": "新场海派中医文化基地位于新场大街283号，是由上海市中医文献馆和新场镇政府共同打造的"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面记载2024年张氏住宅成为海派中医文博馆，采用实体展馆与元宇宙结合展示中医药发展历史与海派中医历程。",
+      "en": "The page records that in 2024 the Zhang residence became the Shanghai-style Chinese Medicine Museum, using physical displays and a metaverse platform to present the history of Chinese medicine and Shanghai-style practice.",
+      "support": "2024年张氏住宅成为海派中医文博馆，正式对社会免费开放。该馆采用实体展馆与元宇宙结合的多参观平台，全方位、多角度、全景式展现中医药发展历史脉络、海派中医的发展历程"
+    },
+    {
+      "zh": "页面记载参观者在馆内见到一套丁氏膏药完整包装，其展示丁氏内科外治传统，体现海派中医兼容并蓄特色。",
+      "en": "The page records that visitors saw a complete Ding's plaster package, showing the Ding internal-medicine school's external-treatment tradition and the inclusive character of Shanghai-style Chinese medicine.",
+      "support": "实践团被一套丁氏膏药的完整包装所吸引。这套膏药不仅展示了丁氏内科在外治方面的传统，更体现了海派中医“海纳百川、兼容并蓄”的特色"
+    }
+  ]
+}

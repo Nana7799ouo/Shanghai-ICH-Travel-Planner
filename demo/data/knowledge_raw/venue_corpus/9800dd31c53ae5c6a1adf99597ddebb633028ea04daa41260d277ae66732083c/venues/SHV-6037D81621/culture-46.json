@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-6037D81621-c62ff81b7b",
+    "venue_id": "SHV-6037D81621",
+    "project_id": "",
+    "title": "华山263老字号品牌馆：文化背景资料",
+    "url": "https://sww.sh.gov.cn/swdt/20220930/944de1f66e1c49bc8fa66cd2621ccabd.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.041995+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页报道，华山·263老字号品牌馆于10月1日正式开放，是沪上第一座以全面展示老字号文化为核心的公共文化空间。\n页面记载，该馆汇聚沪上222家老字号，甄选超过100家进行主题式、场景式、互动式、沉浸式展示。",
+    "sha256": "b62f85c6c2ac89a619638415cdfe716c3122796c9d819278efa3f81943c41e10",
+    "source_sha256": "297f4023a36445dcaefa02408a736f04716d2cc23bc3ee009e3651754289465f",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 46,
+      "original_url": "https://sww.sh.gov.cn/swdt/20220930/944de1f66e1c49bc8fa66cd2621ccabd.html",
+      "content_url": "https://sww.sh.gov.cn/swdt/20220930/944de1f66e1c49bc8fa66cd2621ccabd.html",
+      "original_title": "“老字号”“新地标”“华山•263老字号品牌馆”向公众免费开放_商务动态_上海市商务委员会",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "10月1日，华山·263老字号品牌馆正式对外开放。这座新落成的展馆位于上海少有以“胡同”命名的里弄中，是沪上第一座以全面展示老字号文化为核心的公共文化空间。",
+        "汇聚了沪上222家老字号品牌，甄选超过100家优质老字号进行主题式、场景式、互动式、沉浸式的展示，全方位呈现老字号品牌文化。"
+      ],
+      "identity_evidence": "10月1日，华山·263老字号品牌馆正式对外开放。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-6037D81621-c62ff81b7b",
+    "venue_id": "SHV-6037D81621",
+    "project_id": "",
+    "title": "Cultural background: 华山263老字号品牌馆",
+    "url": "https://sww.sh.gov.cn/swdt/20220930/944de1f66e1c49bc8fa66cd2621ccabd.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.041995+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The webpage reported that the Huashan 263 Time-Honored Brand Hall opened on October 1 and is Shanghai's first public cultural space dedicated to comprehensively displaying time-honored brand culture.\nThe page records that the hall brings together 222 time-honored Shanghai brands and selects more than 100 for thematic, scenic, interactive and immersive displays.",
+    "sha256": "b62f85c6c2ac89a619638415cdfe716c3122796c9d819278efa3f81943c41e10",
+    "source_sha256": "297f4023a36445dcaefa02408a736f04716d2cc23bc3ee009e3651754289465f",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 46,
+      "original_url": "https://sww.sh.gov.cn/swdt/20220930/944de1f66e1c49bc8fa66cd2621ccabd.html",
+      "content_url": "https://sww.sh.gov.cn/swdt/20220930/944de1f66e1c49bc8fa66cd2621ccabd.html",
+      "original_title": "“老字号”“新地标”“华山•263老字号品牌馆”向公众免费开放_商务动态_上海市商务委员会",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "10月1日，华山·263老字号品牌馆正式对外开放。这座新落成的展馆位于上海少有以“胡同”命名的里弄中，是沪上第一座以全面展示老字号文化为核心的公共文化空间。",
+        "汇聚了沪上222家老字号品牌，甄选超过100家优质老字号进行主题式、场景式、互动式、沉浸式的展示，全方位呈现老字号品牌文化。"
+      ],
+      "identity_evidence": "10月1日，华山·263老字号品牌馆正式对外开放。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页报道，华山·263老字号品牌馆于10月1日正式开放，是沪上第一座以全面展示老字号文化为核心的公共文化空间。",
+      "en": "The webpage reported that the Huashan 263 Time-Honored Brand Hall opened on October 1 and is Shanghai's first public cultural space dedicated to comprehensively displaying time-honored brand culture.",
+      "support": "10月1日，华山·263老字号品牌馆正式对外开放。这座新落成的展馆位于上海少有以“胡同”命名的里弄中，是沪上第一座以全面展示老字号文化为核心的公共文化空间。"
+    },
+    {
+      "zh": "页面记载，该馆汇聚沪上222家老字号，甄选超过100家进行主题式、场景式、互动式、沉浸式展示。",
+      "en": "The page records that the hall brings together 222 time-honored Shanghai brands and selects more than 100 for thematic, scenic, interactive and immersive displays.",
+      "support": "汇聚了沪上222家老字号品牌，甄选超过100家优质老字号进行主题式、场景式、互动式、沉浸式的展示，全方位呈现老字号品牌文化。"
+    }
+  ]
+}

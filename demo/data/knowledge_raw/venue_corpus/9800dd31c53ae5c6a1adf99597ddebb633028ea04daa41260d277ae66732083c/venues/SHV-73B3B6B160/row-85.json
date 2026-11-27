@@ -1,0 +1,26 @@
+{
+  "row": 85,
+  "name": "北站京昆文化体验馆",
+  "url": "https://www.thepaper.cn/newsDetail_forward_7818900",
+  "link_cell": "https://www.thepaper.cn/newsDetail_forward_7818900",
+  "note": "",
+  "venue_id": "SHV-73B3B6B160",
+  "canonical_name": "北站京昆文化体验馆",
+  "status": "candidate",
+  "final_url": "https://www.thepaper.cn/newsDetail_forward_7818900",
+  "title": "戏曲可以有多潮？带你深入体验沉浸式变装及变妆！_澎湃号·政务_澎湃新闻-The Paper",
+  "source_sha256": "929234ac7130f7b5f38e134adff5e4685133ff346ca7816f7cb0b68f9a7d46ad",
+  "attempted_at": "2026-11-07T14:43:05.131352+00:00",
+  "context": "这一身戏装，这一颦一笑，这一唱一念，皆是千般情致，万缕柔肠，让人欲罢不能！\n北站就有一个很潮的京昆文化体验馆！它更是上海目前最大的社区级戏曲文化传承中心哦！\n开放时间：周一至周五 9:30-16:30\n地址：上海市静安区天目中路383号海文大楼五楼\n将潮流元素融入国粹，使传统变得流行，北站戏曲文化节即将火热来袭！\n赏戏曲，拍美照，听故事，学艺术！\n我看你有戏——换装请就位·戏曲体验周活动，将现场带你深入体验沉浸式变装及变妆。而这一切，都是免费的哦！\n2.你将有机会体验浸入式国潮戏曲活动，一站体验戏曲换装、变妆、唯美场景\n3.本次活动将在“抖in北站”抖音号上全程直播，线下观众也可全程观看哦\n4.本次活动特邀上海京剧院优秀青年演员张娜老师亲临现场，为广大戏曲爱好者介绍专业戏曲服装知识以及戏曲造型知识\n【直播时间】：6月13日下午14:00起\n【观看方式】：打开抖音客户端，扫描下方二维码观看直播\n注：现场不接受空降人员，中奖人员会以电话方式通知！\nPS：当天参与活动者还有机会赢取限量北站戏曲主题精美帆布包一只\n原标题：《戏曲可以有多潮？带你深入体验沉浸式变装及变妆！》",
+  "retry_attempts": [
+    {
+      "status": "read",
+      "url": "https://www.thepaper.cn/newsDetail_forward_7818900",
+      "final_url": "https://www.thepaper.cn/newsDetail_forward_7818900",
+      "title": "戏曲可以有多潮？带你深入体验沉浸式变装及变妆！_澎湃号·政务_澎湃新闻-The Paper",
+      "source_sha256": "929234ac7130f7b5f38e134adff5e4685133ff346ca7816f7cb0b68f9a7d46ad",
+      "attempted_at": "2026-11-07T14:43:05.131352+00:00"
+    }
+  ],
+  "content_url": "https://www.thepaper.cn/newsDetail_forward_7818900"
+}

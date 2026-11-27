@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-0E4D24C309-66b5f4730e",
+    "venue_id": "SHV-0E4D24C309",
+    "project_id": "",
+    "title": "金山二姐米糕工坊：文化背景资料",
+    "url": "https://www.thepaper.cn/newsDetail_forward_29415996",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.139691+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页记载，二姐米糕工坊的新工坊由太平村村委会办公旧址改造而成，闲置房屋被改造成设施完备的米糕工坊。\n网页将二姐米糕称为市级非遗项目，并称此次工坊升级保留传统制作工艺、融入现代创新元素，为该项目注入新活力。",
+    "sha256": "e37352303ef3e81195b35691f0cd11cf9bb73a5638ebf52217d26b4050da809f",
+    "source_sha256": "d71fcfd83836b0fbe19e059c7a9e3141c45f214293219d64b690849b44ad43d2",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 99,
+      "original_url": "https://www.thepaper.cn/newsDetail_forward_29415996",
+      "content_url": "https://www.thepaper.cn/newsDetail_forward_29415996",
+      "original_title": "旧村部变身“网红”米糕工坊，13种口味任你选~_澎湃号·政务_澎湃新闻-The Paper",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "新的米糕工坊是太平村村委会办公旧址。经过精心规划和设计，这座闲置房屋被改造成了一个宽敞明亮、设施完备的米糕工坊。",
+        "此次升级不仅保留了传统制作工艺，还融入了现代创新元素，为这一市级非遗项目注入了新的活力。"
+      ],
+      "identity_evidence": "近日，吕巷镇太平村二姐米糕工坊搬至新址"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-0E4D24C309-66b5f4730e",
+    "venue_id": "SHV-0E4D24C309",
+    "project_id": "",
+    "title": "Cultural background: 金山二姐米糕工坊",
+    "url": "https://www.thepaper.cn/newsDetail_forward_29415996",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.139691+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that the workshop's new premises were converted from the former Taiping Village committee office, turning an idle building into a well-equipped rice cake workshop.\nThe page calls Erjie rice cake a municipal-level intangible cultural heritage project and says the workshop upgrade retained traditional techniques and added modern innovative elements, revitalizing the project.",
+    "sha256": "e37352303ef3e81195b35691f0cd11cf9bb73a5638ebf52217d26b4050da809f",
+    "source_sha256": "d71fcfd83836b0fbe19e059c7a9e3141c45f214293219d64b690849b44ad43d2",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 99,
+      "original_url": "https://www.thepaper.cn/newsDetail_forward_29415996",
+      "content_url": "https://www.thepaper.cn/newsDetail_forward_29415996",
+      "original_title": "旧村部变身“网红”米糕工坊，13种口味任你选~_澎湃号·政务_澎湃新闻-The Paper",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "新的米糕工坊是太平村村委会办公旧址。经过精心规划和设计，这座闲置房屋被改造成了一个宽敞明亮、设施完备的米糕工坊。",
+        "此次升级不仅保留了传统制作工艺，还融入了现代创新元素，为这一市级非遗项目注入了新的活力。"
+      ],
+      "identity_evidence": "近日，吕巷镇太平村二姐米糕工坊搬至新址"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页记载，二姐米糕工坊的新工坊由太平村村委会办公旧址改造而成，闲置房屋被改造成设施完备的米糕工坊。",
+      "en": "The page records that the workshop's new premises were converted from the former Taiping Village committee office, turning an idle building into a well-equipped rice cake workshop.",
+      "support": "新的米糕工坊是太平村村委会办公旧址。经过精心规划和设计，这座闲置房屋被改造成了一个宽敞明亮、设施完备的米糕工坊。"
+    },
+    {
+      "zh": "网页将二姐米糕称为市级非遗项目，并称此次工坊升级保留传统制作工艺、融入现代创新元素，为该项目注入新活力。",
+      "en": "The page calls Erjie rice cake a municipal-level intangible cultural heritage project and says the workshop upgrade retained traditional techniques and added modern innovative elements, revitalizing the project.",
+      "support": "此次升级不仅保留了传统制作工艺，还融入了现代创新元素，为这一市级非遗项目注入了新的活力。"
+    }
+  ]
+}

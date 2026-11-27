@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-F35497D4C3-9f0c3d8324",
+    "venue_id": "SHV-F35497D4C3",
+    "project_id": "",
+    "title": "彩虹里（非遗手作空间）：文化背景资料",
+    "url": "https://www.sohu.com/a/898431298_121286085",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.130682+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页曾报道，2025年5月24日虹口区多伦路市集剧场活动中，虹口区残联展出“彩虹里”故事与云展馆，线上线下讲述残疾人文创发展。\n网页记载，“彩虹里”虹口区残疾人文创空间结合海派、虹口、时尚、非遗、科技五元素，已孵化15款非遗系列和4大款定制礼品。",
+    "sha256": "01cbbb7e8d4180a61c3bf37238b81c37739b2c12cbee674e8b2bf6eca66ca632",
+    "source_sha256": "b4b5028b6d831aa189268885471a8779ef3abbb7f38a8c7117a6caa7c789e443",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 94,
+      "original_url": "https://www.sohu.com/a/898431298_121286085",
+      "content_url": "https://www.sohu.com/a/898431298_121286085",
+      "original_title": "科技赋能非遗传承，虹口“彩虹里”点亮残疾人艺术新生态_义卖_市集_创作",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "5月24日，人生拼图市集剧场活动在虹口区多伦路上举办，其中，由虹口区残联展出的“彩虹里”故事和云展馆吸引了不少市民的关注。",
+        "结合“海派、虹口、时尚、非遗、科技”等5大元素已孵化出15款非遗系列、4大款定制礼品。"
+      ],
+      "identity_evidence": "“彩虹里”虹口区残疾人文创空间"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-F35497D4C3-9f0c3d8324",
+    "venue_id": "SHV-F35497D4C3",
+    "project_id": "",
+    "title": "Cultural background: 彩虹里（非遗手作空间）",
+    "url": "https://www.sohu.com/a/898431298_121286085",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.130682+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page reported that on May 24, 2025, at a market theater event on Duolun Road in Hongkou, the Hongkou Disabled Persons' Federation presented \"Rainbow Lane\" stories and a cloud exhibition hall, telling stories of disabled people's cultural-creative development online and offline.\nThe page records that the Hongkou \"Rainbow Lane\" cultural-creative space for disabled people combined five elements—Shanghai style, Hongkou, fashion, intangible heritage, and technology—and had incubated 15 intangible-heritage series and 4 major custom gift items.",
+    "sha256": "01cbbb7e8d4180a61c3bf37238b81c37739b2c12cbee674e8b2bf6eca66ca632",
+    "source_sha256": "b4b5028b6d831aa189268885471a8779ef3abbb7f38a8c7117a6caa7c789e443",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 94,
+      "original_url": "https://www.sohu.com/a/898431298_121286085",
+      "content_url": "https://www.sohu.com/a/898431298_121286085",
+      "original_title": "科技赋能非遗传承，虹口“彩虹里”点亮残疾人艺术新生态_义卖_市集_创作",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "5月24日，人生拼图市集剧场活动在虹口区多伦路上举办，其中，由虹口区残联展出的“彩虹里”故事和云展馆吸引了不少市民的关注。",
+        "结合“海派、虹口、时尚、非遗、科技”等5大元素已孵化出15款非遗系列、4大款定制礼品。"
+      ],
+      "identity_evidence": "“彩虹里”虹口区残疾人文创空间"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页曾报道，2025年5月24日虹口区多伦路市集剧场活动中，虹口区残联展出“彩虹里”故事与云展馆，线上线下讲述残疾人文创发展。",
+      "en": "The page reported that on May 24, 2025, at a market theater event on Duolun Road in Hongkou, the Hongkou Disabled Persons' Federation presented \"Rainbow Lane\" stories and a cloud exhibition hall, telling stories of disabled people's cultural-creative development online and offline.",
+      "support": "5月24日，人生拼图市集剧场活动在虹口区多伦路上举办，其中，由虹口区残联展出的“彩虹里”故事和云展馆吸引了不少市民的关注。"
+    },
+    {
+      "zh": "网页记载，“彩虹里”虹口区残疾人文创空间结合海派、虹口、时尚、非遗、科技五元素，已孵化15款非遗系列和4大款定制礼品。",
+      "en": "The page records that the Hongkou \"Rainbow Lane\" cultural-creative space for disabled people combined five elements—Shanghai style, Hongkou, fashion, intangible heritage, and technology—and had incubated 15 intangible-heritage series and 4 major custom gift items.",
+      "support": "结合“海派、虹口、时尚、非遗、科技”等5大元素已孵化出15款非遗系列、4大款定制礼品。"
+    }
+  ]
+}

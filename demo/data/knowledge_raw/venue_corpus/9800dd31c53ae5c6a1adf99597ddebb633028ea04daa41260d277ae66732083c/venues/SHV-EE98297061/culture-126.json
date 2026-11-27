@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-EE98297061-adf6e05527",
+    "venue_id": "SHV-EE98297061",
+    "project_id": "",
+    "title": "上海市青浦区商榻小学（阿婆茶非遗传承点）：文化背景资料",
+    "url": "https://m.thepaper.cn/newsDetail_forward_15187772",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.189057+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页记载，商榻小学新建的阿婆茶陈列馆装修完成，以沉浸式方式让师生感受这一非遗魅力。\n陈列馆内陈列着充满农家韵味的土灶头，呈现阿婆们烧水准备阿婆茶的旧时画面。",
+    "sha256": "c26b1ef42eb3b923bef2ad234c815446e505e7f7ce828d1c0b2e22ac09665279",
+    "source_sha256": "0b810455848748f0c2093e6d8511ecf2e8bbfcb440cae8228855d97aca204a70",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 126,
+      "original_url": "https://m.thepaper.cn/newsDetail_forward_15187772",
+      "content_url": "https://m.thepaper.cn/newsDetail_forward_15187772",
+      "original_title": "这个学校的阿婆茶陈列馆里“茶真香”_澎湃号·政务_澎湃新闻-The Paper",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "近日，学校新建的阿婆茶陈列馆装修完成，以沉浸式的方式让师生感受这一非遗的独特魅力。",
+        "走进陈列馆，一座充满农家韵味的土灶头映入眼帘，仿佛让人瞬间“穿越”到20-30年前，阿婆们烧水准备阿婆茶的画面。"
+      ],
+      "identity_evidence": "商榻小学运用“阿婆茶”资源优势，不断挖掘、研究，以实践体验为途径，不断丰富非遗传承内容，并实现了阿婆茶文化进课堂。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-EE98297061-adf6e05527",
+    "venue_id": "SHV-EE98297061",
+    "project_id": "",
+    "title": "Cultural background: 上海市青浦区商榻小学（阿婆茶非遗传承点）",
+    "url": "https://m.thepaper.cn/newsDetail_forward_15187772",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.189057+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page reports that Shangta Primary School’s newly built Grandma Tea exhibition hall was completed and uses immersive displays to present this intangible cultural heritage to teachers and students.\nThe exhibition hall displays a farm-style earthen stove, presenting a past scene of elder women boiling water to prepare Grandma Tea.",
+    "sha256": "c26b1ef42eb3b923bef2ad234c815446e505e7f7ce828d1c0b2e22ac09665279",
+    "source_sha256": "0b810455848748f0c2093e6d8511ecf2e8bbfcb440cae8228855d97aca204a70",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 126,
+      "original_url": "https://m.thepaper.cn/newsDetail_forward_15187772",
+      "content_url": "https://m.thepaper.cn/newsDetail_forward_15187772",
+      "original_title": "这个学校的阿婆茶陈列馆里“茶真香”_澎湃号·政务_澎湃新闻-The Paper",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "近日，学校新建的阿婆茶陈列馆装修完成，以沉浸式的方式让师生感受这一非遗的独特魅力。",
+        "走进陈列馆，一座充满农家韵味的土灶头映入眼帘，仿佛让人瞬间“穿越”到20-30年前，阿婆们烧水准备阿婆茶的画面。"
+      ],
+      "identity_evidence": "商榻小学运用“阿婆茶”资源优势，不断挖掘、研究，以实践体验为途径，不断丰富非遗传承内容，并实现了阿婆茶文化进课堂。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页记载，商榻小学新建的阿婆茶陈列馆装修完成，以沉浸式方式让师生感受这一非遗魅力。",
+      "en": "The page reports that Shangta Primary School’s newly built Grandma Tea exhibition hall was completed and uses immersive displays to present this intangible cultural heritage to teachers and students.",
+      "support": "近日，学校新建的阿婆茶陈列馆装修完成，以沉浸式的方式让师生感受这一非遗的独特魅力。"
+    },
+    {
+      "zh": "陈列馆内陈列着充满农家韵味的土灶头，呈现阿婆们烧水准备阿婆茶的旧时画面。",
+      "en": "The exhibition hall displays a farm-style earthen stove, presenting a past scene of elder women boiling water to prepare Grandma Tea.",
+      "support": "走进陈列馆，一座充满农家韵味的土灶头映入眼帘，仿佛让人瞬间“穿越”到20-30年前，阿婆们烧水准备阿婆茶的画面。"
+    }
+  ]
+}

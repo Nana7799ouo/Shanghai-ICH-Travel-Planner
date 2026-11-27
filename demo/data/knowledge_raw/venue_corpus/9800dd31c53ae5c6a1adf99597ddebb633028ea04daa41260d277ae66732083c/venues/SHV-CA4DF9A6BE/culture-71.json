@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-CA4DF9A6BE-9fd35379c3",
+    "venue_id": "SHV-CA4DF9A6BE",
+    "project_id": "",
+    "title": "静朴坊古琴斫制非遗传承基地：文化背景资料",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260204/2eac53730601418b8cc60ccebdbea64c.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.082621+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页记载，静朴坊于2018年被列为非物质文化遗产保护传习基地，2024年被列入第七批上海市非物质文化遗产代表性项目。\n网页记载静朴坊通过斫琴体验、琴艺交流、古琴展演和非遗讲座等形式，长期开展非遗进社区主题活动。",
+    "sha256": "aeddc16dbc0195b19f5e6a8d0bf4001a05cc2536e1ca4f7da9963793f2d44677",
+    "source_sha256": "f0121b96e784e1535606d5520aa0711f46eb7c90a976d5db1a4b0d8583ca829a",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 71,
+      "original_url": "https://baike.baidu.com/item/%E7%94%B0%E9%9B%A8/62852339",
+      "content_url": "https://www.shanghai.gov.cn/nw17239/20260204/2eac53730601418b8cc60ccebdbea64c.html",
+      "original_title": "收藏！嘉定“偷得浮生半日闲”好去处，每个都能让你慢下来",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2018年，被列为非物质文化遗产保护传习基地，2024年被列入“第七批上海市非物质文化遗产代表性项目”",
+        "通过开设斫琴体验、琴艺交流、古琴展演、非遗讲座、线上直播交流等多种形式"
+      ],
+      "identity_evidence": "踏入位于嘉定江上桥文化园内的静朴坊"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-CA4DF9A6BE-9fd35379c3",
+    "venue_id": "SHV-CA4DF9A6BE",
+    "project_id": "",
+    "title": "Cultural background: 静朴坊古琴斫制非遗传承基地",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260204/2eac53730601418b8cc60ccebdbea64c.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.082621+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that Jingpufang was listed as an intangible cultural heritage preservation and practice base in 2018 and in the seventh batch of Shanghai intangible cultural heritage representative projects in 2024.\nThe page records that Jingpufang has long conducted intangible-heritage community activities through guqin-making experiences, qin exchanges, performances, lectures and other formats.",
+    "sha256": "aeddc16dbc0195b19f5e6a8d0bf4001a05cc2536e1ca4f7da9963793f2d44677",
+    "source_sha256": "f0121b96e784e1535606d5520aa0711f46eb7c90a976d5db1a4b0d8583ca829a",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 71,
+      "original_url": "https://baike.baidu.com/item/%E7%94%B0%E9%9B%A8/62852339",
+      "content_url": "https://www.shanghai.gov.cn/nw17239/20260204/2eac53730601418b8cc60ccebdbea64c.html",
+      "original_title": "收藏！嘉定“偷得浮生半日闲”好去处，每个都能让你慢下来",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2018年，被列为非物质文化遗产保护传习基地，2024年被列入“第七批上海市非物质文化遗产代表性项目”",
+        "通过开设斫琴体验、琴艺交流、古琴展演、非遗讲座、线上直播交流等多种形式"
+      ],
+      "identity_evidence": "踏入位于嘉定江上桥文化园内的静朴坊"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页记载，静朴坊于2018年被列为非物质文化遗产保护传习基地，2024年被列入第七批上海市非物质文化遗产代表性项目。",
+      "en": "The page records that Jingpufang was listed as an intangible cultural heritage preservation and practice base in 2018 and in the seventh batch of Shanghai intangible cultural heritage representative projects in 2024.",
+      "support": "2018年，被列为非物质文化遗产保护传习基地，2024年被列入“第七批上海市非物质文化遗产代表性项目”"
+    },
+    {
+      "zh": "网页记载静朴坊通过斫琴体验、琴艺交流、古琴展演和非遗讲座等形式，长期开展非遗进社区主题活动。",
+      "en": "The page records that Jingpufang has long conducted intangible-heritage community activities through guqin-making experiences, qin exchanges, performances, lectures and other formats.",
+      "support": "通过开设斫琴体验、琴艺交流、古琴展演、非遗讲座、线上直播交流等多种形式"
+    }
+  ]
+}

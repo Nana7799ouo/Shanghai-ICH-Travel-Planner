@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-320FACE189-16459c2606",
+    "venue_id": "SHV-320FACE189",
+    "project_id": "",
+    "title": "印象大理（新场非遗展示体验空间）：文化背景资料",
+    "url": "https://www.sohu.com/a/426599050_733574",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.109164+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页记载，2020年10月17日“印象·大理”浦东新场体验中心在新场古镇正式开馆，用于传播大理文化并促进沪滇交流。\n页面记载该体验中心设有大理旅游文化、大理“非遗”、大理农特产品及沪滇合作成果四个展示体验区。",
+    "sha256": "9445827848fa306346366aac9a964a7a27db556c7b2937be52f1dbaa9783c6fc",
+    "source_sha256": "e5ad10982850bac946169931e8f53acfc188ed3509f2010689b7ce826e64cdca",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 83,
+      "original_url": "https://www.sohu.com/a/426599050_733574",
+      "content_url": "https://www.sohu.com/a/426599050_733574",
+      "original_title": "“印象·大理”浦东体验中心_文化",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2020年10月17日，“印象·大理”浦东新场体验中心在新场古镇正式开馆",
+        "整个体验中心分 大理旅游文化展示体验区、 大理“非遗”展示体验区、 大理农特产品展示体验区和 沪滇合作成果展示区四个主题区"
+      ],
+      "identity_evidence": "“印象·大理”浦东新场体验中心在新场古镇正式开馆"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-320FACE189-16459c2606",
+    "venue_id": "SHV-320FACE189",
+    "project_id": "",
+    "title": "Cultural background: 印象大理（新场非遗展示体验空间）",
+    "url": "https://www.sohu.com/a/426599050_733574",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.109164+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that the \"Impression Dali\" Pudong Xinchang Experience Center opened in Xinchang Ancient Town on October 17, 2020, to promote Dali culture and Shanghai-Yunnan exchange.\nThe page states that the center had four exhibition and experience areas: Dali tourism culture, Dali intangible cultural heritage, Dali agricultural products, and Shanghai-Yunnan cooperation achievements.",
+    "sha256": "9445827848fa306346366aac9a964a7a27db556c7b2937be52f1dbaa9783c6fc",
+    "source_sha256": "e5ad10982850bac946169931e8f53acfc188ed3509f2010689b7ce826e64cdca",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 83,
+      "original_url": "https://www.sohu.com/a/426599050_733574",
+      "content_url": "https://www.sohu.com/a/426599050_733574",
+      "original_title": "“印象·大理”浦东体验中心_文化",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2020年10月17日，“印象·大理”浦东新场体验中心在新场古镇正式开馆",
+        "整个体验中心分 大理旅游文化展示体验区、 大理“非遗”展示体验区、 大理农特产品展示体验区和 沪滇合作成果展示区四个主题区"
+      ],
+      "identity_evidence": "“印象·大理”浦东新场体验中心在新场古镇正式开馆"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页记载，2020年10月17日“印象·大理”浦东新场体验中心在新场古镇正式开馆，用于传播大理文化并促进沪滇交流。",
+      "en": "The page records that the \"Impression Dali\" Pudong Xinchang Experience Center opened in Xinchang Ancient Town on October 17, 2020, to promote Dali culture and Shanghai-Yunnan exchange.",
+      "support": "2020年10月17日，“印象·大理”浦东新场体验中心在新场古镇正式开馆"
+    },
+    {
+      "zh": "页面记载该体验中心设有大理旅游文化、大理“非遗”、大理农特产品及沪滇合作成果四个展示体验区。",
+      "en": "The page states that the center had four exhibition and experience areas: Dali tourism culture, Dali intangible cultural heritage, Dali agricultural products, and Shanghai-Yunnan cooperation achievements.",
+      "support": "整个体验中心分 大理旅游文化展示体验区、 大理“非遗”展示体验区、 大理农特产品展示体验区和 沪滇合作成果展示区四个主题区"
+    }
+  ]
+}

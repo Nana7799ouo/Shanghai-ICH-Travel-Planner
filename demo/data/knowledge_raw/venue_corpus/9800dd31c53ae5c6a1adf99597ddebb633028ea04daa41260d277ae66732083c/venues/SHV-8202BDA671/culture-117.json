@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-8202BDA671-bd88c8c15a",
+    "venue_id": "SHV-8202BDA671",
+    "project_id": "",
+    "title": "上海海派漆器艺术馆（海派漆器非遗工坊）：文化背景资料",
+    "url": "https://touch.shio.gov.cn/jsp/jrsh_detail_en.jsp?id=3639",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.169053+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页介绍上海海派漆器艺术馆由王世军创办，位于闵行区，属于该馆的具体身份信息。\n网页记载漆器工艺：器物上漆前，表面有时会绘画、镶嵌贝壳等材料或雕刻。",
+    "sha256": "3d09b0bce92fed0bf576a01ab89ebe63409c96338ceb0039bfa632fb8b4224fc",
+    "source_sha256": "5d0307b769903f53ead15cbcf6d94052ed895e4757a514e60ddbe6d09527a71a",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 117,
+      "original_url": "https://zhuanlan.zhihu.com/p/396109232",
+      "content_url": "https://touch.shio.gov.cn/jsp/jrsh_detail_en.jsp?id=3639",
+      "original_title": "上海海派漆器艺术馆馆长：为历史创造记忆 | Touch Shanghai",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "WANG Shijun, founder of Shanghai Haipai Lacquerware Museum in Minhang District",
+        "the surface of the object is sometimes painted, inlaid with shell and other materials, or carved"
+      ],
+      "identity_evidence": "WANG Shijun, founder of Shanghai Haipai Lacquerware Museum in Minhang District"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-8202BDA671-bd88c8c15a",
+    "venue_id": "SHV-8202BDA671",
+    "project_id": "",
+    "title": "Cultural background: 上海海派漆器艺术馆（海派漆器非遗工坊）",
+    "url": "https://touch.shio.gov.cn/jsp/jrsh_detail_en.jsp?id=3639",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.169053+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page identifies Wang Shijun as founder of the Shanghai Haipai Lacquerware Museum in Minhang District.\nThe page describes a lacquerware process: before lacquering, an object’s surface may be painted, inlaid with shell or other materials, or carved.",
+    "sha256": "3d09b0bce92fed0bf576a01ab89ebe63409c96338ceb0039bfa632fb8b4224fc",
+    "source_sha256": "5d0307b769903f53ead15cbcf6d94052ed895e4757a514e60ddbe6d09527a71a",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 117,
+      "original_url": "https://zhuanlan.zhihu.com/p/396109232",
+      "content_url": "https://touch.shio.gov.cn/jsp/jrsh_detail_en.jsp?id=3639",
+      "original_title": "上海海派漆器艺术馆馆长：为历史创造记忆 | Touch Shanghai",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "WANG Shijun, founder of Shanghai Haipai Lacquerware Museum in Minhang District",
+        "the surface of the object is sometimes painted, inlaid with shell and other materials, or carved"
+      ],
+      "identity_evidence": "WANG Shijun, founder of Shanghai Haipai Lacquerware Museum in Minhang District"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页介绍上海海派漆器艺术馆由王世军创办，位于闵行区，属于该馆的具体身份信息。",
+      "en": "The page identifies Wang Shijun as founder of the Shanghai Haipai Lacquerware Museum in Minhang District.",
+      "support": "WANG Shijun, founder of Shanghai Haipai Lacquerware Museum in Minhang District"
+    },
+    {
+      "zh": "网页记载漆器工艺：器物上漆前，表面有时会绘画、镶嵌贝壳等材料或雕刻。",
+      "en": "The page describes a lacquerware process: before lacquering, an object’s surface may be painted, inlaid with shell or other materials, or carved.",
+      "support": "the surface of the object is sometimes painted, inlaid with shell and other materials, or carved"
+    }
+  ]
+}

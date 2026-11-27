@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-4ADA4DB7B6-ea2d1c74b5",
+    "venue_id": "SHV-4ADA4DB7B6",
+    "project_id": "",
+    "title": "布布瀛非遗传承基地：文化背景资料",
+    "url": "https://baike.baidu.com/item/%E5%B8%83%E5%B8%83%E7%80%9B%E9%9D%9E%E9%81%97%E7%94%9F%E6%B4%BB%E9%A6%86/68840323",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.015938+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面介绍，布布瀛非遗生活馆是崇明土布文创手工制作体验基地，馆内展示崇明土布、土布服饰与文创产品，以及不同样式的土布和纺织工具。\n网页称，崇明土布染织技艺是市级非物质文化遗产；上世纪初当地土布纺织业达到鼎盛，几乎家家户户从事土布纺织生产。",
+    "sha256": "183e889100afc47b89185b749cc012886846fcdd08b7703d0dcb178c859b1f85",
+    "source_sha256": "dfa9f3a61a276198413f460e5d320f4584dbfc8ff982d148523a29e271cb7796",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 33,
+      "original_url": "https://baike.baidu.com/item/%E5%B8%83%E5%B8%83%E7%80%9B%E9%9D%9E%E9%81%97%E7%94%9F%E6%B4%BB%E9%A6%86/68840323",
+      "content_url": "https://bkso.baidu.com/item/%E5%B8%83%E5%B8%83%E7%80%9B%E9%9D%9E%E9%81%97%E7%94%9F%E6%B4%BB%E9%A6%86/68840323",
+      "original_title": "布布瀛非遗生活馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "馆内展示崇明土布以及用土布制作的服饰和文创产品，并展出各种样式的土布和纺织工具",
+        "上世纪初，崇明的土布纺织业达到鼎盛时期，几乎家家户户都从事土布纺织生产。土布染织技艺是市级非物质文化遗产"
+      ],
+      "identity_evidence": "布布瀛非遗生活馆位于上海市崇明区竖新镇，是崇明土布文创手工制作体验基地。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-4ADA4DB7B6-ea2d1c74b5",
+    "venue_id": "SHV-4ADA4DB7B6",
+    "project_id": "",
+    "title": "Cultural background: 布布瀛非遗传承基地",
+    "url": "https://baike.baidu.com/item/%E5%B8%83%E5%B8%83%E7%80%9B%E9%9D%9E%E9%81%97%E7%94%9F%E6%B4%BB%E9%A6%86/68840323",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.015938+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page introduces Buby Intangible Cultural Heritage Life Hall as a Chongming homespun cloth cultural-creative handmade experience base, displaying homespun cloth, clothing, cultural-creative products, and various cloth patterns and weaving tools.\nThe page states that Chongming homespun cloth dyeing and weaving is a municipal-level intangible cultural heritage; in the early 20th century, local homespun weaving peaked, with nearly every household engaged in production.",
+    "sha256": "183e889100afc47b89185b749cc012886846fcdd08b7703d0dcb178c859b1f85",
+    "source_sha256": "dfa9f3a61a276198413f460e5d320f4584dbfc8ff982d148523a29e271cb7796",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 33,
+      "original_url": "https://baike.baidu.com/item/%E5%B8%83%E5%B8%83%E7%80%9B%E9%9D%9E%E9%81%97%E7%94%9F%E6%B4%BB%E9%A6%86/68840323",
+      "content_url": "https://bkso.baidu.com/item/%E5%B8%83%E5%B8%83%E7%80%9B%E9%9D%9E%E9%81%97%E7%94%9F%E6%B4%BB%E9%A6%86/68840323",
+      "original_title": "布布瀛非遗生活馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "馆内展示崇明土布以及用土布制作的服饰和文创产品，并展出各种样式的土布和纺织工具",
+        "上世纪初，崇明的土布纺织业达到鼎盛时期，几乎家家户户都从事土布纺织生产。土布染织技艺是市级非物质文化遗产"
+      ],
+      "identity_evidence": "布布瀛非遗生活馆位于上海市崇明区竖新镇，是崇明土布文创手工制作体验基地。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面介绍，布布瀛非遗生活馆是崇明土布文创手工制作体验基地，馆内展示崇明土布、土布服饰与文创产品，以及不同样式的土布和纺织工具。",
+      "en": "The page introduces Buby Intangible Cultural Heritage Life Hall as a Chongming homespun cloth cultural-creative handmade experience base, displaying homespun cloth, clothing, cultural-creative products, and various cloth patterns and weaving tools.",
+      "support": "馆内展示崇明土布以及用土布制作的服饰和文创产品，并展出各种样式的土布和纺织工具"
+    },
+    {
+      "zh": "网页称，崇明土布染织技艺是市级非物质文化遗产；上世纪初当地土布纺织业达到鼎盛，几乎家家户户从事土布纺织生产。",
+      "en": "The page states that Chongming homespun cloth dyeing and weaving is a municipal-level intangible cultural heritage; in the early 20th century, local homespun weaving peaked, with nearly every household engaged in production.",
+      "support": "上世纪初，崇明的土布纺织业达到鼎盛时期，几乎家家户户都从事土布纺织生产。土布染织技艺是市级非物质文化遗产"
+    }
+  ]
+}

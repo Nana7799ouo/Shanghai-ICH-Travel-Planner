@@ -1,0 +1,79 @@
+{
+  "document": {
+    "id": "VCORP-SHV-AEAC697BD6-f644f0f81b",
+    "venue_id": "SHV-AEAC697BD6",
+    "project_id": "",
+    "title": "新海镇非遗工坊：文化背景资料",
+    "url": "https://www.163.com/dy/article/I3EA52SR0514TCHI.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.137693+00:00",
+    "kind": "venue_culture",
+    "scope": "general_project_background",
+    "text": "关联技艺一般文化背景，不证明该场馆历史或现有服务。\n网页报道，开班六期以来，非遗盘扣第三代传承人袁爱华在微课堂带领学员从生活中寻找灵感，制作盘扣手链、挂坠、戒指和盘扣画等创新作品。\n课堂中记录学员练习起针、卷花瓣、十字形捆绑、固定珠子、打蛇结、盘扎等盘扣工序。",
+    "sha256": "ce0fcefaa415757aa06aa01dc6393fa38870e2a8ee9840a70b4a6c31d2879493",
+    "source_sha256": "cfe607eb956aaa19c85fb569d768f56c527b94f0835911f558396872a2a1e073",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "source_table_recorded",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 98,
+      "original_url": "https://www.163.com/dy/article/I3EA52SR0514TCHI.html",
+      "content_url": "https://www.163.com/dy/article/I3EA52SR0514TCHI.html",
+      "original_title": "新海镇非遗盘扣教学微课堂，有趣！_网易订阅",
+      "summary_scope": "general_project_background",
+      "source_witnesses": [
+        "开班六期以来，非遗盘扣第三代传承人袁爱华老师带领大家从现实生活中寻找灵感，让万物皆可“盘”，手把手教学制作“盘扣手链”“盘扣挂坠”“盘扣戒指”“盘扣画”等创新作品。",
+        "课堂上，起针、卷花瓣、十字形捆绑、固定珠子、打蛇结、盘扎……每一步工序小伙伴们都格外认真。"
+      ],
+      "identity_evidence": "新海镇非遗盘扣教学微课堂"
+    },
+    "related_venue_id": "SHV-AEAC697BD6"
+  },
+  "english": {
+    "id": "VCORP-SHV-AEAC697BD6-f644f0f81b",
+    "venue_id": "SHV-AEAC697BD6",
+    "project_id": "",
+    "title": "Cultural background: 新海镇非遗工坊",
+    "url": "https://www.163.com/dy/article/I3EA52SR0514TCHI.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.137693+00:00",
+    "kind": "venue_culture",
+    "scope": "general_project_background",
+    "text": "Related craft background; not evidence of this venue history or current services.\nThe page reported that after six class sessions, third-generation pan-kou inheritor Yuan Aihua led participants to draw inspiration from daily life and make innovative pan-kou bracelets, pendants, rings, and paintings.\nThe page described participants practicing pan-kou steps including starting stitches, rolling petals, cross-shaped binding, fixing beads, tying snake knots, and coiling.",
+    "sha256": "ce0fcefaa415757aa06aa01dc6393fa38870e2a8ee9840a70b4a6c31d2879493",
+    "source_sha256": "cfe607eb956aaa19c85fb569d768f56c527b94f0835911f558396872a2a1e073",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "source_table_recorded",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 98,
+      "original_url": "https://www.163.com/dy/article/I3EA52SR0514TCHI.html",
+      "content_url": "https://www.163.com/dy/article/I3EA52SR0514TCHI.html",
+      "original_title": "新海镇非遗盘扣教学微课堂，有趣！_网易订阅",
+      "summary_scope": "general_project_background",
+      "source_witnesses": [
+        "开班六期以来，非遗盘扣第三代传承人袁爱华老师带领大家从现实生活中寻找灵感，让万物皆可“盘”，手把手教学制作“盘扣手链”“盘扣挂坠”“盘扣戒指”“盘扣画”等创新作品。",
+        "课堂上，起针、卷花瓣、十字形捆绑、固定珠子、打蛇结、盘扎……每一步工序小伙伴们都格外认真。"
+      ],
+      "identity_evidence": "新海镇非遗盘扣教学微课堂"
+    },
+    "related_venue_id": "SHV-AEAC697BD6",
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页报道，开班六期以来，非遗盘扣第三代传承人袁爱华在微课堂带领学员从生活中寻找灵感，制作盘扣手链、挂坠、戒指和盘扣画等创新作品。",
+      "en": "The page reported that after six class sessions, third-generation pan-kou inheritor Yuan Aihua led participants to draw inspiration from daily life and make innovative pan-kou bracelets, pendants, rings, and paintings.",
+      "support": "开班六期以来，非遗盘扣第三代传承人袁爱华老师带领大家从现实生活中寻找灵感，让万物皆可“盘”，手把手教学制作“盘扣手链”“盘扣挂坠”“盘扣戒指”“盘扣画”等创新作品。"
+    },
+    {
+      "zh": "课堂中记录学员练习起针、卷花瓣、十字形捆绑、固定珠子、打蛇结、盘扎等盘扣工序。",
+      "en": "The page described participants practicing pan-kou steps including starting stitches, rolling petals, cross-shaped binding, fixing beads, tying snake knots, and coiling.",
+      "support": "课堂上，起针、卷花瓣、十字形捆绑、固定珠子、打蛇结、盘扎……每一步工序小伙伴们都格外认真。"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-193419E40C-25c2ea86e7",
+    "venue_id": "SHV-193419E40C",
+    "project_id": "",
+    "title": "川沙戏曲艺术展示中心：文化背景资料",
+    "url": "https://www.sohu.com/a/877925850_101437",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.956393+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面介绍，川沙戏曲艺术展示中心于2018年开门，所在老建筑曾为清朝“陈养和堂”创始人陈彩勤宅院，展示沪剧在上海及川沙的发展历史。\n页面记载，展示中心由沪剧展示中心、越剧艺术展示馆、仿古戏台和听戏区等构成。",
+    "sha256": "49be855017f99846da944ec0808ecc6191ce0195f0d9bb5414c78d0ca566695d",
+    "source_sha256": "5c35c12717554ae6351a71172d8d4c73457a1b65ad1239846f409fb93c5f4d5e",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 2,
+      "original_url": "https://www.sohu.com/a/877925850_101437",
+      "content_url": "https://www.sohu.com/a/877925850_101437",
+      "original_title": "川沙戏曲艺术展示中心：沪剧传承与空间艺术的交融华章_文化_建筑_上海",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "于2018年开门迎客的川沙戏曲艺术展示中心，从各角度全面展示沪剧在川沙、在上海的发展及历史。展馆所在的老建筑曾经是始创于清朝的“陈养和堂”创始人陈彩勤的宅院。",
+        "展示中心由沪剧展示中心、越剧艺术展示馆、仿古戏台、听戏区等构成。"
+      ],
+      "identity_evidence": "于2018年开门迎客的川沙戏曲艺术展示中心，从各角度全面展示沪剧在川沙、在上海的发展及历史。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-193419E40C-25c2ea86e7",
+    "venue_id": "SHV-193419E40C",
+    "project_id": "",
+    "title": "Cultural background: 川沙戏曲艺术展示中心",
+    "url": "https://www.sohu.com/a/877925850_101437",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.956393+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page states that the center opened in 2018 in an old residence of Chen Caiqin, founder of Qing-era Chen Yanghe Tang, and presents Hu Opera’s development in Chuansha and Shanghai.\nThe page records that the center comprises a Hu Opera exhibition hall, a Yue Opera art gallery, an antique-style stage, and listening areas.",
+    "sha256": "49be855017f99846da944ec0808ecc6191ce0195f0d9bb5414c78d0ca566695d",
+    "source_sha256": "5c35c12717554ae6351a71172d8d4c73457a1b65ad1239846f409fb93c5f4d5e",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 2,
+      "original_url": "https://www.sohu.com/a/877925850_101437",
+      "content_url": "https://www.sohu.com/a/877925850_101437",
+      "original_title": "川沙戏曲艺术展示中心：沪剧传承与空间艺术的交融华章_文化_建筑_上海",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "于2018年开门迎客的川沙戏曲艺术展示中心，从各角度全面展示沪剧在川沙、在上海的发展及历史。展馆所在的老建筑曾经是始创于清朝的“陈养和堂”创始人陈彩勤的宅院。",
+        "展示中心由沪剧展示中心、越剧艺术展示馆、仿古戏台、听戏区等构成。"
+      ],
+      "identity_evidence": "于2018年开门迎客的川沙戏曲艺术展示中心，从各角度全面展示沪剧在川沙、在上海的发展及历史。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面介绍，川沙戏曲艺术展示中心于2018年开门，所在老建筑曾为清朝“陈养和堂”创始人陈彩勤宅院，展示沪剧在上海及川沙的发展历史。",
+      "en": "The page states that the center opened in 2018 in an old residence of Chen Caiqin, founder of Qing-era Chen Yanghe Tang, and presents Hu Opera’s development in Chuansha and Shanghai.",
+      "support": "于2018年开门迎客的川沙戏曲艺术展示中心，从各角度全面展示沪剧在川沙、在上海的发展及历史。展馆所在的老建筑曾经是始创于清朝的“陈养和堂”创始人陈彩勤的宅院。"
+    },
+    {
+      "zh": "页面记载，展示中心由沪剧展示中心、越剧艺术展示馆、仿古戏台和听戏区等构成。",
+      "en": "The page records that the center comprises a Hu Opera exhibition hall, a Yue Opera art gallery, an antique-style stage, and listening areas.",
+      "support": "展示中心由沪剧展示中心、越剧艺术展示馆、仿古戏台、听戏区等构成。"
+    }
+  ]
+}

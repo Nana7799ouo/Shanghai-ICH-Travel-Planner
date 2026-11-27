@@ -1,0 +1,26 @@
+{
+  "row": 4,
+  "name": "浦东非遗体验馆",
+  "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+  "link_cell": "https://zhuanlan.zhihu.com/p/648952209",
+  "note": "",
+  "venue_id": "SHV-89A0F32DF1",
+  "canonical_name": "浦东非遗体验馆",
+  "status": "candidate",
+  "error_type": "HTTPError",
+  "attempted_at": "2026-11-07T14:51:11.089102+00:00",
+  "context": "活动内容：在棉花种植区体验棉花种植的翻土、除草、播种、灌溉、施肥等工序，了解棉花种植的历史及文化。\n场馆内融合了浦东新区84项非遗项目，包括国家级非遗项目8项，市级非遗项目38项，区级非遗项目38项。利用互动装置、微缩场景、全息投影等声、光、电一体设备为游客提供沉浸式非遗体验。\n开放时间：周二至周日9:30——16:30（16：00停止入场）\n“多彩非遗 人民共享”——浦东非遗体验馆社会大美育活动\n参与方式：关注“浦东文化”公众号推文预约",
+  "alternative_attempt": {
+    "status": "read",
+    "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+    "final_url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+    "title": "8月，“上海非遗展馆学子行”活动精彩不断_文博资讯_上海市文化和旅游局",
+    "source_sha256": "963bb6709bb3234e9033510196eb9bf251e429b672a1dce66ac500b014d4f76c",
+    "attempted_at": "2026-11-07T14:51:11.089102+00:00"
+  },
+  "original_url": "https://zhuanlan.zhihu.com/p/648952209",
+  "final_url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+  "title": "8月，“上海非遗展馆学子行”活动精彩不断_文博资讯_上海市文化和旅游局",
+  "source_sha256": "963bb6709bb3234e9033510196eb9bf251e429b672a1dce66ac500b014d4f76c",
+  "alternative_reason": "Original page inaccessible; substitute reviewed public cultural source"
+}

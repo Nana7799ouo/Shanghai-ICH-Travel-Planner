@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-5B0EBC476F-8d1cb0e11c",
+    "venue_id": "SHV-5B0EBC476F",
+    "project_id": "",
+    "title": "上海陶瓷科技艺术馆：文化背景资料",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34307043",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.186055+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "上海陶瓷科技艺术馆自2010年成立，依托景德镇陶瓷大学、中国硅酸盐学会陶瓷分会等专业技术资源。\n该馆以展示和传播以景德镇瓷器为代表的中国陶瓷文化，尤其是陶瓷非遗制作技艺为核心主题。",
+    "sha256": "97eaef56c8b274ec0a6cfa3b073959ef329a216d34b2d6b91cc06dc4ef2756da",
+    "source_sha256": "120fd911c014696b84fd51966b539b18d5bd292076ecb3f1224493c750034637",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 125,
+      "original_url": "https://www.thepaper.cn/newsDetail_forward_34307043",
+      "content_url": "https://www.thepaper.cn/newsDetail_forward_34307043",
+      "original_title": "不用去景德镇！在宝山这个艺术馆，邂逅陶瓷非遗之美_澎湃号·政务_澎湃新闻-The Paper",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "该馆自2010年正式成立以来，在宝山区文化和旅游局的指导下，依托景德镇陶瓷大学、中国硅酸盐学会陶瓷分会等专业技术资源",
+        "在展示、传播以景德镇瓷器为代表的中国陶瓷文化，尤其是陶瓷非遗制作技艺方面"
+      ],
+      "identity_evidence": "在上海，也有一座以景德镇陶瓷文化和非遗制作技艺为核心主题的文博场馆——位于宝山区淞发路淞南公园内的上海陶瓷科技艺术馆。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-5B0EBC476F-8d1cb0e11c",
+    "venue_id": "SHV-5B0EBC476F",
+    "project_id": "",
+    "title": "Cultural background: 上海陶瓷科技艺术馆",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34307043",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.186055+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "Shanghai Ceramic Science and Art Museum was established in 2010, drawing on technical resources from Jingdezhen Ceramic University and the Ceramic Society of the Chinese Silicate Society.\nThe museum focuses on displaying and promoting Chinese ceramic culture represented by Jingdezhen porcelain, especially the intangible cultural heritage techniques of ceramic making.",
+    "sha256": "97eaef56c8b274ec0a6cfa3b073959ef329a216d34b2d6b91cc06dc4ef2756da",
+    "source_sha256": "120fd911c014696b84fd51966b539b18d5bd292076ecb3f1224493c750034637",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 125,
+      "original_url": "https://www.thepaper.cn/newsDetail_forward_34307043",
+      "content_url": "https://www.thepaper.cn/newsDetail_forward_34307043",
+      "original_title": "不用去景德镇！在宝山这个艺术馆，邂逅陶瓷非遗之美_澎湃号·政务_澎湃新闻-The Paper",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "该馆自2010年正式成立以来，在宝山区文化和旅游局的指导下，依托景德镇陶瓷大学、中国硅酸盐学会陶瓷分会等专业技术资源",
+        "在展示、传播以景德镇瓷器为代表的中国陶瓷文化，尤其是陶瓷非遗制作技艺方面"
+      ],
+      "identity_evidence": "在上海，也有一座以景德镇陶瓷文化和非遗制作技艺为核心主题的文博场馆——位于宝山区淞发路淞南公园内的上海陶瓷科技艺术馆。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "上海陶瓷科技艺术馆自2010年成立，依托景德镇陶瓷大学、中国硅酸盐学会陶瓷分会等专业技术资源。",
+      "en": "Shanghai Ceramic Science and Art Museum was established in 2010, drawing on technical resources from Jingdezhen Ceramic University and the Ceramic Society of the Chinese Silicate Society.",
+      "support": "该馆自2010年正式成立以来，在宝山区文化和旅游局的指导下，依托景德镇陶瓷大学、中国硅酸盐学会陶瓷分会等专业技术资源"
+    },
+    {
+      "zh": "该馆以展示和传播以景德镇瓷器为代表的中国陶瓷文化，尤其是陶瓷非遗制作技艺为核心主题。",
+      "en": "The museum focuses on displaying and promoting Chinese ceramic culture represented by Jingdezhen porcelain, especially the intangible cultural heritage techniques of ceramic making.",
+      "support": "在展示、传播以景德镇瓷器为代表的中国陶瓷文化，尤其是陶瓷非遗制作技艺方面"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-0AB4CA4AAA-fbc96a8fb0",
+    "venue_id": "SHV-0AB4CA4AAA",
+    "project_id": "",
+    "title": "新泾镇社区文化事务中心（非遗在社区示范点）：文化背景资料",
+    "url": "https://www.shcn.gov.cn/col7343/20251230/1303583.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.128174+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页曾报道该中心开展非遗刻版印刷亲子年画体验，参与者在专业指导下从设计到刷印，协作感受传统技艺。\n网页曾报道该中心举办秘境果洛社区行暨雪山大地摄影季作品上海巡展，展品涵盖果洛自然风光、生态、人文、野生动物与民俗。",
+    "sha256": "771347c01b262af258b93b4f3e0945119fe4bb963a23bc95bb7c4e637224226b",
+    "source_sha256": "06c8fa3b452aa775639e57290b3497e0fbb1f85e9f65cee8d908eec56429fa03",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 93,
+      "original_url": "https://www.shcn.gov.cn/col7343/20251230/1303583.html",
+      "content_url": "https://www.shcn.gov.cn/col7343/20251230/1303583.html",
+      "original_title": "上海市长宁区人民政府-社区-非遗体验+文化展览，新泾镇迎春活动上线",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "体验非遗刻版印刷，亲子共制专属年画。在专业指导下，从设计到刷印，全家协作感受传统技艺魅力",
+        "秘境果洛社区行暨雪山大地摄影季作品上海巡展\n展品全方位覆盖果洛的自然风光、生态文明、人文景观、野生动物与民俗风情"
+      ],
+      "identity_evidence": "活动地点：新泾镇社区文化事务中心（哈密路1358号618室）"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-0AB4CA4AAA-fbc96a8fb0",
+    "venue_id": "SHV-0AB4CA4AAA",
+    "project_id": "",
+    "title": "Cultural background: 新泾镇社区文化事务中心（非遗在社区示范点）",
+    "url": "https://www.shcn.gov.cn/col7343/20251230/1303583.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.128174+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page reported that the center held a parent-child New Year picture experience in intangible cultural heritage woodblock printing, where participants designed and printed under professional guidance and experienced the craft together.\nThe page reported that the center hosted a Shanghai touring exhibition of Golog photography, with works covering Golog's landscapes, ecology, culture, wildlife, and folk customs.",
+    "sha256": "771347c01b262af258b93b4f3e0945119fe4bb963a23bc95bb7c4e637224226b",
+    "source_sha256": "06c8fa3b452aa775639e57290b3497e0fbb1f85e9f65cee8d908eec56429fa03",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 93,
+      "original_url": "https://www.shcn.gov.cn/col7343/20251230/1303583.html",
+      "content_url": "https://www.shcn.gov.cn/col7343/20251230/1303583.html",
+      "original_title": "上海市长宁区人民政府-社区-非遗体验+文化展览，新泾镇迎春活动上线",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "体验非遗刻版印刷，亲子共制专属年画。在专业指导下，从设计到刷印，全家协作感受传统技艺魅力",
+        "秘境果洛社区行暨雪山大地摄影季作品上海巡展\n展品全方位覆盖果洛的自然风光、生态文明、人文景观、野生动物与民俗风情"
+      ],
+      "identity_evidence": "活动地点：新泾镇社区文化事务中心（哈密路1358号618室）"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页曾报道该中心开展非遗刻版印刷亲子年画体验，参与者在专业指导下从设计到刷印，协作感受传统技艺。",
+      "en": "The page reported that the center held a parent-child New Year picture experience in intangible cultural heritage woodblock printing, where participants designed and printed under professional guidance and experienced the craft together.",
+      "support": "体验非遗刻版印刷，亲子共制专属年画。在专业指导下，从设计到刷印，全家协作感受传统技艺魅力"
+    },
+    {
+      "zh": "网页曾报道该中心举办秘境果洛社区行暨雪山大地摄影季作品上海巡展，展品涵盖果洛自然风光、生态、人文、野生动物与民俗。",
+      "en": "The page reported that the center hosted a Shanghai touring exhibition of Golog photography, with works covering Golog's landscapes, ecology, culture, wildlife, and folk customs.",
+      "support": "秘境果洛社区行暨雪山大地摄影季作品上海巡展\n展品全方位覆盖果洛的自然风光、生态文明、人文景观、野生动物与民俗风情"
+    }
+  ]
+}

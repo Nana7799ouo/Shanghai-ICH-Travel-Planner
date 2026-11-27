@@ -1,0 +1,25 @@
+{
+  "row": 88,
+  "name": "香花桥街道朝阳村（非遗传承点）",
+  "url": "https://www.tengchong.gov.cn/info/1015/5679053.htm",
+  "link_cell": "https://www.tengchong.gov.cn/info/1015/5679053.htm",
+  "note": "",
+  "venue_id": "SHV-D58F4FB263",
+  "canonical_name": "香花桥街道朝阳村（非遗传承点）",
+  "status": "no_named_context",
+  "final_url": "https://www.tengchong.gov.cn/info/1015/5679053.htm",
+  "title": "朝阳村｜非遗传承•纸魂新生-腾冲市人民政府网",
+  "source_sha256": "ef8066e5876d3105b19bd88c1d40f2c01adc0d4133329842a31bdba5a4c5a98d",
+  "attempted_at": "2026-11-07T14:40:03.050206+00:00",
+  "context": "",
+  "retry_attempts": [
+    {
+      "status": "read",
+      "url": "https://www.tengchong.gov.cn/info/1015/5679053.htm",
+      "final_url": "https://www.tengchong.gov.cn/info/1015/5679053.htm",
+      "title": "朝阳村｜非遗传承•纸魂新生-腾冲市人民政府网",
+      "source_sha256": "ef8066e5876d3105b19bd88c1d40f2c01adc0d4133329842a31bdba5a4c5a98d",
+      "attempted_at": "2026-11-07T14:43:05.131352+00:00"
+    }
+  ]
+}

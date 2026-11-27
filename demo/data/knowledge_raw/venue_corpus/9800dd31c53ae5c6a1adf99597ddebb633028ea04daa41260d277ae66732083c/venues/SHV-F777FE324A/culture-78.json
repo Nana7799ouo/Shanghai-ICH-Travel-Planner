@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-F777FE324A-3207b11513",
+    "venue_id": "SHV-F777FE324A",
+    "project_id": "",
+    "title": "上海港码头号子非遗展示区（秦皇岛路码头）：文化背景资料",
+    "url": "https://m.thepaper.cn/baijiahao_16872201",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.099641+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "上海港码头号子是黄浦江畔码头工人在集体劳动中喊唱的劳动歌谣，通常一人领唱、众人应和，节奏与劳动相合，用以统一步伐、协调动作。\n网页报道，杨浦滨江码头的相关展陈通过还原场景并让观众聆听码头号子原音，营造身临其境的感受。",
+    "sha256": "ec08cf33693fe3a11eac88b411136a92d2cf0a29557158d3654a1726b4987614",
+    "source_sha256": "d83ab987f091721bc36072786250ca0f6f2600230cd967dad3abf23d336a480a",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 78,
+      "original_url": "https://m.thepaper.cn/baijiahao_16872201",
+      "content_url": "https://m.thepaper.cn/baijiahao_16872201",
+      "original_title": "从上海港码头号子出发，开启非遗之旅！",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "一般由一人领唱，众人应和，它的节奏与劳动节奏相契合，号子指挥大家统一步伐、协调动作。",
+        "展陈通过还原相关场景和聆听近10首“码头号子”原音，让市民游客有“身临其境”的感觉。"
+      ],
+      "identity_evidence": "在杨浦滨江码头上聆听国家级非遗项目码头号子，展陈通过还原相关场景和聆听近10首“码头号子”原音，让市民游客有“身临其境”的感觉。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-F777FE324A-3207b11513",
+    "venue_id": "SHV-F777FE324A",
+    "project_id": "",
+    "title": "Cultural background: 上海港码头号子非遗展示区（秦皇岛路码头）",
+    "url": "https://m.thepaper.cn/baijiahao_16872201",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.099641+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "Shanghai Port dockworkers’ work songs were sung by dockworkers along the Huangpu River during collective labor. Usually one person led and others responded; the rhythm matched the work and helped coordinate steps and movements.\nThe page reports that a display at the Yangpu Riverside dock reconstructs scenes and lets visitors hear original dockworker work songs, creating an immersive experience.",
+    "sha256": "ec08cf33693fe3a11eac88b411136a92d2cf0a29557158d3654a1726b4987614",
+    "source_sha256": "d83ab987f091721bc36072786250ca0f6f2600230cd967dad3abf23d336a480a",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 78,
+      "original_url": "https://m.thepaper.cn/baijiahao_16872201",
+      "content_url": "https://m.thepaper.cn/baijiahao_16872201",
+      "original_title": "从上海港码头号子出发，开启非遗之旅！",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "一般由一人领唱，众人应和，它的节奏与劳动节奏相契合，号子指挥大家统一步伐、协调动作。",
+        "展陈通过还原相关场景和聆听近10首“码头号子”原音，让市民游客有“身临其境”的感觉。"
+      ],
+      "identity_evidence": "在杨浦滨江码头上聆听国家级非遗项目码头号子，展陈通过还原相关场景和聆听近10首“码头号子”原音，让市民游客有“身临其境”的感觉。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "上海港码头号子是黄浦江畔码头工人在集体劳动中喊唱的劳动歌谣，通常一人领唱、众人应和，节奏与劳动相合，用以统一步伐、协调动作。",
+      "en": "Shanghai Port dockworkers’ work songs were sung by dockworkers along the Huangpu River during collective labor. Usually one person led and others responded; the rhythm matched the work and helped coordinate steps and movements.",
+      "support": "一般由一人领唱，众人应和，它的节奏与劳动节奏相契合，号子指挥大家统一步伐、协调动作。"
+    },
+    {
+      "zh": "网页报道，杨浦滨江码头的相关展陈通过还原场景并让观众聆听码头号子原音，营造身临其境的感受。",
+      "en": "The page reports that a display at the Yangpu Riverside dock reconstructs scenes and lets visitors hear original dockworker work songs, creating an immersive experience.",
+      "support": "展陈通过还原相关场景和聆听近10首“码头号子”原音，让市民游客有“身临其境”的感觉。"
+    }
+  ]
+}

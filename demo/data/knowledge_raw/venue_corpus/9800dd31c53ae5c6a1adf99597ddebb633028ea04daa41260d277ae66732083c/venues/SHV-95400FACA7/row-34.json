@@ -1,0 +1,26 @@
+{
+  "row": 34,
+  "name": "普陀区非物质文化遗产馆",
+  "url": "https://www.sohu.com/a/785487905_121124401",
+  "link_cell": "https://www.sohu.com/a/785487905_121124401",
+  "note": "",
+  "venue_id": "SHV-95400FACA7",
+  "canonical_name": "普陀区非物质文化遗产馆",
+  "status": "candidate",
+  "final_url": "https://www.sohu.com/a/785487905_121124401",
+  "title": "普陀区非遗馆正式对外开放！岛城再添“文化打卡地”！_传统_技艺_制造",
+  "source_sha256": "978db6f8a42a3bf6c201e79a00e41dca4aa3328f476ea6f380506e13a9945064",
+  "attempted_at": "2026-11-07T14:43:05.131352+00:00",
+  "context": "普陀区非物质文化遗产馆正式对外开放！",
+  "content_url": "https://www.sohu.com/a/785487905_121124401",
+  "retry_attempts": [
+    {
+      "status": "read",
+      "url": "https://www.sohu.com/a/785487905_121124401",
+      "final_url": "https://www.sohu.com/a/785487905_121124401",
+      "title": "普陀区非遗馆正式对外开放！岛城再添“文化打卡地”！_传统_技艺_制造",
+      "source_sha256": "978db6f8a42a3bf6c201e79a00e41dca4aa3328f476ea6f380506e13a9945064",
+      "attempted_at": "2026-11-07T14:43:05.131352+00:00"
+    }
+  ]
+}

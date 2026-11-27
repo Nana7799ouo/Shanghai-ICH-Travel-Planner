@@ -1,0 +1,12 @@
+# Direct Python dependencies used by demo backend and AI modules.
+# Versions verified in D:\Anaconda\envs\agent_projects (Python 3.12.15).
+fastapi==0.115.13
+uvicorn==0.34.0
+SQLAlchemy==2.0.41
+httpx==0.28.1
+pydantic==2.14.1
+langchain-core==1.6.3
+chromadb==1.5.9
+langgraph==1.2.11
+
+tzdata==2026.2

@@ -1,0 +1,11 @@
+{
+  "documents": 666,
+  "non_registry_documents_preserved": 343,
+  "registry_documents": 323,
+  "registry_source_rows_covered_once": 429,
+  "unique_translated_strings": 1943,
+  "remaining_chinese_display_strings": 0,
+  "remaining_placeholders": 0,
+  "source_hash_unchanged": true,
+  "semantic_review": "sample only; not official translation certification"
+}

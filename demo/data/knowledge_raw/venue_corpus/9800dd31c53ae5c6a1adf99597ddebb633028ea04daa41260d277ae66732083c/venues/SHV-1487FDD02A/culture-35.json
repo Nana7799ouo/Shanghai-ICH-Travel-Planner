@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-1487FDD02A-c20ef41ba3",
+    "venue_id": "SHV-1487FDD02A",
+    "project_id": "",
+    "title": "三林非遗体验馆：文化背景资料",
+    "url": "https://www.sohu.com/a/684089355_121286085",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.017938+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面记载三林非遗馆是上海街镇最大的非遗体验馆，馆内布局交流创作、文创展销、非遗手工坊等六大空间。\n网页曾报道有小学生与家长参加该馆刺绣体验活动，在手工坊穿针引线做女红。",
+    "sha256": "a64f8cee42926d0d26ba1590f51b74fd4e077f9237b14fcb6d7332afb59b5ab4",
+    "source_sha256": "14e8e0496535c25acec90f0acc567408918b29cc8c603f523d292519df161489",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 35,
+      "original_url": "https://www.sohu.com/a/684089355_121286085",
+      "content_url": "https://www.sohu.com/a/684089355_121286085",
+      "original_title": "上海最大的镇级非遗馆打算干这件事……_三林_活动_筠溪",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "是上海街镇最大的非遗体验馆。在非遗馆布局了6大空间，分别是时叙（交流创作空间）、时创（非遗文创展销空间）、时光（古典摄影坊）、时来（特色饮品）、时间（非遗手工坊）、时空（秀场）",
+        "和妈妈一起来参加刺绣体验活动，正在手工坊素手纤纤、穿针引线做女红"
+      ],
+      "identity_evidence": "三林非遗馆位于西营南路555号，总面积约1838平方米，是三林镇非物质文化遗产保护传承、再创作、再开发的文创产业基地"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-1487FDD02A-c20ef41ba3",
+    "venue_id": "SHV-1487FDD02A",
+    "project_id": "",
+    "title": "Cultural background: 三林非遗体验馆",
+    "url": "https://www.sohu.com/a/684089355_121286085",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.017938+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that the Sanlin Intangible Cultural Heritage Hall is Shanghai's largest town-level heritage experience hall, with six spaces including exchange and creation, cultural-creative sales, and heritage craft workshops.\nThe webpage once reported that a primary-school student and her mother joined an embroidery experience at the venue, doing needlework in the craft workshop.",
+    "sha256": "a64f8cee42926d0d26ba1590f51b74fd4e077f9237b14fcb6d7332afb59b5ab4",
+    "source_sha256": "14e8e0496535c25acec90f0acc567408918b29cc8c603f523d292519df161489",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 35,
+      "original_url": "https://www.sohu.com/a/684089355_121286085",
+      "content_url": "https://www.sohu.com/a/684089355_121286085",
+      "original_title": "上海最大的镇级非遗馆打算干这件事……_三林_活动_筠溪",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "是上海街镇最大的非遗体验馆。在非遗馆布局了6大空间，分别是时叙（交流创作空间）、时创（非遗文创展销空间）、时光（古典摄影坊）、时来（特色饮品）、时间（非遗手工坊）、时空（秀场）",
+        "和妈妈一起来参加刺绣体验活动，正在手工坊素手纤纤、穿针引线做女红"
+      ],
+      "identity_evidence": "三林非遗馆位于西营南路555号，总面积约1838平方米，是三林镇非物质文化遗产保护传承、再创作、再开发的文创产业基地"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面记载三林非遗馆是上海街镇最大的非遗体验馆，馆内布局交流创作、文创展销、非遗手工坊等六大空间。",
+      "en": "The page records that the Sanlin Intangible Cultural Heritage Hall is Shanghai's largest town-level heritage experience hall, with six spaces including exchange and creation, cultural-creative sales, and heritage craft workshops.",
+      "support": "是上海街镇最大的非遗体验馆。在非遗馆布局了6大空间，分别是时叙（交流创作空间）、时创（非遗文创展销空间）、时光（古典摄影坊）、时来（特色饮品）、时间（非遗手工坊）、时空（秀场）"
+    },
+    {
+      "zh": "网页曾报道有小学生与家长参加该馆刺绣体验活动，在手工坊穿针引线做女红。",
+      "en": "The webpage once reported that a primary-school student and her mother joined an embroidery experience at the venue, doing needlework in the craft workshop.",
+      "support": "和妈妈一起来参加刺绣体验活动，正在手工坊素手纤纤、穿针引线做女红"
+    }
+  ]
+}

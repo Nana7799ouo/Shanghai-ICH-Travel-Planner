@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-BFACA0BD96-a0213ae4b2",
+    "venue_id": "SHV-BFACA0BD96",
+    "project_id": "",
+    "title": "金山嘴渔村渔民老宅渔具馆：文化背景资料",
+    "url": "https://www.thepaper.cn/newsDetail_forward_8332711",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.066011+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页报道，渔民老宅已被打造为展示馆，整体空间保留渔民生活样貌，灶间、出海用具和客堂呈现昔日渔户生活场景。\n网页介绍，这件模型船由姜品云制作；他被描述为渔村目前唯一掌握手工造船技艺的人。",
+    "sha256": "c9d5f7e6ce3ce55cb5f589aeaac31dcb8d17c3800e1117572b8ac4c7c45a82f6",
+    "source_sha256": "31442c1aaa13f3cd5dbba1df413e9e20796a52ca7aa73d1dd3477ee543fabc56",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 59,
+      "original_url": "https://www.thepaper.cn/newsDetail_forward_8332711",
+      "content_url": "https://www.thepaper.cn/newsDetail_forward_8332711",
+      "original_title": "上海最后的一个渔村，有条渔趣老街，还有个乘风破浪的老爷爷_澎湃号·湃客_澎湃新闻-The Paper",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "虽然已经被打造成展示馆，但整体空间仍保留了渔民生活的真实样貌",
+        "这件模型船的制作者姜品云是村内人人皆知的“云师傅”，他是目前渔村唯一掌握手工造船技艺的人"
+      ],
+      "identity_evidence": "紧挨着老宅的是渔具馆，里面有近百件渔民用的实物展示"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-BFACA0BD96-a0213ae4b2",
+    "venue_id": "SHV-BFACA0BD96",
+    "project_id": "",
+    "title": "Cultural background: 金山嘴渔村渔民老宅渔具馆",
+    "url": "https://www.thepaper.cn/newsDetail_forward_8332711",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.066011+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page reports that the fisherman’s old house has been turned into an exhibition hall, keeping the appearance of fisher life; its kitchen, sea-going gear and reception room evoke the household’s former daily routines.\nThe page introduces Jiang Pinyun as the maker of this model boat and describes him as the village’s only person currently skilled in hand boat-building.",
+    "sha256": "c9d5f7e6ce3ce55cb5f589aeaac31dcb8d17c3800e1117572b8ac4c7c45a82f6",
+    "source_sha256": "31442c1aaa13f3cd5dbba1df413e9e20796a52ca7aa73d1dd3477ee543fabc56",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 59,
+      "original_url": "https://www.thepaper.cn/newsDetail_forward_8332711",
+      "content_url": "https://www.thepaper.cn/newsDetail_forward_8332711",
+      "original_title": "上海最后的一个渔村，有条渔趣老街，还有个乘风破浪的老爷爷_澎湃号·湃客_澎湃新闻-The Paper",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "虽然已经被打造成展示馆，但整体空间仍保留了渔民生活的真实样貌",
+        "这件模型船的制作者姜品云是村内人人皆知的“云师傅”，他是目前渔村唯一掌握手工造船技艺的人"
+      ],
+      "identity_evidence": "紧挨着老宅的是渔具馆，里面有近百件渔民用的实物展示"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页报道，渔民老宅已被打造为展示馆，整体空间保留渔民生活样貌，灶间、出海用具和客堂呈现昔日渔户生活场景。",
+      "en": "The page reports that the fisherman’s old house has been turned into an exhibition hall, keeping the appearance of fisher life; its kitchen, sea-going gear and reception room evoke the household’s former daily routines.",
+      "support": "虽然已经被打造成展示馆，但整体空间仍保留了渔民生活的真实样貌"
+    },
+    {
+      "zh": "网页介绍，这件模型船由姜品云制作；他被描述为渔村目前唯一掌握手工造船技艺的人。",
+      "en": "The page introduces Jiang Pinyun as the maker of this model boat and describes him as the village’s only person currently skilled in hand boat-building.",
+      "support": "这件模型船的制作者姜品云是村内人人皆知的“云师傅”，他是目前渔村唯一掌握手工造船技艺的人"
+    }
+  ]
+}

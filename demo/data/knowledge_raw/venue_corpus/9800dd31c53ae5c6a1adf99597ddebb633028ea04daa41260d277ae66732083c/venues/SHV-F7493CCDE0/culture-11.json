@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-F7493CCDE0-2e8f0e4da9",
+    "venue_id": "SHV-F7493CCDE0",
+    "project_id": "",
+    "title": "上海工艺美术有限公司工艺美术研究所：文化背景资料",
+    "url": "https://whlyj.sh.gov.cn/wbzx/20240423/dae4a800256a410bbe7e6c19bdf32f15.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.972397+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "该机构于1956年建立，并被页面称为全国率先成立的省市级工艺美术研究机构。\n页面列出该所的面塑、灯彩、剪纸和黄杨木雕为国家级非遗保护项目，绒绣、绒线编结和砚刻为市级项目。",
+    "sha256": "c80f2da85c9466b656a94860865d4a3903a2db0072b0b4bbad5f332d27d1f50a",
+    "source_sha256": "579f6a451222ec43bc5dbd56bf2afec26d3bbaac277438adcfc0d6c459373c89",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 11,
+      "original_url": "https://zhuanlan.zhihu.com/p/614948054",
+      "content_url": "https://whlyj.sh.gov.cn/wbzx/20240423/dae4a800256a410bbe7e6c19bdf32f15.html",
+      "original_title": "四月下旬，非遗展馆学子行还有这些活动可以参加_文博资讯_上海市文化和旅游局",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "上海工艺美术有限公司工艺美术研究所建立于1956年，是全国率先成立的省市级工艺美术研究机构",
+        "研究所现有的面塑、灯彩、剪纸和黄杨木雕是国家级非物质文化遗产保护项目，还有绒绣和绒线编结、砚刻为上海市级的非物质文化遗产保护项目"
+      ],
+      "identity_evidence": "上海工艺美术有限公司工艺美术研究所建立于1956年，是全国率先成立的省市级工艺美术研究机构"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-F7493CCDE0-2e8f0e4da9",
+    "venue_id": "SHV-F7493CCDE0",
+    "project_id": "",
+    "title": "Cultural background: 上海工艺美术有限公司工艺美术研究所",
+    "url": "https://whlyj.sh.gov.cn/wbzx/20240423/dae4a800256a410bbe7e6c19bdf32f15.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.972397+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The institute was founded in 1956 and is described on the page as the first provincial-level craft art research institution established in China.\nThe page lists dough sculpture, lanterns, paper-cutting, and boxwood carving as national intangible cultural heritage protection projects at the institute, and wool embroidery, wool knitting, and inkstone carving as municipal projects.",
+    "sha256": "c80f2da85c9466b656a94860865d4a3903a2db0072b0b4bbad5f332d27d1f50a",
+    "source_sha256": "579f6a451222ec43bc5dbd56bf2afec26d3bbaac277438adcfc0d6c459373c89",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 11,
+      "original_url": "https://zhuanlan.zhihu.com/p/614948054",
+      "content_url": "https://whlyj.sh.gov.cn/wbzx/20240423/dae4a800256a410bbe7e6c19bdf32f15.html",
+      "original_title": "四月下旬，非遗展馆学子行还有这些活动可以参加_文博资讯_上海市文化和旅游局",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "上海工艺美术有限公司工艺美术研究所建立于1956年，是全国率先成立的省市级工艺美术研究机构",
+        "研究所现有的面塑、灯彩、剪纸和黄杨木雕是国家级非物质文化遗产保护项目，还有绒绣和绒线编结、砚刻为上海市级的非物质文化遗产保护项目"
+      ],
+      "identity_evidence": "上海工艺美术有限公司工艺美术研究所建立于1956年，是全国率先成立的省市级工艺美术研究机构"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "该机构于1956年建立，并被页面称为全国率先成立的省市级工艺美术研究机构。",
+      "en": "The institute was founded in 1956 and is described on the page as the first provincial-level craft art research institution established in China.",
+      "support": "上海工艺美术有限公司工艺美术研究所建立于1956年，是全国率先成立的省市级工艺美术研究机构"
+    },
+    {
+      "zh": "页面列出该所的面塑、灯彩、剪纸和黄杨木雕为国家级非遗保护项目，绒绣、绒线编结和砚刻为市级项目。",
+      "en": "The page lists dough sculpture, lanterns, paper-cutting, and boxwood carving as national intangible cultural heritage protection projects at the institute, and wool embroidery, wool knitting, and inkstone carving as municipal projects.",
+      "support": "研究所现有的面塑、灯彩、剪纸和黄杨木雕是国家级非物质文化遗产保护项目，还有绒绣和绒线编结、砚刻为上海市级的非物质文化遗产保护项目"
+    }
+  ]
+}

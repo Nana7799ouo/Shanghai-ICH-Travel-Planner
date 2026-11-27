@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-84FA31C879-15a5959214",
+    "venue_id": "SHV-84FA31C879",
+    "project_id": "",
+    "title": "正缘红木非遗艺术馆：文化背景资料",
+    "url": "https://www.163.com/dy/article/JBKK5OAT0514A0P8.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.995410+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面报道该馆开馆，设传统家具区、文创区、研学区，展示明清、宋代等传统家具复刻品。\n页面记载传统家具复刻区以博物馆或流失海外作品为样例，一比一复刻明式大红酸枝带座圆角柜、北宋鹤腿垂手圈椅等。",
+    "sha256": "16b8975c024771471332e5e779a822ee82af38a39707b27ab6c2bcdd61bde52f",
+    "source_sha256": "082dad03d4632c136667ecf1f944494a1403a185e14b2e251f40621d33015c69",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 24,
+      "original_url": "https://www.163.com/dy/article/JBKK5OAT0514A0P8.html",
+      "content_url": "https://www.163.com/dy/article/JBKK5OAT0514A0P8.html",
+      "original_title": "博物馆同款复刻家具、超多非遗体验课程！都在嘉定这家红木非遗艺术馆！|文创|木雕_网易订阅",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "展馆分为传统家具区、文创区、研学区三大区域，展示了明清、宋代等传统家具复刻品",
+        "以博物馆或流失海外的作品为例、一比一复刻的传统家具，明式家具复刻品大红酸枝带座圆角柜、北宋家具复刻品极品鹤腿垂手圈椅等"
+      ],
+      "identity_evidence": "近日，马陆镇正缘红木非遗艺术馆开馆"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-84FA31C879-15a5959214",
+    "venue_id": "SHV-84FA31C879",
+    "project_id": "",
+    "title": "Cultural background: 正缘红木非遗艺术馆",
+    "url": "https://www.163.com/dy/article/JBKK5OAT0514A0P8.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.995410+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page reported the museum's opening and described three areas for traditional furniture, cultural products and study, displaying replicas of Ming, Qing and Song dynasty furniture.\nThe page records that the replica area uses museum pieces or overseas-lost works as models, including one-to-one replicas of a Ming-style rosewood round-corner cabinet and a Northern Song chair.",
+    "sha256": "16b8975c024771471332e5e779a822ee82af38a39707b27ab6c2bcdd61bde52f",
+    "source_sha256": "082dad03d4632c136667ecf1f944494a1403a185e14b2e251f40621d33015c69",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 24,
+      "original_url": "https://www.163.com/dy/article/JBKK5OAT0514A0P8.html",
+      "content_url": "https://www.163.com/dy/article/JBKK5OAT0514A0P8.html",
+      "original_title": "博物馆同款复刻家具、超多非遗体验课程！都在嘉定这家红木非遗艺术馆！|文创|木雕_网易订阅",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "展馆分为传统家具区、文创区、研学区三大区域，展示了明清、宋代等传统家具复刻品",
+        "以博物馆或流失海外的作品为例、一比一复刻的传统家具，明式家具复刻品大红酸枝带座圆角柜、北宋家具复刻品极品鹤腿垂手圈椅等"
+      ],
+      "identity_evidence": "近日，马陆镇正缘红木非遗艺术馆开馆"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面报道该馆开馆，设传统家具区、文创区、研学区，展示明清、宋代等传统家具复刻品。",
+      "en": "The page reported the museum's opening and described three areas for traditional furniture, cultural products and study, displaying replicas of Ming, Qing and Song dynasty furniture.",
+      "support": "展馆分为传统家具区、文创区、研学区三大区域，展示了明清、宋代等传统家具复刻品"
+    },
+    {
+      "zh": "页面记载传统家具复刻区以博物馆或流失海外作品为样例，一比一复刻明式大红酸枝带座圆角柜、北宋鹤腿垂手圈椅等。",
+      "en": "The page records that the replica area uses museum pieces or overseas-lost works as models, including one-to-one replicas of a Ming-style rosewood round-corner cabinet and a Northern Song chair.",
+      "support": "以博物馆或流失海外的作品为例、一比一复刻的传统家具，明式家具复刻品大红酸枝带座圆角柜、北宋家具复刻品极品鹤腿垂手圈椅等"
+    }
+  ]
+}

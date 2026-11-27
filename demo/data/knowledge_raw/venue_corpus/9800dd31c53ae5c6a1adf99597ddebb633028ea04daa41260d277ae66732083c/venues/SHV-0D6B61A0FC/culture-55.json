@@ -1,0 +1,70 @@
+{
+  "document": {
+    "id": "VCORP-SHV-0D6B61A0FC-cbd135d07d",
+    "venue_id": "SHV-0D6B61A0FC",
+    "project_id": "",
+    "title": "八分园·中国百年搪瓷展览馆：文化背景资料",
+    "url": "https://news.xinmin.cn/2024/01/09/32562832.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.056994+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "中国百年搪瓷展览馆收藏并展示从民国时期至今的多种大小搪瓷器物。",
+    "sha256": "7be3d68fcc1a940266b0883ef63bf3205e60bacb1b5222f5890138fac7d9a9b2",
+    "source_sha256": "df659988998da680d7a90a08e0f0f153cdc75ab7089e14500eb0874c346ee63e",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 55,
+      "original_url": "https://news.xinmin.cn/2024/01/09/32562832.html",
+      "content_url": "https://news.xinmin.cn/2024/01/09/32562832.html",
+      "original_title": "生活美学，安放在一件件精致的搪瓷器物中_上海嘉定_新民网",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "百年搪瓷展览馆，囊括了从民国时期至今的大小搪瓷器物。"
+      ],
+      "identity_evidence": "八分园中国百年搪瓷展览馆馆长、上海搪瓷六厂末任厂长谢党伟讲述搪瓷的故事。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-0D6B61A0FC-cbd135d07d",
+    "venue_id": "SHV-0D6B61A0FC",
+    "project_id": "",
+    "title": "Cultural background: 八分园·中国百年搪瓷展览馆",
+    "url": "https://news.xinmin.cn/2024/01/09/32562832.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.056994+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The China Century-old Enamel Exhibition Hall collects and displays various enamelware of different sizes from the Republican period to the present.",
+    "sha256": "7be3d68fcc1a940266b0883ef63bf3205e60bacb1b5222f5890138fac7d9a9b2",
+    "source_sha256": "df659988998da680d7a90a08e0f0f153cdc75ab7089e14500eb0874c346ee63e",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 55,
+      "original_url": "https://news.xinmin.cn/2024/01/09/32562832.html",
+      "content_url": "https://news.xinmin.cn/2024/01/09/32562832.html",
+      "original_title": "生活美学，安放在一件件精致的搪瓷器物中_上海嘉定_新民网",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "百年搪瓷展览馆，囊括了从民国时期至今的大小搪瓷器物。"
+      ],
+      "identity_evidence": "八分园中国百年搪瓷展览馆馆长、上海搪瓷六厂末任厂长谢党伟讲述搪瓷的故事。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "中国百年搪瓷展览馆收藏并展示从民国时期至今的多种大小搪瓷器物。",
+      "en": "The China Century-old Enamel Exhibition Hall collects and displays various enamelware of different sizes from the Republican period to the present.",
+      "support": "百年搪瓷展览馆，囊括了从民国时期至今的大小搪瓷器物。"
+    }
+  ]
+}

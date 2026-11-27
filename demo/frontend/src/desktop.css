@@ -1,0 +1,16 @@
+/* Page-level default; browser zoom and mobile pinch zoom remain user controlled. */
+@media (min-width: 901px) {
+  html:has(.app-layout) {
+    scrollbar-gutter: stable;
+  }
+  @supports (zoom: .8) {
+    :root {
+      --app-viewport-height: 125vh;
+    }
+    body {
+      zoom: .8;
+      /* Give floating controls a scaled offset parent for correct positioning. */
+      position: relative;
+    }
+  }
+}

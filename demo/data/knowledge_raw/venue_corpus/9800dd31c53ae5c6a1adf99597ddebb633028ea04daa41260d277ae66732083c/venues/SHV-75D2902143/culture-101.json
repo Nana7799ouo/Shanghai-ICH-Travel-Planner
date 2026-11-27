@@ -1,0 +1,72 @@
+{
+  "document": {
+    "id": "VCORP-SHV-75D2902143-ea3f39a48c",
+    "venue_id": "SHV-75D2902143",
+    "project_id": "",
+    "title": "张堰镇社区文化活动中心（农民画传习点）：文化背景资料",
+    "url": "https://www.163.com/dy/article/KRGHL0BJ0514CILT.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.142693+00:00",
+    "kind": "venue_culture",
+    "scope": "general_project_background",
+    "text": "关联技艺一般文化背景，不证明该场馆历史或现有服务。\n网页报道张堰镇“有农有画”金山农民画学习班学员作品展，作品以江南水乡田园生活、农耕场景和民俗风情为题材，呈现金山农民画朴中见雅、拙中藏巧的特质。",
+    "sha256": "1af069b2b265416e668a565524e02e948c62d60058a7339f2dd74467cccad995",
+    "source_sha256": "1138d533a67dc7742378a75b192c8b4f85e24c928811bc88e502b36ea2e32b12",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "source_table_recorded",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 101,
+      "original_url": "https://www.163.com/dy/article/KRGHL0BJ0514CILT.html",
+      "content_url": "https://www.163.com/dy/article/KRGHL0BJ0514CILT.html",
+      "original_title": "看展免费！持续到明年…|绘画|金山|民间艺术|九城艺术_网易订阅",
+      "summary_scope": "general_project_background",
+      "source_witnesses": [
+        "一幅幅作品以江南水乡的田园生活、农耕场景、民俗风情为核心，构图饱满、色彩明快、造型稚拙，尽显金山农民画“朴中见雅、拙中藏巧”的艺术特质。"
+      ],
+      "identity_evidence": "张堰镇“有农有画”金山农民画学习班"
+    },
+    "related_venue_id": "SHV-75D2902143"
+  },
+  "english": {
+    "id": "VCORP-SHV-75D2902143-ea3f39a48c",
+    "venue_id": "SHV-75D2902143",
+    "project_id": "",
+    "title": "Cultural background: 张堰镇社区文化活动中心（农民画传习点）",
+    "url": "https://www.163.com/dy/article/KRGHL0BJ0514CILT.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.142693+00:00",
+    "kind": "venue_culture",
+    "scope": "general_project_background",
+    "text": "Related craft background; not evidence of this venue history or current services.\nThe page reported an exhibition of works by students of Zhangyan's 'You Nong You Hua' Jinshan peasant painting class, featuring Jiangnan rural life, farming scenes and folk customs and showing the style's plain elegance and hidden ingenuity.",
+    "sha256": "1af069b2b265416e668a565524e02e948c62d60058a7339f2dd74467cccad995",
+    "source_sha256": "1138d533a67dc7742378a75b192c8b4f85e24c928811bc88e502b36ea2e32b12",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "source_table_recorded",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 101,
+      "original_url": "https://www.163.com/dy/article/KRGHL0BJ0514CILT.html",
+      "content_url": "https://www.163.com/dy/article/KRGHL0BJ0514CILT.html",
+      "original_title": "看展免费！持续到明年…|绘画|金山|民间艺术|九城艺术_网易订阅",
+      "summary_scope": "general_project_background",
+      "source_witnesses": [
+        "一幅幅作品以江南水乡的田园生活、农耕场景、民俗风情为核心，构图饱满、色彩明快、造型稚拙，尽显金山农民画“朴中见雅、拙中藏巧”的艺术特质。"
+      ],
+      "identity_evidence": "张堰镇“有农有画”金山农民画学习班"
+    },
+    "related_venue_id": "SHV-75D2902143",
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页报道张堰镇“有农有画”金山农民画学习班学员作品展，作品以江南水乡田园生活、农耕场景和民俗风情为题材，呈现金山农民画朴中见雅、拙中藏巧的特质。",
+      "en": "The page reported an exhibition of works by students of Zhangyan's 'You Nong You Hua' Jinshan peasant painting class, featuring Jiangnan rural life, farming scenes and folk customs and showing the style's plain elegance and hidden ingenuity.",
+      "support": "一幅幅作品以江南水乡的田园生活、农耕场景、民俗风情为核心，构图饱满、色彩明快、造型稚拙，尽显金山农民画“朴中见雅、拙中藏巧”的艺术特质。"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "CHUNK-SEED-BS-01",
+  "venue_id": "SHV-B93B3E8A24",
+  "project_id": "",
+  "title": "上海宝山国际民间艺术博览馆：民间艺术展览与互动参观候选",
+  "url": "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html",
+  "publisher": "上海市人民政府网站（来源：宝山区人民政府）",
+  "published_on": "2026-08-13",
+  "acquired_at": "2026-11-27T15:55:35.266781+00:00",
+  "kind": "venue_culture",
+  "text": "资料记载世界民间艺术展示及投壶、方言配音等互动内容。同期临展另核，不据此承诺固定手作课。",
+  "source_record": {
+    "source_id": "SRC-KB-BS-20260813",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html",
+    "title": "乐游宝山，清凉“遗”夏，来宝山邂逅非遗好时光",
+    "publisher": "上海市人民政府网站（来源：宝山区人民政府）",
+    "published_on": "2026-08-13",
+    "checked_on": "2026-10-22",
+    "evidence_scope": "Dated venue and activity introduction; does not establish availability or prices for a future visit.",
+    "rights_status": "reuse_not_cleared; source link and concise factual paraphrase only; full text not ingested"
+  },
+  "card": {
+    "venue_id": "SHV-B93B3E8A24",
+    "venue_name": "上海宝山国际民间艺术博览馆",
+    "activity_id": "ACT-SEED-BS-FOLK",
+    "title": "民间艺术展览与互动参观候选",
+    "experience_modes": [
+      "exhibition",
+      "cultural_experience"
+    ],
+    "content_summary": "资料记载世界民间艺术展示及投壶、方言配音等互动内容。同期临展另核，不据此承诺固定手作课。",
+    "evidence_status": "source_documented",
+    "availability_status": "documented_not_live_confirmed",
+    "source_id": "SRC-KB-BS-20260813",
+    "source_section": "上海宝山国际民间艺术博览馆",
+    "fee_records": [
+      {
+        "fee_status": "published_fixed_price",
+        "amount_cny": 30,
+        "price_scope": "venue_admission",
+        "audience": "成人",
+        "conditions": "来源所列成人票，未证明包含另收费活动",
+        "source_id": "SRC-KB-BS-20260813",
+        "source_as_of": "2026-08-13"
+      },
+      {
+        "fee_status": "published_fixed_price",
+        "amount_cny": 15,
+        "price_scope": "venue_admission",
+        "audience": "学生及60—65岁老人",
+        "conditions": "原文票种边界及资格按场馆当前规则确认",
+        "source_id": "SRC-KB-BS-20260813",
+        "source_as_of": "2026-08-13"
+      },
+      {
+        "fee_status": "explicit_free",
+        "amount_cny": 0,
+        "price_scope": "venue_admission",
+        "audience": "65岁以上老人及1.3米以下儿童",
+        "conditions": "仅适用原文指定人群，年龄与身高边界按场馆确认；不扩展至全体游客",
+        "source_id": "SRC-KB-BS-20260813",
+        "source_as_of": "2026-08-13"
+      },
+      {
+        "fee_status": "no_fixed_fee_recorded",
+        "amount_cny": null,
+        "price_scope": "interactive_activity",
+        "audience": "未限定",
+        "conditions": "未找到互动内容的独立固定收费说明，不推定门票已包含全部互动",
+        "source_id": "SRC-KB-BS-20260813",
+        "source_as_of": "2026-08-13"
+      }
+    ],
+    "duration_fact": {
+      "duration_status": "visitor_discretion",
+      "fixed_minutes": null,
+      "basis": "planning_default_when_not_specified",
+      "source_id": "SRC-KB-BS-20260813",
+      "note": "资料未规定参观时长，按游客自行安排"
+    },
+    "duration_recommendation": {
+      "recommended_minutes_min": 60,
+      "recommended_minutes_max": 90,
+      "basis": "planning_suggestion",
+      "user_editable": true,
+      "note": "初步展览与互动停留建议，不是官方体验时长"
+    },
+    "schedule_fact": {
+      "text": "来源记载周二至周日9:00—16:00，15:30停止入馆，周一闭馆",
+      "source_id": "SRC-KB-BS-20260813",
+      "source_as_of": "2026-08-13"
+    },
+    "pending_checks": [
+      "出行日门票和优惠条件",
+      "互动内容是否开放及是否另收费",
+      "临展与团体接待安排"
+    ],
+    "document_id": "DOC-SEED-BS",
+    "chunk_id": "CHUNK-SEED-BS-01",
+    "rag_status": "fact_summary_candidate_not_indexed"
+  },
+  "rights": "concise factual paraphrase; no full-page mirror"
+}

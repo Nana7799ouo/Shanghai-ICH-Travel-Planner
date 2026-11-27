@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-26E4CAB78A-f70f1fdaf4",
+    "venue_id": "SHV-26E4CAB78A",
+    "project_id": "",
+    "title": "虹馆·虹桥手作人基地：文化背景资料",
+    "url": "https://www.sohu.com/a/716209318_120244154",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.112163+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页报道，2023年虹馆·虹桥手作人基地开馆，并启动“幸福虹了”首展，开馆活动在闵行区虹桥镇文化活动中心举行。\n网页介绍，虹桥手作人基地的建立旨在为手作人提供展示、宣传、传承、交流的平台，并整合虹桥非遗、艺术文化与手作匠人资源。",
+    "sha256": "7e45fb5bca13f6c4ff06d23ee3f95ff7f5794f7af6afe21bae12d332ce0ffa9a",
+    "source_sha256": "61c28b037497e6069be440a37c0e9d2db162bd61564c31be7f92007ca121de75",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 84,
+      "original_url": "https://www.sohu.com/a/716209318_120244154",
+      "content_url": "https://www.sohu.com/a/716209318_120244154",
+      "original_title": "虹馆·虹桥手作人基地开馆，打造家门口文化新地标_活动_作品_艺术",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "虹馆·虹桥手作人基地开馆暨“幸福虹了”首展启动仪式活动在闵行区虹桥镇文化活动中心举行。",
+        "虹桥手作人基地的建立，为手作人提供展示、宣传、传承、交流的平台，整合虹桥非遗、艺术文化、手作匠人等资源"
+      ],
+      "identity_evidence": "虹馆·虹桥手作人基地开馆暨“幸福虹了”首展启动仪式活动在闵行区虹桥镇文化活动中心举行。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-26E4CAB78A-f70f1fdaf4",
+    "venue_id": "SHV-26E4CAB78A",
+    "project_id": "",
+    "title": "Cultural background: 虹馆·虹桥手作人基地",
+    "url": "https://www.sohu.com/a/716209318_120244154",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.112163+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page reported that the Hongguan Hongqiao Handicraft Makers Base opened in 2023 and launched the \"Happy Hongqiao\" debut exhibition, with the opening event held at the Hongqiao Town Cultural Activity Center.\nThe page introduced that the base was established to provide a platform for handicraft makers to display, promote, inherit, and exchange their work, while integrating Hongqiao intangible heritage, arts, and craft resources.",
+    "sha256": "7e45fb5bca13f6c4ff06d23ee3f95ff7f5794f7af6afe21bae12d332ce0ffa9a",
+    "source_sha256": "61c28b037497e6069be440a37c0e9d2db162bd61564c31be7f92007ca121de75",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 84,
+      "original_url": "https://www.sohu.com/a/716209318_120244154",
+      "content_url": "https://www.sohu.com/a/716209318_120244154",
+      "original_title": "虹馆·虹桥手作人基地开馆，打造家门口文化新地标_活动_作品_艺术",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "虹馆·虹桥手作人基地开馆暨“幸福虹了”首展启动仪式活动在闵行区虹桥镇文化活动中心举行。",
+        "虹桥手作人基地的建立，为手作人提供展示、宣传、传承、交流的平台，整合虹桥非遗、艺术文化、手作匠人等资源"
+      ],
+      "identity_evidence": "虹馆·虹桥手作人基地开馆暨“幸福虹了”首展启动仪式活动在闵行区虹桥镇文化活动中心举行。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页报道，2023年虹馆·虹桥手作人基地开馆，并启动“幸福虹了”首展，开馆活动在闵行区虹桥镇文化活动中心举行。",
+      "en": "The page reported that the Hongguan Hongqiao Handicraft Makers Base opened in 2023 and launched the \"Happy Hongqiao\" debut exhibition, with the opening event held at the Hongqiao Town Cultural Activity Center.",
+      "support": "虹馆·虹桥手作人基地开馆暨“幸福虹了”首展启动仪式活动在闵行区虹桥镇文化活动中心举行。"
+    },
+    {
+      "zh": "网页介绍，虹桥手作人基地的建立旨在为手作人提供展示、宣传、传承、交流的平台，并整合虹桥非遗、艺术文化与手作匠人资源。",
+      "en": "The page introduced that the base was established to provide a platform for handicraft makers to display, promote, inherit, and exchange their work, while integrating Hongqiao intangible heritage, arts, and craft resources.",
+      "support": "虹桥手作人基地的建立，为手作人提供展示、宣传、传承、交流的平台，整合虹桥非遗、艺术文化、手作匠人等资源"
+    }
+  ]
+}

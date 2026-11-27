@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-D145522A96-8d0fccaf34",
+    "venue_id": "SHV-D145522A96",
+    "project_id": "",
+    "title": "大场非物质文化遗产传习所：文化背景资料",
+    "url": "https://www.sohu.com/a/593101315_120972834",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.038003+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面介绍，大场镇非遗文化传习所作为上海市公共文化创新项目和市民修身示范点，长期开展青少年非遗科普实践，并推动非遗进社区、进校园。\n传习所通过与镇域内学校结对共建推进非遗传承，暑期非遗培训活动受到青少年喜爱。",
+    "sha256": "569449f8f1c8f41bfa26e57aa28129db6d87b25c23699cdc1052a26ee047f3e7",
+    "source_sha256": "d3e5029f2079a0dc443772bc303c8ca246b53b46c9b24057d077ca27e96fb932",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 44,
+      "original_url": "https://www.sohu.com/a/593101315_120972834",
+      "content_url": "https://www.sohu.com/a/593101315_120972834",
+      "original_title": "上海市首家街镇级非物质文化遗产传习所，就在宝山这里！_大场镇_艺术_项目",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "作为上海市公共文化创新项目、上海市市民修身市级示范点，大场镇非遗文化传习所长期开展公益性青少年非遗科普实践",
+        "通过与镇域内学校结对共建推进非遗传承与发展。暑期的非遗培训活动深受青少年喜爱"
+      ],
+      "identity_evidence": "作为上海市公共文化创新项目、上海市市民修身市级示范点，大场镇非遗文化传习所长期开展公益性青少年非遗科普实践"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-D145522A96-8d0fccaf34",
+    "venue_id": "SHV-D145522A96",
+    "project_id": "",
+    "title": "Cultural background: 大场非物质文化遗产传习所",
+    "url": "https://www.sohu.com/a/593101315_120972834",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.038003+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "According to the page, the Dachang intangible cultural heritage transmission institute, a Shanghai public cultural innovation project and civic cultivation demonstration site, runs youth heritage science programs and promotes heritage in communities and schools.\nThe institute advances heritage transmission through partnerships with local schools, and its summer intangible cultural heritage training activities are popular among young people.",
+    "sha256": "569449f8f1c8f41bfa26e57aa28129db6d87b25c23699cdc1052a26ee047f3e7",
+    "source_sha256": "d3e5029f2079a0dc443772bc303c8ca246b53b46c9b24057d077ca27e96fb932",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 44,
+      "original_url": "https://www.sohu.com/a/593101315_120972834",
+      "content_url": "https://www.sohu.com/a/593101315_120972834",
+      "original_title": "上海市首家街镇级非物质文化遗产传习所，就在宝山这里！_大场镇_艺术_项目",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "作为上海市公共文化创新项目、上海市市民修身市级示范点，大场镇非遗文化传习所长期开展公益性青少年非遗科普实践",
+        "通过与镇域内学校结对共建推进非遗传承与发展。暑期的非遗培训活动深受青少年喜爱"
+      ],
+      "identity_evidence": "作为上海市公共文化创新项目、上海市市民修身市级示范点，大场镇非遗文化传习所长期开展公益性青少年非遗科普实践"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面介绍，大场镇非遗文化传习所作为上海市公共文化创新项目和市民修身示范点，长期开展青少年非遗科普实践，并推动非遗进社区、进校园。",
+      "en": "According to the page, the Dachang intangible cultural heritage transmission institute, a Shanghai public cultural innovation project and civic cultivation demonstration site, runs youth heritage science programs and promotes heritage in communities and schools.",
+      "support": "作为上海市公共文化创新项目、上海市市民修身市级示范点，大场镇非遗文化传习所长期开展公益性青少年非遗科普实践"
+    },
+    {
+      "zh": "传习所通过与镇域内学校结对共建推进非遗传承，暑期非遗培训活动受到青少年喜爱。",
+      "en": "The institute advances heritage transmission through partnerships with local schools, and its summer intangible cultural heritage training activities are popular among young people.",
+      "support": "通过与镇域内学校结对共建推进非遗传承与发展。暑期的非遗培训活动深受青少年喜爱"
+    }
+  ]
+}

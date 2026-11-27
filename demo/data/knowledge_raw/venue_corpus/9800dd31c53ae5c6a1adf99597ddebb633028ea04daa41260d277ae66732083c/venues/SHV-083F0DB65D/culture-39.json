@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-083F0DB65D-b7984d8ae5",
+    "venue_id": "SHV-083F0DB65D",
+    "project_id": "",
+    "title": "叶榭镇非物质文化遗产体验馆：文化背景资料",
+    "url": "https://m.thepaper.cn/baijiahao_13131384",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.026458+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页报道，叶榭镇非物质文化遗产体验馆开馆活动与叶榭镇第三届民俗文化节同期举行。\n页面记载，该馆主要功能是展示和传承叶榭镇8个非遗项目，其中5个项目可供品尝或体验。",
+    "sha256": "800447fa76d4f65544d112eb0cb9ee654fbd2cf78f3c2445cbad7204d4760946",
+    "source_sha256": "25c0f2ee9aaf72a4977b98a466de7ff0b3474513f15f98876e4410a52631de0f",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 39,
+      "original_url": "https://m.thepaper.cn/baijiahao_13131384",
+      "content_url": "https://m.thepaper.cn/baijiahao_13131384",
+      "original_title": "好看、好吃、好玩！松江这条老街上新增一座体验馆，能待上一整天",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "叶榭镇第三届民俗文化节暨非物质文化遗产体验馆开馆活动举行",
+        "主要功能是展示和传承叶榭镇8个非遗项目，其中5个非遗项目可供市民品尝或体验"
+      ],
+      "identity_evidence": "位于张泽老街上的叶榭镇非物质文化遗产体验馆"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-083F0DB65D-b7984d8ae5",
+    "venue_id": "SHV-083F0DB65D",
+    "project_id": "",
+    "title": "Cultural background: 叶榭镇非物质文化遗产体验馆",
+    "url": "https://m.thepaper.cn/baijiahao_13131384",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.026458+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page reported that the opening event of the Yexie Town Intangible Cultural Heritage Experience Hall was held together with the third Yexie Folk Culture Festival.\nThe page records that the hall's main function is to display and transmit eight Yexie intangible cultural heritage items, five of which can be tasted or experienced.",
+    "sha256": "800447fa76d4f65544d112eb0cb9ee654fbd2cf78f3c2445cbad7204d4760946",
+    "source_sha256": "25c0f2ee9aaf72a4977b98a466de7ff0b3474513f15f98876e4410a52631de0f",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 39,
+      "original_url": "https://m.thepaper.cn/baijiahao_13131384",
+      "content_url": "https://m.thepaper.cn/baijiahao_13131384",
+      "original_title": "好看、好吃、好玩！松江这条老街上新增一座体验馆，能待上一整天",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "叶榭镇第三届民俗文化节暨非物质文化遗产体验馆开馆活动举行",
+        "主要功能是展示和传承叶榭镇8个非遗项目，其中5个非遗项目可供市民品尝或体验"
+      ],
+      "identity_evidence": "位于张泽老街上的叶榭镇非物质文化遗产体验馆"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页报道，叶榭镇非物质文化遗产体验馆开馆活动与叶榭镇第三届民俗文化节同期举行。",
+      "en": "The page reported that the opening event of the Yexie Town Intangible Cultural Heritage Experience Hall was held together with the third Yexie Folk Culture Festival.",
+      "support": "叶榭镇第三届民俗文化节暨非物质文化遗产体验馆开馆活动举行"
+    },
+    {
+      "zh": "页面记载，该馆主要功能是展示和传承叶榭镇8个非遗项目，其中5个项目可供品尝或体验。",
+      "en": "The page records that the hall's main function is to display and transmit eight Yexie intangible cultural heritage items, five of which can be tasted or experienced.",
+      "support": "主要功能是展示和传承叶榭镇8个非遗项目，其中5个非遗项目可供市民品尝或体验"
+    }
+  ]
+}

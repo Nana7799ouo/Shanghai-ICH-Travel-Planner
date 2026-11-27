@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-AB43C5F88E-86aceee9ff",
+    "venue_id": "SHV-AB43C5F88E",
+    "project_id": "",
+    "title": "海派连环画传承馆：文化背景资料",
+    "url": "https://www.sohu.com/a/634468740_120044982",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.153690+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页记载，2018年3月，在湖南路街道支持下，海派连环画传承馆正式开馆，成为展示海派连环画传承的场馆。\n页面介绍，馆内设有连环画家的“名人墙”，展示上百位中国知名连环画家的肖像和人物简介。",
+    "sha256": "bc14e83dcb8733d0b87832f0017eb25353cd06d028b3748bbb1eb4df31002b78",
+    "source_sha256": "276c3bac4081b81824a9d45851111cbf74ccd0203ab99ba64e096b92b25258db",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 108,
+      "original_url": "https://www.sohu.com/a/634468740_120044982",
+      "content_url": "https://www.sohu.com/a/634468740_120044982",
+      "original_title": "走进海派连环画传承馆，读懂“小人书”的前世今生|爱申活暖心春_湖南路街道_上海_中国",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "在街道大力支持下，2018年3月，海派连环画传承馆正式开馆。",
+        "走进场馆，映入眼帘的是连环画家的“名人墙”。上百位中国知名的连环画家的肖像和人物简介"
+      ],
+      "identity_evidence": "推荐你走进湖南路街道的海派连环画传承馆，了解“小人书”的前世今生。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-AB43C5F88E-86aceee9ff",
+    "venue_id": "SHV-AB43C5F88E",
+    "project_id": "",
+    "title": "Cultural background: 海派连环画传承馆",
+    "url": "https://www.sohu.com/a/634468740_120044982",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.153690+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The webpage records that the Haipai Lianhuanhua Heritage Hall officially opened in March 2018 with support from Hunan Road Subdistrict, becoming a venue for displaying this heritage.\nThe page describes a “celebrity wall” of cartoonists in the hall, showing portraits and profiles of over a hundred well-known Chinese cartoonists.",
+    "sha256": "bc14e83dcb8733d0b87832f0017eb25353cd06d028b3748bbb1eb4df31002b78",
+    "source_sha256": "276c3bac4081b81824a9d45851111cbf74ccd0203ab99ba64e096b92b25258db",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 108,
+      "original_url": "https://www.sohu.com/a/634468740_120044982",
+      "content_url": "https://www.sohu.com/a/634468740_120044982",
+      "original_title": "走进海派连环画传承馆，读懂“小人书”的前世今生|爱申活暖心春_湖南路街道_上海_中国",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "在街道大力支持下，2018年3月，海派连环画传承馆正式开馆。",
+        "走进场馆，映入眼帘的是连环画家的“名人墙”。上百位中国知名的连环画家的肖像和人物简介"
+      ],
+      "identity_evidence": "推荐你走进湖南路街道的海派连环画传承馆，了解“小人书”的前世今生。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页记载，2018年3月，在湖南路街道支持下，海派连环画传承馆正式开馆，成为展示海派连环画传承的场馆。",
+      "en": "The webpage records that the Haipai Lianhuanhua Heritage Hall officially opened in March 2018 with support from Hunan Road Subdistrict, becoming a venue for displaying this heritage.",
+      "support": "在街道大力支持下，2018年3月，海派连环画传承馆正式开馆。"
+    },
+    {
+      "zh": "页面介绍，馆内设有连环画家的“名人墙”，展示上百位中国知名连环画家的肖像和人物简介。",
+      "en": "The page describes a “celebrity wall” of cartoonists in the hall, showing portraits and profiles of over a hundred well-known Chinese cartoonists.",
+      "support": "走进场馆，映入眼帘的是连环画家的“名人墙”。上百位中国知名的连环画家的肖像和人物简介"
+    }
+  ]
+}

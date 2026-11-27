@@ -1,0 +1,21 @@
+{
+  "row": 9,
+  "name": "国际传媒港非遗街区",
+  "url": "https://www.10100.com/article/136145055",
+  "link_cell": "https://www.10100.com/article/136145055",
+  "note": "",
+  "venue_id": "SHV-C39A20C371",
+  "canonical_name": "国际传媒港非遗街区",
+  "status": "fetch_failed",
+  "error_type": "HTTPError",
+  "attempted_at": "2026-11-07T14:40:03.050206+00:00",
+  "context": "",
+  "alternative_attempt": {
+    "status": "read",
+    "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+    "final_url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+    "title": "8月，“上海非遗展馆学子行”活动精彩不断_文博资讯_上海市文化和旅游局",
+    "source_sha256": "963bb6709bb3234e9033510196eb9bf251e429b672a1dce66ac500b014d4f76c",
+    "attempted_at": "2026-11-07T14:51:11.089102+00:00"
+  }
+}

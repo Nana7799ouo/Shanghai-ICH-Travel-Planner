@@ -1,0 +1,25 @@
+{
+  "row": 104,
+  "name": "泗泾镇非遗传习基地（马家厅）",
+  "url": "https://paper.xinmin.cn/html/xmwb/2025-06-14/5/213991.html",
+  "link_cell": "https://paper.xinmin.cn/html/xmwb/2025-06-14/5/213991.html",
+  "note": "",
+  "venue_id": "SHV-7254EC8F4D",
+  "canonical_name": "泗泾镇非遗传习基地（马家厅）",
+  "status": "no_named_context",
+  "final_url": "https://paper.xinmin.cn/html/xmwb/2025-06-14/5/213991.html",
+  "title": "“泗泾有戏”古镇非遗盛宴30万人打卡 - 电子报详情页",
+  "source_sha256": "ab264a61115d0a4a36da01a55a892aa8cab517d63edf3219691c3e6d3b55eed4",
+  "attempted_at": "2026-11-07T14:40:03.050206+00:00",
+  "context": "",
+  "retry_attempts": [
+    {
+      "status": "read",
+      "url": "https://paper.xinmin.cn/html/xmwb/2025-06-14/5/213991.html",
+      "final_url": "https://paper.xinmin.cn/html/xmwb/2025-06-14/5/213991.html",
+      "title": "“泗泾有戏”古镇非遗盛宴30万人打卡 - 电子报详情页",
+      "source_sha256": "ab264a61115d0a4a36da01a55a892aa8cab517d63edf3219691c3e6d3b55eed4",
+      "attempted_at": "2026-11-07T14:43:05.131352+00:00"
+    }
+  ]
+}

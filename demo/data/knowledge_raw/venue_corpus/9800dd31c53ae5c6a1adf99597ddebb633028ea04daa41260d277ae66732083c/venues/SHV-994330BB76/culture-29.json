@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-994330BB76-3463778010",
+    "venue_id": "SHV-994330BB76",
+    "project_id": "",
+    "title": "上海中华印刷博物馆：文化背景资料",
+    "url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E4%B8%AD%E5%8D%8E%E5%8D%B0%E5%88%B7%E5%8D%9A%E7%89%A9%E9%A6%86/53552893",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.005411+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "该馆前身为中华印刷展示馆，2009年正式开馆，是国内首家以中国印刷工业发展史为核心主题的专业博物馆。\n网页记载，2019年该馆与中国美术学院相关研究所共同主办石印工坊挂牌仪式，恢复失传近半个世纪的石版印刷技艺。",
+    "sha256": "25ce242d6466d93a73652e203c5175483d61642a67d9a13d9851f31d38848e59",
+    "source_sha256": "f73f5e5326933d09cb0c90f7e6c5780d02856207f3d82e492e47f740d5386cb5",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 29,
+      "original_url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E4%B8%AD%E5%8D%8E%E5%8D%B0%E5%88%B7%E5%8D%9A%E7%89%A9%E9%A6%86/53552893",
+      "content_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E4%B8%AD%E5%8D%8E%E5%8D%B0%E5%88%B7%E5%8D%9A%E7%89%A9%E9%A6%86/53552893",
+      "original_title": "上海中华印刷博物馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "其前身为中华印刷展示馆，于2009年6月18日正式建成开馆，是国内首家以中国印刷工业发展史为核心主题的专业博物馆。",
+        "2019年，上海中华印刷博物馆与中国美术学院版画东方学视觉文化研究所共同主办石印工坊挂牌仪式，恢复失传近半个世纪的石版印刷技艺"
+      ],
+      "identity_evidence": "2016年9月，中华印刷展示馆正式更名为中华印刷博物馆（上海中华印刷博物馆）。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-994330BB76-3463778010",
+    "venue_id": "SHV-994330BB76",
+    "project_id": "",
+    "title": "Cultural background: 上海中华印刷博物馆",
+    "url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E4%B8%AD%E5%8D%8E%E5%8D%B0%E5%88%B7%E5%8D%9A%E7%89%A9%E9%A6%86/53552893",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.005411+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The museum originated as the China Printing Exhibition Hall and opened in 2009 as China's first specialized museum centered on the history of the Chinese printing industry.\nThe page records that in 2019 the museum co-hosted a lithography workshop launch with the China Academy of Art's Printmaking Oriental Visual Culture Research Institute, reviving a lithographic technique lost for nearly half a century.",
+    "sha256": "25ce242d6466d93a73652e203c5175483d61642a67d9a13d9851f31d38848e59",
+    "source_sha256": "f73f5e5326933d09cb0c90f7e6c5780d02856207f3d82e492e47f740d5386cb5",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 29,
+      "original_url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E4%B8%AD%E5%8D%8E%E5%8D%B0%E5%88%B7%E5%8D%9A%E7%89%A9%E9%A6%86/53552893",
+      "content_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E4%B8%AD%E5%8D%8E%E5%8D%B0%E5%88%B7%E5%8D%9A%E7%89%A9%E9%A6%86/53552893",
+      "original_title": "上海中华印刷博物馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "其前身为中华印刷展示馆，于2009年6月18日正式建成开馆，是国内首家以中国印刷工业发展史为核心主题的专业博物馆。",
+        "2019年，上海中华印刷博物馆与中国美术学院版画东方学视觉文化研究所共同主办石印工坊挂牌仪式，恢复失传近半个世纪的石版印刷技艺"
+      ],
+      "identity_evidence": "2016年9月，中华印刷展示馆正式更名为中华印刷博物馆（上海中华印刷博物馆）。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "该馆前身为中华印刷展示馆，2009年正式开馆，是国内首家以中国印刷工业发展史为核心主题的专业博物馆。",
+      "en": "The museum originated as the China Printing Exhibition Hall and opened in 2009 as China's first specialized museum centered on the history of the Chinese printing industry.",
+      "support": "其前身为中华印刷展示馆，于2009年6月18日正式建成开馆，是国内首家以中国印刷工业发展史为核心主题的专业博物馆。"
+    },
+    {
+      "zh": "网页记载，2019年该馆与中国美术学院相关研究所共同主办石印工坊挂牌仪式，恢复失传近半个世纪的石版印刷技艺。",
+      "en": "The page records that in 2019 the museum co-hosted a lithography workshop launch with the China Academy of Art's Printmaking Oriental Visual Culture Research Institute, reviving a lithographic technique lost for nearly half a century.",
+      "support": "2019年，上海中华印刷博物馆与中国美术学院版画东方学视觉文化研究所共同主办石印工坊挂牌仪式，恢复失传近半个世纪的石版印刷技艺"
+    }
+  ]
+}

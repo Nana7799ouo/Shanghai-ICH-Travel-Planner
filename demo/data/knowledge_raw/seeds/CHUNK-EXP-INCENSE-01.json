@@ -1,0 +1,85 @@
+{
+  "id": "CHUNK-EXP-INCENSE-01",
+  "venue_id": "SHV-E716FEB6E6",
+  "project_id": "",
+  "title": "清禄书院香事非遗工坊：文人香道与香事研学候选",
+  "url": "https://www.shcn.gov.cn/col7966/20260907/1317713.html",
+  "publisher": "上海市长宁区人民政府网站（文化艺术中心）",
+  "published_on": "2026-08-24",
+  "acquired_at": "2026-11-27T15:55:35.266781+00:00",
+  "kind": "venue_culture",
+  "text": "官方段落记载传统制香保护、研学及公共教育，并开展节气香事活动和传承课程；对外开放与具体课程收费须分开。",
+  "source_record": {
+    "source_id": "SRC-KB-CN-20260824",
+    "url": "https://www.shcn.gov.cn/col7966/20260907/1317713.html",
+    "title": "长宁区三个项目入选2026年第二批上海市级非遗工坊名单",
+    "publisher": "上海市长宁区人民政府网站（文化艺术中心）",
+    "published_on": "2026-08-24",
+    "checked_on": "2026-10-22",
+    "evidence_scope": "Page shows 2026-08-24; URL date differs. Workshop paragraphs are attributed separately; entity names remain those of the accepted ID table.",
+    "rights_status": "reuse_not_cleared; concise fact paraphrase only; no full text"
+  },
+  "card": {
+    "venue_id": "SHV-E716FEB6E6",
+    "venue_name": "清禄书院香事非遗工坊",
+    "activity_id": "ACT-EXP-INCENSE",
+    "title": "文人香道与香事研学候选",
+    "experience_modes": [
+      "learning",
+      "cultural_experience"
+    ],
+    "content_summary": "官方段落记载传统制香保护、研学及公共教育，并开展节气香事活动和传承课程；对外开放与具体课程收费须分开。",
+    "evidence_status": "source_documented",
+    "availability_status": "documented_not_live_confirmed",
+    "source_id": "SRC-KB-CN-20260824",
+    "source_section": "清禄书院香事非遗工坊",
+    "fee_records": [
+      {
+        "fee_status": "explicit_free",
+        "amount_cny": 0,
+        "price_scope": "venue_admission",
+        "audience": "一般参观",
+        "conditions": "仅为来源记载的对外开放，不证明课程或材料免费",
+        "source_id": "SRC-KB-CN-20260824",
+        "source_as_of": "2026-08-24"
+      },
+      {
+        "fee_status": "no_fixed_fee_recorded",
+        "amount_cny": null,
+        "price_scope": "hands_on_activity",
+        "audience": "未限定",
+        "conditions": "所阅活动段落未列固定体验费，不表示免费或门票包含体验",
+        "source_id": "SRC-KB-CN-20260824",
+        "source_as_of": "2026-08-24"
+      }
+    ],
+    "duration_fact": {
+      "duration_status": "visitor_discretion",
+      "fixed_minutes": null,
+      "basis": "planning_default_when_not_specified",
+      "source_id": "SRC-KB-CN-20260824",
+      "note": "未明确规定停留时长，由游客安排，课程另核"
+    },
+    "duration_recommendation": {
+      "recommended_minutes_min": 45,
+      "recommended_minutes_max": 60,
+      "basis": "planning_suggestion",
+      "user_editable": true,
+      "note": "初步策划建议，不是官方课程时长"
+    },
+    "schedule_fact": {
+      "text": "来源记载常年对外免费开放；未列课程时段，课程另核",
+      "source_id": "SRC-KB-CN-20260824",
+      "source_as_of": "2026-08-24"
+    },
+    "pending_checks": [
+      "具体香事体验、收费与预约",
+      "保留最终实体名称，不据来源字形改名"
+    ],
+    "document_id": "DOC-EXP-INCENSE",
+    "chunk_id": "CHUNK-EXP-INCENSE-01",
+    "rag_status": "fact_summary_candidate_not_indexed",
+    "identity_note": "按既有来源关联、地址及稳定 ID 对应；实体名称始终读取最终地址主表，不根据网页字形自动改名。"
+  },
+  "rights": "concise factual paraphrase; no full-page mirror"
+}

@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-5EC3EBB954-9a8ceb26eb",
+    "venue_id": "SHV-5EC3EBB954",
+    "project_id": "",
+    "title": "朵云轩艺术中心木版水印展厅：文化背景资料",
+    "url": "https://www.sohu.com/a/932708043_120244154",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.975396+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页曾报道朵云轩创立125周年之际，朵云轩艺术中心举办木版水印名刻名画传承展，分篇章梳理工艺源流与代表作。\n木版水印以勾描、雕版、水印三道纯手工工序，将中国书画笔墨韵味复制再现；朵云轩自创立起传承此技艺。",
+    "sha256": "540d8d3b7b171c1b3f5905178812210b18148536b1b43bc0d081a8f95406ffda",
+    "source_sha256": "f790f43b6c1d119d6cfc17ad7a38debcecf40c1e2b75990c436ce1a625e77fa9",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 13,
+      "original_url": "https://www.sohu.com/a/932708043_120244154",
+      "content_url": "https://www.sohu.com/a/932708043_120244154",
+      "original_title": "朵云轩双展齐开，呈现国家级非遗木版水印技艺的匠心传承_饾版_传统_印刷",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "“妙出梨枣”展分“朵云制笺”“善本再造”“写意精神”“丹青荟要”“明韵风华”“笔墨传承”“当代宋版”“朵云繁花”等篇章",
+        "通过“勾描”“雕版”和“水印”三道纯手工工艺程序，就能将中国书画作品的笔情墨韵惟妙惟肖地再现出来"
+      ],
+      "identity_evidence": "亮相朵云轩艺术中心的“妙出梨枣——朵云轩木版水印名刻名画传承展”"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-5EC3EBB954-9a8ceb26eb",
+    "venue_id": "SHV-5EC3EBB954",
+    "project_id": "",
+    "title": "Cultural background: 朵云轩艺术中心木版水印展厅",
+    "url": "https://www.sohu.com/a/932708043_120244154",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.975396+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page reported that for its 125th anniversary, Duoyunxuan Art Center hosted an exhibition of woodblock water-print masterworks, tracing the craft's origins and representative works in themed sections.\nThe craft uses three purely manual steps — tracing, block carving and water printing — to reproduce the brushwork of Chinese painting and calligraphy; Duoyunxuan has passed it down since its founding.",
+    "sha256": "540d8d3b7b171c1b3f5905178812210b18148536b1b43bc0d081a8f95406ffda",
+    "source_sha256": "f790f43b6c1d119d6cfc17ad7a38debcecf40c1e2b75990c436ce1a625e77fa9",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 13,
+      "original_url": "https://www.sohu.com/a/932708043_120244154",
+      "content_url": "https://www.sohu.com/a/932708043_120244154",
+      "original_title": "朵云轩双展齐开，呈现国家级非遗木版水印技艺的匠心传承_饾版_传统_印刷",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "“妙出梨枣”展分“朵云制笺”“善本再造”“写意精神”“丹青荟要”“明韵风华”“笔墨传承”“当代宋版”“朵云繁花”等篇章",
+        "通过“勾描”“雕版”和“水印”三道纯手工工艺程序，就能将中国书画作品的笔情墨韵惟妙惟肖地再现出来"
+      ],
+      "identity_evidence": "亮相朵云轩艺术中心的“妙出梨枣——朵云轩木版水印名刻名画传承展”"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页曾报道朵云轩创立125周年之际，朵云轩艺术中心举办木版水印名刻名画传承展，分篇章梳理工艺源流与代表作。",
+      "en": "The page reported that for its 125th anniversary, Duoyunxuan Art Center hosted an exhibition of woodblock water-print masterworks, tracing the craft's origins and representative works in themed sections.",
+      "support": "“妙出梨枣”展分“朵云制笺”“善本再造”“写意精神”“丹青荟要”“明韵风华”“笔墨传承”“当代宋版”“朵云繁花”等篇章"
+    },
+    {
+      "zh": "木版水印以勾描、雕版、水印三道纯手工工序，将中国书画笔墨韵味复制再现；朵云轩自创立起传承此技艺。",
+      "en": "The craft uses three purely manual steps — tracing, block carving and water printing — to reproduce the brushwork of Chinese painting and calligraphy; Duoyunxuan has passed it down since its founding.",
+      "support": "通过“勾描”“雕版”和“水印”三道纯手工工艺程序，就能将中国书画作品的笔情墨韵惟妙惟肖地再现出来"
+    }
+  ]
+}

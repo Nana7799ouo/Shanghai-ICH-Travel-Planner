@@ -1,0 +1,26 @@
+{
+  "row": 117,
+  "name": "上海海派漆器艺术馆（海派漆器非遗工坊）",
+  "url": "https://touch.shio.gov.cn/jsp/jrsh_detail_en.jsp?id=3639",
+  "link_cell": "https://zhuanlan.zhihu.com/p/396109232",
+  "note": "",
+  "venue_id": "SHV-8202BDA671",
+  "canonical_name": "上海海派漆器艺术馆（海派漆器非遗工坊）",
+  "status": "candidate",
+  "error_type": "HTTPError",
+  "attempted_at": "2026-11-07T14:51:11.089102+00:00",
+  "context": "上海海派漆器艺术馆馆长：为历史创造记忆 | Touch Shanghai\nGovernment News\nA man’s crusade to protect vanishing art - March 23, 2018\n上海海派漆器艺术馆馆长：为历史创造记忆\nWANG Shijun, founder of Shanghai Haipai Lacquerware Museum in Minhang District, shows visitors around with a passion hard to hide.\n“Before being lacquered, the surface of the object is sometimes painted, inlaid with shell and other materials, or carved,” he explains. “The lacquer can be dusted with gold or silver.”\nOnce working as a civil servant, Wang resigned in 1994 to engage in trade.\nIn the late 1990s, he sponsored the students of a primary school in Yunnan Province. He says he wanted to pass on the kindness that he had received from others.",
+  "alternative_attempt": {
+    "status": "read",
+    "url": "https://touch.shio.gov.cn/jsp/jrsh_detail_en.jsp?id=3639",
+    "final_url": "https://touch.shio.gov.cn/jsp/jrsh_detail_en.jsp?id=3639",
+    "title": "上海海派漆器艺术馆馆长：为历史创造记忆 | Touch Shanghai",
+    "source_sha256": "5d0307b769903f53ead15cbcf6d94052ed895e4757a514e60ddbe6d09527a71a",
+    "attempted_at": "2026-11-07T14:51:11.089102+00:00"
+  },
+  "original_url": "https://zhuanlan.zhihu.com/p/396109232",
+  "final_url": "https://touch.shio.gov.cn/jsp/jrsh_detail_en.jsp?id=3639",
+  "title": "上海海派漆器艺术馆馆长：为历史创造记忆 | Touch Shanghai",
+  "source_sha256": "5d0307b769903f53ead15cbcf6d94052ed895e4757a514e60ddbe6d09527a71a",
+  "alternative_reason": "Original page inaccessible; substitute reviewed public cultural source"
+}

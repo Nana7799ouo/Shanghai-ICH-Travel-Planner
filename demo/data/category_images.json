@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "note": "类别导航代表图或道具意象，非所列上海场馆实景；折扇用于曲艺意象，不指认特定演出。",
+  "categories": [
+    {
+      "id": "literature",
+      "image_url": "/category-images/literature.jpg",
+      "image_alt": "民间文学类别意象图：书页上的龙形饰物，非特定非遗项目实物",
+      "image_credit": "COPPERTIST WU / Pexels License",
+      "image_source_url": "https://www.pexels.com/photo/chinese-dragon-necklace-lying-on-an-open-book-16043291/",
+      "download_url": "https://images.pexels.com/photos/16043291/pexels-photo-16043291.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "license_url": "https://www.pexels.com/license/",
+      "downloaded_at": "2026-10-25",
+      "representative_only": true
+    },
+    {
+      "id": "music",
+      "image_url": "/category-images/music.jpg",
+      "image_alt": "传统音乐类别代表图：二胡演奏",
+      "image_credit": "coldbeer / Pexels License",
+      "image_source_url": "https://www.pexels.com/fr-fr/photo/un-homme-age-jouant-de-l-erhu-sur-un-trottoir-de-la-ville-33816811/",
+      "download_url": "https://images.pexels.com/photos/33816811/pexels-photo-33816811.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "license_url": "https://www.pexels.com/license/",
+      "downloaded_at": "2026-10-25",
+      "representative_only": true
+    },
+    {
+      "id": "dance",
+      "image_url": "/category-images/dance.jpg",
+      "image_alt": "传统舞蹈类别代表图：舞龙",
+      "image_credit": "Thuong D / Pexels License",
+      "image_source_url": "https://www.pexels.com/photo/traditional-chinese-dancers-with-dragon-13633200/",
+      "download_url": "https://images.pexels.com/photos/13633200/pexels-photo-13633200.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "license_url": "https://www.pexels.com/license/",
+      "downloaded_at": "2026-10-25",
+      "representative_only": true
+    },
+    {
+      "id": "opera",
+      "image_url": "/category-images/opera.jpg",
+      "image_alt": "传统戏剧类别代表图：戏曲服饰与妆容",
+      "image_credit": "李奇 / Pexels License",
+      "image_source_url": "https://www.pexels.com/photo/a-woman-in-red-traditional-clothes-11413700/",
+      "download_url": "https://images.pexels.com/photos/11413700/pexels-photo-11413700.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "license_url": "https://www.pexels.com/license/",
+      "downloaded_at": "2026-10-25",
+      "representative_only": true
+    },
+    {
+      "id": "quyi",
+      "image_url": "/category-images/quyi.jpg",
+      "image_alt": "曲艺类别意象图：折扇，非场馆实景或演出照片",
+      "image_credit": "Shuaizhi Tian / Pexels License",
+      "image_source_url": "https://www.pexels.com/photo/close-up-of-a-paper-fan-5847071/",
+      "download_url": "https://images.pexels.com/photos/5847071/pexels-photo-5847071.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "license_url": "https://www.pexels.com/license/",
+      "downloaded_at": "2026-10-25",
+      "representative_only": true
+    },
+    {
+      "id": "sports",
+      "image_url": "/category-images/sports.jpg",
+      "image_alt": "传统体育、游艺与杂技类别代表图：太极拳",
+      "image_credit": "Hebert Santos / Pexels License",
+      "image_source_url": "https://www.pexels.com/photo/man-in-black-outfit-practicing-tai-chi-8461244/",
+      "download_url": "https://images.pexels.com/photos/8461244/pexels-photo-8461244.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "license_url": "https://www.pexels.com/license/",
+      "downloaded_at": "2026-10-25",
+      "representative_only": true
+    },
+    {
+      "id": "fine_arts",
+      "image_url": "/category-images/fine_arts.jpg",
+      "image_alt": "传统美术类别代表图：书法",
+      "image_credit": "Mateusz Walendzik / Pexels License",
+      "image_source_url": "https://www.pexels.com/photo/men-doing-chinese-calligraphy-15267457/",
+      "download_url": "https://images.pexels.com/photos/15267457/pexels-photo-15267457.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "license_url": "https://www.pexels.com/license/",
+      "downloaded_at": "2026-10-25",
+      "representative_only": true
+    },
+    {
+      "id": "crafts",
+      "image_url": "/category-images/crafts.jpg",
+      "image_alt": "传统技艺类别意象图：瓷器茶具",
+      "image_credit": "Nguyen Huy / Pexels License",
+      "image_source_url": "https://www.pexels.com/photo/traditional-teapot-and-cups-with-patterns-14872561/",
+      "download_url": "https://images.pexels.com/photos/14872561/pexels-photo-14872561.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "license_url": "https://www.pexels.com/license/",
+      "downloaded_at": "2026-10-25",
+      "representative_only": true
+    },
+    {
+      "id": "medicine",
+      "image_url": "/category-images/medicine.jpg",
+      "image_alt": "传统医药类别代表图：中药材",
+      "image_credit": "Chinese Medicine Podcast Podcast / Pexels License",
+      "image_source_url": "https://www.pexels.com/photo/close-up-photo-of-traditional-chinese-medicine-12809556/",
+      "download_url": "https://images.pexels.com/photos/12809556/pexels-photo-12809556.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "license_url": "https://www.pexels.com/license/",
+      "downloaded_at": "2026-10-25",
+      "representative_only": true
+    },
+    {
+      "id": "customs",
+      "image_url": "/category-images/customs.jpg",
+      "image_alt": "民俗类别代表图：节庆灯饰",
+      "image_credit": "Kai-Chieh Chan / Pexels License",
+      "image_source_url": "https://www.pexels.com/photo/dragon-festival-2771809/",
+      "download_url": "https://images.pexels.com/photos/2771809/pexels-photo-2771809.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "license_url": "https://www.pexels.com/license/",
+      "downloaded_at": "2026-10-25",
+      "representative_only": true
+    }
+  ]
+}

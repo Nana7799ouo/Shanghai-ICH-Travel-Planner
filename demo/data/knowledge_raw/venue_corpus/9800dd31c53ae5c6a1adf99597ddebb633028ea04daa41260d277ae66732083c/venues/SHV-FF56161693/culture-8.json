@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-FF56161693-7b7f85843d",
+    "venue_id": "SHV-FF56161693",
+    "project_id": "",
+    "title": "静安非遗会客厅：文化背景资料",
+    "url": "https://www.jingan.gov.cn/rmtzx/003008/003008006/20250212/349973c8-4d64-470b-a232-19476816b94d.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.967398+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页记载静安非遗会客厅集中展示静安区48项国家级、市级和区级非遗项目，涵盖传统技艺、传统美术、传统戏剧、民俗及传统医药等类别。\n页面介绍展陈中的盘扣作品《百年静安》，由龙凤旗袍手工制作技艺保护单位原创，以盘扣工艺塑出静安地标与文化品牌标识形状。",
+    "sha256": "1402b0434ff55bda1b268605da97835f338893453ed3461880880c3eea4a3d4d",
+    "source_sha256": "f8364ba5cc9f90046acb6a77d13ce422751ccbd68ec1325fffaa37a7759f6e32",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 8,
+      "original_url": "https://www.jingan.gov.cn/rmtzx/003008/003008006/20250212/349973c8-4d64-470b-a232-19476816b94d.html",
+      "content_url": "https://www.jingan.gov.cn/rmtzx/003008/003008006/20250212/349973c8-4d64-470b-a232-19476816b94d.html",
+      "original_title": "一站式体验48项非遗项目  过“非遗版”春节，来静安非遗会客厅逛逛静安-媒体话静安-详细页",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "全新的非遗会客厅集中展示了静安区48项国家级、市级和区级非遗项目。",
+        "《百年静安》是由国家级非遗龙凤旗袍手工制作技艺保护单位上海龙凤中式服装有限公司原创的一幅盘扣作品。"
+      ],
+      "identity_evidence": "静安非遗会客厅位于静安区文化馆三楼。全新的非遗会客厅集中展示了静安区48项国家级、市级和区级非遗项目。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-FF56161693-7b7f85843d",
+    "venue_id": "SHV-FF56161693",
+    "project_id": "",
+    "title": "Cultural background: 静安非遗会客厅",
+    "url": "https://www.jingan.gov.cn/rmtzx/003008/003008006/20250212/349973c8-4d64-470b-a232-19476816b94d.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.967398+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that the hall displays 48 Jing'an district intangible heritage items at national, municipal and district levels, covering traditional craft, fine art, drama, folk custom and medicine.\nThe page describes a pan-kou button artwork, \"A Century of Jing'an\", made by the protection unit of the Longfeng qipao craft, whose button-work shapes depict Jing'an landmarks and cultural brand logos.",
+    "sha256": "1402b0434ff55bda1b268605da97835f338893453ed3461880880c3eea4a3d4d",
+    "source_sha256": "f8364ba5cc9f90046acb6a77d13ce422751ccbd68ec1325fffaa37a7759f6e32",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 8,
+      "original_url": "https://www.jingan.gov.cn/rmtzx/003008/003008006/20250212/349973c8-4d64-470b-a232-19476816b94d.html",
+      "content_url": "https://www.jingan.gov.cn/rmtzx/003008/003008006/20250212/349973c8-4d64-470b-a232-19476816b94d.html",
+      "original_title": "一站式体验48项非遗项目  过“非遗版”春节，来静安非遗会客厅逛逛静安-媒体话静安-详细页",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "全新的非遗会客厅集中展示了静安区48项国家级、市级和区级非遗项目。",
+        "《百年静安》是由国家级非遗龙凤旗袍手工制作技艺保护单位上海龙凤中式服装有限公司原创的一幅盘扣作品。"
+      ],
+      "identity_evidence": "静安非遗会客厅位于静安区文化馆三楼。全新的非遗会客厅集中展示了静安区48项国家级、市级和区级非遗项目。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页记载静安非遗会客厅集中展示静安区48项国家级、市级和区级非遗项目，涵盖传统技艺、传统美术、传统戏剧、民俗及传统医药等类别。",
+      "en": "The page records that the hall displays 48 Jing'an district intangible heritage items at national, municipal and district levels, covering traditional craft, fine art, drama, folk custom and medicine.",
+      "support": "全新的非遗会客厅集中展示了静安区48项国家级、市级和区级非遗项目。"
+    },
+    {
+      "zh": "页面介绍展陈中的盘扣作品《百年静安》，由龙凤旗袍手工制作技艺保护单位原创，以盘扣工艺塑出静安地标与文化品牌标识形状。",
+      "en": "The page describes a pan-kou button artwork, \"A Century of Jing'an\", made by the protection unit of the Longfeng qipao craft, whose button-work shapes depict Jing'an landmarks and cultural brand logos.",
+      "support": "《百年静安》是由国家级非遗龙凤旗袍手工制作技艺保护单位上海龙凤中式服装有限公司原创的一幅盘扣作品。"
+    }
+  ]
+}

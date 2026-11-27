@@ -1,0 +1,79 @@
+{
+  "document": {
+    "id": "VCORP-SHV-8474884EC6-0b49dc6172",
+    "venue_id": "SHV-8474884EC6",
+    "project_id": "",
+    "title": "嘉定竹刻博物馆：文化背景资料",
+    "url": "https://www.sohu.com/a/1082199478_120244154",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.087630+00:00",
+    "kind": "venue_culture",
+    "scope": "general_project_background",
+    "text": "关联技艺一般文化背景，不证明该场馆历史或现有服务。\n嘉定竹刻发轫于明代“三朱”，延续五百年，以刀工细腻、意蕴清雅著称，被视为江南文人工艺代表。\n2006年，嘉定竹刻入选首批国家级非物质文化遗产名录，成为受保护的传统工艺项目。",
+    "sha256": "2a78a67d8dbe1882dc7cc001468414e5866127f77299dc5b461b8685f74140bb",
+    "source_sha256": "15b486dccfd9583155b8f7b9cf3fec8707861ba6d6895af7e8132c8a1a97615c",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "source_table_recorded",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 73,
+      "original_url": "https://www.sohu.com/a/1082199478_120244154",
+      "content_url": "https://www.sohu.com/a/1082199478_120244154",
+      "original_title": "百件竹刻珍品免费看，就在嘉定博物馆_展览_当代_江南多",
+      "summary_scope": "general_project_background",
+      "source_witnesses": [
+        "嘉定竹刻发轫于明代“三朱”，五百年薪火相传，刀工细腻、意蕴清雅，为江南文人工艺之翘楚",
+        "2006年，嘉定竹刻入选首批国家级非物质文化遗产名录"
+      ],
+      "identity_evidence": "嘉定竹刻发轫于明代“三朱”，五百年薪火相传"
+    },
+    "related_venue_id": "SHV-8474884EC6"
+  },
+  "english": {
+    "id": "VCORP-SHV-8474884EC6-0b49dc6172",
+    "venue_id": "SHV-8474884EC6",
+    "project_id": "",
+    "title": "Cultural background: 嘉定竹刻博物馆",
+    "url": "https://www.sohu.com/a/1082199478_120244154",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.087630+00:00",
+    "kind": "venue_culture",
+    "scope": "general_project_background",
+    "text": "Related craft background; not evidence of this venue history or current services.\nJiading bamboo carving traces its origins to the Ming dynasty's \"Three Zhu\" and has continued for five hundred years, known for fine knife work and elegant literati character as a representative Jiangnan literati craft.\nIn 2006, Jiading bamboo carving was included in the first batch of national intangible cultural heritage, becoming a protected traditional craft.",
+    "sha256": "2a78a67d8dbe1882dc7cc001468414e5866127f77299dc5b461b8685f74140bb",
+    "source_sha256": "15b486dccfd9583155b8f7b9cf3fec8707861ba6d6895af7e8132c8a1a97615c",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "source_table_recorded",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 73,
+      "original_url": "https://www.sohu.com/a/1082199478_120244154",
+      "content_url": "https://www.sohu.com/a/1082199478_120244154",
+      "original_title": "百件竹刻珍品免费看，就在嘉定博物馆_展览_当代_江南多",
+      "summary_scope": "general_project_background",
+      "source_witnesses": [
+        "嘉定竹刻发轫于明代“三朱”，五百年薪火相传，刀工细腻、意蕴清雅，为江南文人工艺之翘楚",
+        "2006年，嘉定竹刻入选首批国家级非物质文化遗产名录"
+      ],
+      "identity_evidence": "嘉定竹刻发轫于明代“三朱”，五百年薪火相传"
+    },
+    "related_venue_id": "SHV-8474884EC6",
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "嘉定竹刻发轫于明代“三朱”，延续五百年，以刀工细腻、意蕴清雅著称，被视为江南文人工艺代表。",
+      "en": "Jiading bamboo carving traces its origins to the Ming dynasty's \"Three Zhu\" and has continued for five hundred years, known for fine knife work and elegant literati character as a representative Jiangnan literati craft.",
+      "support": "嘉定竹刻发轫于明代“三朱”，五百年薪火相传，刀工细腻、意蕴清雅，为江南文人工艺之翘楚"
+    },
+    {
+      "zh": "2006年，嘉定竹刻入选首批国家级非物质文化遗产名录，成为受保护的传统工艺项目。",
+      "en": "In 2006, Jiading bamboo carving was included in the first batch of national intangible cultural heritage, becoming a protected traditional craft.",
+      "support": "2006年，嘉定竹刻入选首批国家级非物质文化遗产名录"
+    }
+  ]
+}

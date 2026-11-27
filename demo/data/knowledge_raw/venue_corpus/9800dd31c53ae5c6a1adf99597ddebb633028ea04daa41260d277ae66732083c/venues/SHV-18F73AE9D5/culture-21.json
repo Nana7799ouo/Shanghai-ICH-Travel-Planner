@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-18F73AE9D5-c57b580348",
+    "venue_id": "SHV-18F73AE9D5",
+    "project_id": "",
+    "title": "锦囊妙馆：文化背景资料",
+    "url": "https://www.sohu.com/a/525376992_120823584",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.990396+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面记载，虎年新春“锦囊妙馆”在闵行区新虹街道社区文化活动中心全新亮相。\n页面记载，“观”区设香囊墙，选取180种不同款式香囊，形态从动物到水果，材质从丝质到木质；社区非遗香囊传承人陈杏芝在此讲解香囊知识。",
+    "sha256": "cc8cc05eb69a20d89bf43956cce2a51606e97431245b7626756859eb068c3f4f",
+    "source_sha256": "e743263be213d4cb8338c54d215f06ad4f44d8f2bed06191b3245143610f9e7f",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 21,
+      "original_url": "https://www.sohu.com/a/525376992_120823584",
+      "content_url": "https://www.sohu.com/a/525376992_120823584",
+      "original_title": "闵行新虹街道有个“锦囊妙馆”，“五感”式沉浸体验非遗香囊_文化_传承_陈杏芝",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "虎年新春，一个充满创意的“锦囊妙馆”，在闵行区新虹街道社区文化活动中心全新亮相。",
+        "“观”字区是一整面香囊墙，选取了180种不同款式的香囊，形态从动物到水果，材质从丝质到木质，社区非遗香囊传承人陈杏芝在这里向市民讲解香囊相关知识。"
+      ],
+      "identity_evidence": "虎年新春，一个充满创意的“锦囊妙馆”，在闵行区新虹街道社区文化活动中心全新亮相"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-18F73AE9D5-c57b580348",
+    "venue_id": "SHV-18F73AE9D5",
+    "project_id": "",
+    "title": "Cultural background: 锦囊妙馆",
+    "url": "https://www.sohu.com/a/525376992_120823584",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.990396+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that the “Jin Nang Miao Guan” opened during a Tiger Year Spring Festival at the Xinhong Subdistrict Community Cultural Activity Center in Minhang.\nThe page records that the “viewing” area has a sachet wall with 180 different styles, ranging from animal to fruit shapes and silk to wooden materials; community intangible cultural heritage sachet inheritor Chen Xingzhi explained sachet knowledge there.",
+    "sha256": "cc8cc05eb69a20d89bf43956cce2a51606e97431245b7626756859eb068c3f4f",
+    "source_sha256": "e743263be213d4cb8338c54d215f06ad4f44d8f2bed06191b3245143610f9e7f",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 21,
+      "original_url": "https://www.sohu.com/a/525376992_120823584",
+      "content_url": "https://www.sohu.com/a/525376992_120823584",
+      "original_title": "闵行新虹街道有个“锦囊妙馆”，“五感”式沉浸体验非遗香囊_文化_传承_陈杏芝",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "虎年新春，一个充满创意的“锦囊妙馆”，在闵行区新虹街道社区文化活动中心全新亮相。",
+        "“观”字区是一整面香囊墙，选取了180种不同款式的香囊，形态从动物到水果，材质从丝质到木质，社区非遗香囊传承人陈杏芝在这里向市民讲解香囊相关知识。"
+      ],
+      "identity_evidence": "虎年新春，一个充满创意的“锦囊妙馆”，在闵行区新虹街道社区文化活动中心全新亮相"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面记载，虎年新春“锦囊妙馆”在闵行区新虹街道社区文化活动中心全新亮相。",
+      "en": "The page records that the “Jin Nang Miao Guan” opened during a Tiger Year Spring Festival at the Xinhong Subdistrict Community Cultural Activity Center in Minhang.",
+      "support": "虎年新春，一个充满创意的“锦囊妙馆”，在闵行区新虹街道社区文化活动中心全新亮相。"
+    },
+    {
+      "zh": "页面记载，“观”区设香囊墙，选取180种不同款式香囊，形态从动物到水果，材质从丝质到木质；社区非遗香囊传承人陈杏芝在此讲解香囊知识。",
+      "en": "The page records that the “viewing” area has a sachet wall with 180 different styles, ranging from animal to fruit shapes and silk to wooden materials; community intangible cultural heritage sachet inheritor Chen Xingzhi explained sachet knowledge there.",
+      "support": "“观”字区是一整面香囊墙，选取了180种不同款式的香囊，形态从动物到水果，材质从丝质到木质，社区非遗香囊传承人陈杏芝在这里向市民讲解香囊相关知识。"
+    }
+  ]
+}

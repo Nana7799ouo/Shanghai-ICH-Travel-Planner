@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-EA643AE368-99e1ff0848",
+    "venue_id": "SHV-EA643AE368",
+    "project_id": "",
+    "title": "虹桥香事馆：文化背景资料",
+    "url": "https://www.sohu.com/a/322590782_120051764",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.101642+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "虹桥香事馆举行开馆仪式，首场香席设六席，司香人由江南文人传统香事非遗传承人吴清的弟子担任。\n页面记载，虹桥香事馆将炉瓶三事成套展出，以更真实地还原这类熏香用具原本的使用状态。",
+    "sha256": "784b1ac02daebb24aa2d4ed615edabe66571b59413ec7ce7184a374a4534b5cb",
+    "source_sha256": "fe8709eff2799b7dd29b78e895cf91ae04a2c34abeeb3d43222db86d6aaeed3c",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 79,
+      "original_url": "https://www.sohu.com/a/322590782_120051764",
+      "content_url": "https://www.sohu.com/a/322590782_120051764",
+      "original_title": "首座江南文人香事非遗体验馆虹桥香事馆开馆 | 文化传家_吴清",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "长宁非遗传承体验中心虹桥香事馆开馆仪式”，香事馆首场香席排了六席，司香人都是长宁区江南文人传统香事非遗传承人吴清先生的弟子。",
+        "在虹桥香事馆中，炉瓶三事被成套展出，更真实地还原了其原本的使用状态。"
+      ],
+      "identity_evidence": "长宁区在新虹桥中心花园举行了“中国文化和自然遗产日”长宁专场活动暨“长宁非遗传承体验中心虹桥香事馆开馆仪式”"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-EA643AE368-99e1ff0848",
+    "venue_id": "SHV-EA643AE368",
+    "project_id": "",
+    "title": "Cultural background: 虹桥香事馆",
+    "url": "https://www.sohu.com/a/322590782_120051764",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.101642+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "Hongqiao Incense Culture Hall held its opening ceremony; its first incense gathering had six seats, with disciples of Wu Qing, a inheritor of Jiangnan literati incense traditions, as incense attendants.\nThe page records that Hongqiao Incense Culture Hall displayed “stove, vase, and three items” incense sets together, more faithfully restoring their original use context.",
+    "sha256": "784b1ac02daebb24aa2d4ed615edabe66571b59413ec7ce7184a374a4534b5cb",
+    "source_sha256": "fe8709eff2799b7dd29b78e895cf91ae04a2c34abeeb3d43222db86d6aaeed3c",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 79,
+      "original_url": "https://www.sohu.com/a/322590782_120051764",
+      "content_url": "https://www.sohu.com/a/322590782_120051764",
+      "original_title": "首座江南文人香事非遗体验馆虹桥香事馆开馆 | 文化传家_吴清",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "长宁非遗传承体验中心虹桥香事馆开馆仪式”，香事馆首场香席排了六席，司香人都是长宁区江南文人传统香事非遗传承人吴清先生的弟子。",
+        "在虹桥香事馆中，炉瓶三事被成套展出，更真实地还原了其原本的使用状态。"
+      ],
+      "identity_evidence": "长宁区在新虹桥中心花园举行了“中国文化和自然遗产日”长宁专场活动暨“长宁非遗传承体验中心虹桥香事馆开馆仪式”"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "虹桥香事馆举行开馆仪式，首场香席设六席，司香人由江南文人传统香事非遗传承人吴清的弟子担任。",
+      "en": "Hongqiao Incense Culture Hall held its opening ceremony; its first incense gathering had six seats, with disciples of Wu Qing, a inheritor of Jiangnan literati incense traditions, as incense attendants.",
+      "support": "长宁非遗传承体验中心虹桥香事馆开馆仪式”，香事馆首场香席排了六席，司香人都是长宁区江南文人传统香事非遗传承人吴清先生的弟子。"
+    },
+    {
+      "zh": "页面记载，虹桥香事馆将炉瓶三事成套展出，以更真实地还原这类熏香用具原本的使用状态。",
+      "en": "The page records that Hongqiao Incense Culture Hall displayed “stove, vase, and three items” incense sets together, more faithfully restoring their original use context.",
+      "support": "在虹桥香事馆中，炉瓶三事被成套展出，更真实地还原了其原本的使用状态。"
+    }
+  ]
+}

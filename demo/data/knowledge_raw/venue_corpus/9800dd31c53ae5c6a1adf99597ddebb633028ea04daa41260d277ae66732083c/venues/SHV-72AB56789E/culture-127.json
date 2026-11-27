@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-72AB56789E-9eaba9f5fd",
+    "venue_id": "SHV-72AB56789E",
+    "project_id": "",
+    "title": "上海市陆行中学南校（江南丝竹非遗传承点）：文化背景资料",
+    "url": "https://www.sohu.com/a/667447987_121286085",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.191057+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页报道，陆行南校“陆南之春”音乐会中，校丝竹乐团、丝竹乐队和古筝社团登台演奏多首经典曲目。\n音乐会期间，江南丝竹市级传承人周乐向学校赠送《周氏江南丝竹百年传谱》，供校丝竹乐团作教学用书。",
+    "sha256": "255eb6674f19584fdd5308e1c1c0b68b01a129c7164378db354d7af28a98abfa",
+    "source_sha256": "edc5052042fadc539e8930f099d38446ea26529a2cdf1660d91b7f68ef4c68f9",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 127,
+      "original_url": "https://www.sohu.com/a/667447987_121286085",
+      "content_url": "https://www.sohu.com/a/667447987_121286085",
+      "original_title": "陆行南校丝竹悠扬传承非遗_文化_江南_浦东新区",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "陆行南校丝竹乐团、丝竹乐队、古筝社团等分别献上了《春华秋实》《剪羊毛》《春暖山寨》《开元盛世》《月是故乡明》等经典曲目。",
+        "江南丝竹市级传承人、著名作曲家、琵琶演奏家、周皓先生之子周乐，向学校赠书《周氏江南丝竹百年传谱》，作为校丝竹乐团的教学用书。"
+      ],
+      "identity_evidence": "陆行南校全面普及丝竹教育"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-72AB56789E-9eaba9f5fd",
+    "venue_id": "SHV-72AB56789E",
+    "project_id": "",
+    "title": "Cultural background: 上海市陆行中学南校（江南丝竹非遗传承点）",
+    "url": "https://www.sohu.com/a/667447987_121286085",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.191057+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page reported that at Luhang South School’s “Lunan Spring” concert, the school’s sizhu orchestra, sizhu band, and guzheng club performed several classic pieces.\nDuring the concert, Zhou Le, a municipal inheritor of Jiangnan sizhu, presented the school with Zhou Family’s Century-Old Jiangnan Sizhu Scores for use as teaching material by its sizhu orchestra.",
+    "sha256": "255eb6674f19584fdd5308e1c1c0b68b01a129c7164378db354d7af28a98abfa",
+    "source_sha256": "edc5052042fadc539e8930f099d38446ea26529a2cdf1660d91b7f68ef4c68f9",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 127,
+      "original_url": "https://www.sohu.com/a/667447987_121286085",
+      "content_url": "https://www.sohu.com/a/667447987_121286085",
+      "original_title": "陆行南校丝竹悠扬传承非遗_文化_江南_浦东新区",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "陆行南校丝竹乐团、丝竹乐队、古筝社团等分别献上了《春华秋实》《剪羊毛》《春暖山寨》《开元盛世》《月是故乡明》等经典曲目。",
+        "江南丝竹市级传承人、著名作曲家、琵琶演奏家、周皓先生之子周乐，向学校赠书《周氏江南丝竹百年传谱》，作为校丝竹乐团的教学用书。"
+      ],
+      "identity_evidence": "陆行南校全面普及丝竹教育"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页报道，陆行南校“陆南之春”音乐会中，校丝竹乐团、丝竹乐队和古筝社团登台演奏多首经典曲目。",
+      "en": "The page reported that at Luhang South School’s “Lunan Spring” concert, the school’s sizhu orchestra, sizhu band, and guzheng club performed several classic pieces.",
+      "support": "陆行南校丝竹乐团、丝竹乐队、古筝社团等分别献上了《春华秋实》《剪羊毛》《春暖山寨》《开元盛世》《月是故乡明》等经典曲目。"
+    },
+    {
+      "zh": "音乐会期间，江南丝竹市级传承人周乐向学校赠送《周氏江南丝竹百年传谱》，供校丝竹乐团作教学用书。",
+      "en": "During the concert, Zhou Le, a municipal inheritor of Jiangnan sizhu, presented the school with Zhou Family’s Century-Old Jiangnan Sizhu Scores for use as teaching material by its sizhu orchestra.",
+      "support": "江南丝竹市级传承人、著名作曲家、琵琶演奏家、周皓先生之子周乐，向学校赠书《周氏江南丝竹百年传谱》，作为校丝竹乐团的教学用书。"
+    }
+  ]
+}

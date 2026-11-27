@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-2525E4E371-cc9194b792",
+    "venue_id": "SHV-2525E4E371",
+    "project_id": "",
+    "title": "上海大世界：文化背景资料",
+    "url": "https://baike.baidu.com/item/%E5%A4%A7%E4%B8%96%E7%95%8C%E6%B8%B8%E4%B9%90%E5%9C%BA/8553637",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.051995+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面记载，大世界游乐场始建于1917年，由实业家黄楚九创办，被誉为“远东第一游乐场”。\n页面称大世界游乐场是近代上海文化生活与经济发展的历史缩影，也是海派文化起源及非遗活态传承的载体。",
+    "sha256": "90b0e2b06c4e2a8b7d1643d8ae261924a3d2098d91a330f82890d3fb921df6ab",
+    "source_sha256": "f480d8e860235394c8ddf0c12158b236a53c56c4e9a2b69cb82f67528ca9b6a4",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 53,
+      "original_url": "https://baike.baidu.com/item/%E5%A4%A7%E4%B8%96%E7%95%8C%E6%B8%B8%E4%B9%90%E5%9C%BA/8553637",
+      "content_url": "https://bkso.baidu.com/item/%E5%A4%A7%E4%B8%96%E7%95%8C%E6%B8%B8%E4%B9%90%E5%9C%BA/8553637",
+      "original_title": "大世界游乐场_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "始建于民国六年（1917年），由近代上海实业家黄楚九创办，被誉为“远东第一游乐场",
+        "大世界游乐场是近代上海文化生活、经济发展的历史缩影，同时也是上海海派文化起源与‌非遗活态传承载体"
+      ],
+      "identity_evidence": "大世界游乐场（英文名：The Great World Entertainment Center），位于上海市黄浦区西藏南路1号，始建于民国六年（1917年），由近代上海实业家黄楚九创办"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-2525E4E371-cc9194b792",
+    "venue_id": "SHV-2525E4E371",
+    "project_id": "",
+    "title": "Cultural background: 上海大世界",
+    "url": "https://baike.baidu.com/item/%E5%A4%A7%E4%B8%96%E7%95%8C%E6%B8%B8%E4%B9%90%E5%9C%BA/8553637",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.051995+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that the Great World amusement park was founded in 1917 by businessman Huang Chujiu and was known as the \"No. 1 amusement park in the Far East.\"\nThe page describes it as a historical microcosm of modern Shanghai's cultural and economic life and a carrier of Shanghai-style culture and living intangible-heritage transmission.",
+    "sha256": "90b0e2b06c4e2a8b7d1643d8ae261924a3d2098d91a330f82890d3fb921df6ab",
+    "source_sha256": "f480d8e860235394c8ddf0c12158b236a53c56c4e9a2b69cb82f67528ca9b6a4",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 53,
+      "original_url": "https://baike.baidu.com/item/%E5%A4%A7%E4%B8%96%E7%95%8C%E6%B8%B8%E4%B9%90%E5%9C%BA/8553637",
+      "content_url": "https://bkso.baidu.com/item/%E5%A4%A7%E4%B8%96%E7%95%8C%E6%B8%B8%E4%B9%90%E5%9C%BA/8553637",
+      "original_title": "大世界游乐场_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "始建于民国六年（1917年），由近代上海实业家黄楚九创办，被誉为“远东第一游乐场",
+        "大世界游乐场是近代上海文化生活、经济发展的历史缩影，同时也是上海海派文化起源与‌非遗活态传承载体"
+      ],
+      "identity_evidence": "大世界游乐场（英文名：The Great World Entertainment Center），位于上海市黄浦区西藏南路1号，始建于民国六年（1917年），由近代上海实业家黄楚九创办"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面记载，大世界游乐场始建于1917年，由实业家黄楚九创办，被誉为“远东第一游乐场”。",
+      "en": "The page records that the Great World amusement park was founded in 1917 by businessman Huang Chujiu and was known as the \"No. 1 amusement park in the Far East.\"",
+      "support": "始建于民国六年（1917年），由近代上海实业家黄楚九创办，被誉为“远东第一游乐场"
+    },
+    {
+      "zh": "页面称大世界游乐场是近代上海文化生活与经济发展的历史缩影，也是海派文化起源及非遗活态传承的载体。",
+      "en": "The page describes it as a historical microcosm of modern Shanghai's cultural and economic life and a carrier of Shanghai-style culture and living intangible-heritage transmission.",
+      "support": "大世界游乐场是近代上海文化生活、经济发展的历史缩影，同时也是上海海派文化起源与‌非遗活态传承载体"
+    }
+  ]
+}

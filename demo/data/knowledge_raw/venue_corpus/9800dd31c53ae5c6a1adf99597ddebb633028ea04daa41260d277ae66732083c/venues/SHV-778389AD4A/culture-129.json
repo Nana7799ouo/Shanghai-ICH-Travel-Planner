@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-778389AD4A-1b562c9983",
+    "venue_id": "SHV-778389AD4A",
+    "project_id": "",
+    "title": "明珠湖公园麦秸秆画体验点：文化背景资料",
+    "url": "https://www.thepaper.cn/newsDetail_forward_32229417",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.195065+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面记载，明珠湖公园西岸中部的鱼类标本馆陈列从明珠湖采集的数十种主要鱼类和鸟类标本，直观展示景区生物种类。\n网页曾报道，西沙明珠湖景区研学活动中开设秸秆画制作课，老师介绍麦秸秆画是中国独有的特色工艺品之一。",
+    "sha256": "fa0d08e05e38a7a05693952e0b938abaf1f1de30dddb351d0f086449ef2f0a15",
+    "source_sha256": "254806144650492261af42192157c361c5ff935653095ed12c1aaf038e4f3819",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 129,
+      "original_url": "https://www.thepaper.cn/newsDetail_forward_32229417",
+      "content_url": "https://www.thepaper.cn/newsDetail_forward_32229417",
+      "original_title": "割芦苇、制作秸秆画、亲近大雁……崇明这场生态研学太赞了！_澎湃号·政务_澎湃新闻-The Paper",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "随后步入位于明珠湖公园西岸中部的鱼类标本馆进行参观。馆内陈列有从明珠湖采集的数十种主要鱼类标本和鸟类标本",
+        "一堂秸秆画制作课，再次让孩子们大开眼界。课堂上，专业老师向大家介绍非遗秸秆画的制作方法：“麦秸秆画是中国独有的特色工艺品之一。"
+      ],
+      "identity_evidence": "西沙明珠湖景区由明珠湖公园和西沙国家湿地公园共同组成"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-778389AD4A-1b562c9983",
+    "venue_id": "SHV-778389AD4A",
+    "project_id": "",
+    "title": "Cultural background: 明珠湖公园麦秸秆画体验点",
+    "url": "https://www.thepaper.cn/newsDetail_forward_32229417",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.195065+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that the fish specimen museum in central-west Mingzhu Lake Park displays dozens of main fish and bird specimens collected from the lake, presenting the area's biodiversity.\nThe page once reported that a straw-painting class during a study activity at Xisha Mingzhu Lake Scenic Area introduced wheat-straw painting as one of China's unique crafts.",
+    "sha256": "fa0d08e05e38a7a05693952e0b938abaf1f1de30dddb351d0f086449ef2f0a15",
+    "source_sha256": "254806144650492261af42192157c361c5ff935653095ed12c1aaf038e4f3819",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 129,
+      "original_url": "https://www.thepaper.cn/newsDetail_forward_32229417",
+      "content_url": "https://www.thepaper.cn/newsDetail_forward_32229417",
+      "original_title": "割芦苇、制作秸秆画、亲近大雁……崇明这场生态研学太赞了！_澎湃号·政务_澎湃新闻-The Paper",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "随后步入位于明珠湖公园西岸中部的鱼类标本馆进行参观。馆内陈列有从明珠湖采集的数十种主要鱼类标本和鸟类标本",
+        "一堂秸秆画制作课，再次让孩子们大开眼界。课堂上，专业老师向大家介绍非遗秸秆画的制作方法：“麦秸秆画是中国独有的特色工艺品之一。"
+      ],
+      "identity_evidence": "西沙明珠湖景区由明珠湖公园和西沙国家湿地公园共同组成"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面记载，明珠湖公园西岸中部的鱼类标本馆陈列从明珠湖采集的数十种主要鱼类和鸟类标本，直观展示景区生物种类。",
+      "en": "The page records that the fish specimen museum in central-west Mingzhu Lake Park displays dozens of main fish and bird specimens collected from the lake, presenting the area's biodiversity.",
+      "support": "随后步入位于明珠湖公园西岸中部的鱼类标本馆进行参观。馆内陈列有从明珠湖采集的数十种主要鱼类标本和鸟类标本"
+    },
+    {
+      "zh": "网页曾报道，西沙明珠湖景区研学活动中开设秸秆画制作课，老师介绍麦秸秆画是中国独有的特色工艺品之一。",
+      "en": "The page once reported that a straw-painting class during a study activity at Xisha Mingzhu Lake Scenic Area introduced wheat-straw painting as one of China's unique crafts.",
+      "support": "一堂秸秆画制作课，再次让孩子们大开眼界。课堂上，专业老师向大家介绍非遗秸秆画的制作方法：“麦秸秆画是中国独有的特色工艺品之一。"
+    }
+  ]
+}

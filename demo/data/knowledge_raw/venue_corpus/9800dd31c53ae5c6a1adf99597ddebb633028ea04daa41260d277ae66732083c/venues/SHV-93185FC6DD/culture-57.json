@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-93185FC6DD-85bf0f04f2",
+    "venue_id": "SHV-93185FC6DD",
+    "project_id": "",
+    "title": "上海阳刚民间音乐馆：文化背景资料",
+    "url": "https://news.qq.com/rain/a/20250401A05DVK00",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.060994+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页报道，杨刚于2010年决定把部分厂房改造为民间音乐馆，承担崇明非遗文化传播与教育角色。\n馆内设瀛洲古调展示区，页面称其陈列珍贵琵琶乐器、乐谱手稿，并用多媒体呈现崇明派琵琶艺术。",
+    "sha256": "05ab0c9cb2e610e2f1187082d96c678ab9c873d59e224073e21bb901415443fb",
+    "source_sha256": "786838ea3e2237119fd43dd8fd828cabe79df1f1cc453fa21b936b0878c422cd",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 57,
+      "original_url": "https://news.qq.com/rain/a/20250401A05DVK00",
+      "content_url": "https://news.qq.com/rain/a/20250401A05DVK00",
+      "original_title": "非遗传承｜瀛洲有乡贤，崇明扬古音——杨刚和他的阳刚民间音乐馆_腾讯新闻",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2010年，杨刚决定将部分厂房改造为民间音乐馆，这一决定不仅意味着他需要投入大量资金，更意味着他将承担起一个全新的角色——非遗文化的传播者和教育者。",
+        "特别设立了瀛洲古调展示区，不仅展示了珍贵的琵琶乐器、乐谱手稿，还通过多媒体手段，让观众能够身临其境地感受瀛洲古调的韵味。"
+      ],
+      "identity_evidence": "探寻位于崇明岛西部的一处静谧之地——阳刚民间音乐馆。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-93185FC6DD-85bf0f04f2",
+    "venue_id": "SHV-93185FC6DD",
+    "project_id": "",
+    "title": "Cultural background: 上海阳刚民间音乐馆",
+    "url": "https://news.qq.com/rain/a/20250401A05DVK00",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.060994+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page reports that Yang Gang decided in 2010 to convert part of a factory into a folk music museum, taking on a role in transmitting and teaching Chongming intangible heritage.\nThe museum includes a Yingzhou gudiao display area that, according to the page, exhibits precious pipa instruments and manuscript scores and uses multimedia to present Chongming-school pipa art.",
+    "sha256": "05ab0c9cb2e610e2f1187082d96c678ab9c873d59e224073e21bb901415443fb",
+    "source_sha256": "786838ea3e2237119fd43dd8fd828cabe79df1f1cc453fa21b936b0878c422cd",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 57,
+      "original_url": "https://news.qq.com/rain/a/20250401A05DVK00",
+      "content_url": "https://news.qq.com/rain/a/20250401A05DVK00",
+      "original_title": "非遗传承｜瀛洲有乡贤，崇明扬古音——杨刚和他的阳刚民间音乐馆_腾讯新闻",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2010年，杨刚决定将部分厂房改造为民间音乐馆，这一决定不仅意味着他需要投入大量资金，更意味着他将承担起一个全新的角色——非遗文化的传播者和教育者。",
+        "特别设立了瀛洲古调展示区，不仅展示了珍贵的琵琶乐器、乐谱手稿，还通过多媒体手段，让观众能够身临其境地感受瀛洲古调的韵味。"
+      ],
+      "identity_evidence": "探寻位于崇明岛西部的一处静谧之地——阳刚民间音乐馆。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页报道，杨刚于2010年决定把部分厂房改造为民间音乐馆，承担崇明非遗文化传播与教育角色。",
+      "en": "The page reports that Yang Gang decided in 2010 to convert part of a factory into a folk music museum, taking on a role in transmitting and teaching Chongming intangible heritage.",
+      "support": "2010年，杨刚决定将部分厂房改造为民间音乐馆，这一决定不仅意味着他需要投入大量资金，更意味着他将承担起一个全新的角色——非遗文化的传播者和教育者。"
+    },
+    {
+      "zh": "馆内设瀛洲古调展示区，页面称其陈列珍贵琵琶乐器、乐谱手稿，并用多媒体呈现崇明派琵琶艺术。",
+      "en": "The museum includes a Yingzhou gudiao display area that, according to the page, exhibits precious pipa instruments and manuscript scores and uses multimedia to present Chongming-school pipa art.",
+      "support": "特别设立了瀛洲古调展示区，不仅展示了珍贵的琵琶乐器、乐谱手稿，还通过多媒体手段，让观众能够身临其境地感受瀛洲古调的韵味。"
+    }
+  ]
+}

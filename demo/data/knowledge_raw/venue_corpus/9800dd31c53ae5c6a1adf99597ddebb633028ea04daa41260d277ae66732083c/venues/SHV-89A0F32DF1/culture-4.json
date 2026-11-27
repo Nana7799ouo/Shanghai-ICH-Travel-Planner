@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-89A0F32DF1-eb9cfb6d2d",
+    "venue_id": "SHV-89A0F32DF1",
+    "project_id": "",
+    "title": "浦东非遗体验馆：文化背景资料",
+    "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.961395+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面介绍，浦东非遗体验馆内融合浦东新区84项非遗项目，包括国家级8项、市级38项、区级38项。\n同一页面记载，馆内借助互动装置、微缩场景、全息投影等声、光、电设备，为游客提供沉浸式非遗体验。",
+    "sha256": "9a4cbd68c10c57e4ce02ea7b6382d320d3e889fd9ff219d85514af54d92be418",
+    "source_sha256": "963bb6709bb3234e9033510196eb9bf251e429b672a1dce66ac500b014d4f76c",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 4,
+      "original_url": "https://zhuanlan.zhihu.com/p/648952209",
+      "content_url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+      "original_title": "8月，“上海非遗展馆学子行”活动精彩不断_文博资讯_上海市文化和旅游局",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "场馆内融合了浦东新区84项非遗项目，包括国家级非遗项目8项，市级非遗项目38项，区级非遗项目38项。",
+        "利用互动装置、微缩场景、全息投影等声、光、电一体设备为游客提供沉浸式非遗体验。"
+      ],
+      "identity_evidence": "“多彩非遗 人民共享”——浦东非遗体验馆社会大美育活动"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-89A0F32DF1-eb9cfb6d2d",
+    "venue_id": "SHV-89A0F32DF1",
+    "project_id": "",
+    "title": "Cultural background: 浦东非遗体验馆",
+    "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.961395+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page introduces that the Pudong Intangible Cultural Heritage Experience Hall brings together 84 intangible cultural heritage items from Pudong New Area, including 8 national, 38 municipal and 38 district-level items.\nThe same page records that the venue uses interactive installations, miniature scenes, holographic projection and other sound, light and electrical equipment to offer an immersive intangible cultural heritage experience.",
+    "sha256": "9a4cbd68c10c57e4ce02ea7b6382d320d3e889fd9ff219d85514af54d92be418",
+    "source_sha256": "963bb6709bb3234e9033510196eb9bf251e429b672a1dce66ac500b014d4f76c",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 4,
+      "original_url": "https://zhuanlan.zhihu.com/p/648952209",
+      "content_url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+      "original_title": "8月，“上海非遗展馆学子行”活动精彩不断_文博资讯_上海市文化和旅游局",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "场馆内融合了浦东新区84项非遗项目，包括国家级非遗项目8项，市级非遗项目38项，区级非遗项目38项。",
+        "利用互动装置、微缩场景、全息投影等声、光、电一体设备为游客提供沉浸式非遗体验。"
+      ],
+      "identity_evidence": "“多彩非遗 人民共享”——浦东非遗体验馆社会大美育活动"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面介绍，浦东非遗体验馆内融合浦东新区84项非遗项目，包括国家级8项、市级38项、区级38项。",
+      "en": "The page introduces that the Pudong Intangible Cultural Heritage Experience Hall brings together 84 intangible cultural heritage items from Pudong New Area, including 8 national, 38 municipal and 38 district-level items.",
+      "support": "场馆内融合了浦东新区84项非遗项目，包括国家级非遗项目8项，市级非遗项目38项，区级非遗项目38项。"
+    },
+    {
+      "zh": "同一页面记载，馆内借助互动装置、微缩场景、全息投影等声、光、电设备，为游客提供沉浸式非遗体验。",
+      "en": "The same page records that the venue uses interactive installations, miniature scenes, holographic projection and other sound, light and electrical equipment to offer an immersive intangible cultural heritage experience.",
+      "support": "利用互动装置、微缩场景、全息投影等声、光、电一体设备为游客提供沉浸式非遗体验。"
+    }
+  ]
+}

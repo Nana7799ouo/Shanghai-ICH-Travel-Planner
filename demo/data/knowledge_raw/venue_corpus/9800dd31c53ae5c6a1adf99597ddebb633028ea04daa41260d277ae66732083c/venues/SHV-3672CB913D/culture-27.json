@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-3672CB913D-f2fcf0c059",
+    "venue_id": "SHV-3672CB913D",
+    "project_id": "",
+    "title": "上海市金山区非物质文化遗产保护中心：文化背景资料",
+    "url": "https://www.sohu.com/a/363836045_750225",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.003407+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "2019年年底页面报道，该中心设有金山区32个非遗项目实物展、特色非遗项目专题展及非遗集市等区域。\n页面报道该中心以图、文、实物、多媒体等形式展示金山区32个非遗项目，并引进非遗传承人现场展示、制作并与观众交流技艺。",
+    "sha256": "d07b6ad0f49d126df707f378b4b65cd33635733a26cb871a63237170f93b0ed0",
+    "source_sha256": "bc426c2f1c8361bd56f9f60aaa16bf40ea30db7d21f0d2e70d42252165e39294",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 27,
+      "original_url": "https://www.sohu.com/a/363836045_750225",
+      "content_url": "https://www.sohu.com/a/363836045_750225",
+      "original_title": "【文旅资讯】跨年好去处！到金山区非物质文化遗产保护中心体验精彩非遗！_项目",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "其中设有金山区 32个非遗项目实物展、特色非遗项目专题展以及非遗集市等区域",
+        "中心以图、文、实物、多媒体等形式全面展示金山区32个非遗项目，同时引进一批非遗传承人在此进行展示、制作，并与观众现场交流技艺，传授制作方法。"
+      ],
+      "identity_evidence": "全新的金山区非物质文化遗产保护中心是由徐召来老宅和干望山老宅改造而成"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-3672CB913D-f2fcf0c059",
+    "venue_id": "SHV-3672CB913D",
+    "project_id": "",
+    "title": "Cultural background: 上海市金山区非物质文化遗产保护中心",
+    "url": "https://www.sohu.com/a/363836045_750225",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.003407+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "A late-2019 page reported that the center had physical displays of 32 Jinshan intangible heritage projects, thematic exhibitions and a market area.\nThe page reported that the center used images, text, objects and multimedia to display 32 Jinshan intangible heritage projects and invited inheritors to demonstrate, make and exchange skills with visitors.",
+    "sha256": "d07b6ad0f49d126df707f378b4b65cd33635733a26cb871a63237170f93b0ed0",
+    "source_sha256": "bc426c2f1c8361bd56f9f60aaa16bf40ea30db7d21f0d2e70d42252165e39294",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 27,
+      "original_url": "https://www.sohu.com/a/363836045_750225",
+      "content_url": "https://www.sohu.com/a/363836045_750225",
+      "original_title": "【文旅资讯】跨年好去处！到金山区非物质文化遗产保护中心体验精彩非遗！_项目",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "其中设有金山区 32个非遗项目实物展、特色非遗项目专题展以及非遗集市等区域",
+        "中心以图、文、实物、多媒体等形式全面展示金山区32个非遗项目，同时引进一批非遗传承人在此进行展示、制作，并与观众现场交流技艺，传授制作方法。"
+      ],
+      "identity_evidence": "全新的金山区非物质文化遗产保护中心是由徐召来老宅和干望山老宅改造而成"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "2019年年底页面报道，该中心设有金山区32个非遗项目实物展、特色非遗项目专题展及非遗集市等区域。",
+      "en": "A late-2019 page reported that the center had physical displays of 32 Jinshan intangible heritage projects, thematic exhibitions and a market area.",
+      "support": "其中设有金山区 32个非遗项目实物展、特色非遗项目专题展以及非遗集市等区域"
+    },
+    {
+      "zh": "页面报道该中心以图、文、实物、多媒体等形式展示金山区32个非遗项目，并引进非遗传承人现场展示、制作并与观众交流技艺。",
+      "en": "The page reported that the center used images, text, objects and multimedia to display 32 Jinshan intangible heritage projects and invited inheritors to demonstrate, make and exchange skills with visitors.",
+      "support": "中心以图、文、实物、多媒体等形式全面展示金山区32个非遗项目，同时引进一批非遗传承人在此进行展示、制作，并与观众现场交流技艺，传授制作方法。"
+    }
+  ]
+}

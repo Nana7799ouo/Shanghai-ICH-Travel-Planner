@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-9779FC63F5-4332fc8b91",
+    "venue_id": "SHV-9779FC63F5",
+    "project_id": "",
+    "title": "瀛洲宴崇明羊肉馆（新市苑宴会中心店）：文化背景资料",
+    "url": "https://sghexport.shobserver.com/html/baijiahao/2023/05/15/1028194.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.197065+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页记载，瀛洲宴店内设有私家园林造景，以流水、小窗、古灯等江南元素和羊主题装饰营造用餐环境。\n网页曾报道，“瀛洲宴”大厨在崇明白山羊厨艺争霸赛中以一碗红烧羊肉脱颖而出。",
+    "sha256": "ff67fa4e9d38fd0b5c3d3526d1678f946a2bceb01152fe1ac1d15fde7fc771db",
+    "source_sha256": "680e24cc7eb608f34311101a6a09c98cb21edc9912f741c8c15b634c3ff4903a",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 130,
+      "original_url": "https://sghexport.shobserver.com/html/baijiahao/2023/05/15/1028194.html",
+      "content_url": "https://sghexport.shobserver.com/html/baijiahao/2023/05/15/1028194.html",
+      "original_title": "【崇明探店】来了！来了！热气腾腾的“全羊宴”来了",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "店内又有私家园林造景，流水、小窗、古灯……将江南风味诠释得淋漓尽致。还有随处可见的小羊羊",
+        "在前不久的崇明白山羊厨艺争霸赛中\n“瀛洲宴”大厨的一碗红烧羊肉脱颖而出"
+      ],
+      "identity_evidence": "瀛洲宴，坐落在崇明新河镇。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-9779FC63F5-4332fc8b91",
+    "venue_id": "SHV-9779FC63F5",
+    "project_id": "",
+    "title": "Cultural background: 瀛洲宴崇明羊肉馆（新市苑宴会中心店）",
+    "url": "https://sghexport.shobserver.com/html/baijiahao/2023/05/15/1028194.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.197065+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that Yingzhou Yan features a private garden-style interior with waterscapes, small windows, antique lamps and lamb-themed decorations, creating a Jiangnan-inspired dining setting.\nThe page reported that a Yingzhou Yan chef stood out in a Chongming white goat cooking competition with a bowl of braised mutton.",
+    "sha256": "ff67fa4e9d38fd0b5c3d3526d1678f946a2bceb01152fe1ac1d15fde7fc771db",
+    "source_sha256": "680e24cc7eb608f34311101a6a09c98cb21edc9912f741c8c15b634c3ff4903a",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 130,
+      "original_url": "https://sghexport.shobserver.com/html/baijiahao/2023/05/15/1028194.html",
+      "content_url": "https://sghexport.shobserver.com/html/baijiahao/2023/05/15/1028194.html",
+      "original_title": "【崇明探店】来了！来了！热气腾腾的“全羊宴”来了",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "店内又有私家园林造景，流水、小窗、古灯……将江南风味诠释得淋漓尽致。还有随处可见的小羊羊",
+        "在前不久的崇明白山羊厨艺争霸赛中\n“瀛洲宴”大厨的一碗红烧羊肉脱颖而出"
+      ],
+      "identity_evidence": "瀛洲宴，坐落在崇明新河镇。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页记载，瀛洲宴店内设有私家园林造景，以流水、小窗、古灯等江南元素和羊主题装饰营造用餐环境。",
+      "en": "The page records that Yingzhou Yan features a private garden-style interior with waterscapes, small windows, antique lamps and lamb-themed decorations, creating a Jiangnan-inspired dining setting.",
+      "support": "店内又有私家园林造景，流水、小窗、古灯……将江南风味诠释得淋漓尽致。还有随处可见的小羊羊"
+    },
+    {
+      "zh": "网页曾报道，“瀛洲宴”大厨在崇明白山羊厨艺争霸赛中以一碗红烧羊肉脱颖而出。",
+      "en": "The page reported that a Yingzhou Yan chef stood out in a Chongming white goat cooking competition with a bowl of braised mutton.",
+      "support": "在前不久的崇明白山羊厨艺争霸赛中\n“瀛洲宴”大厨的一碗红烧羊肉脱颖而出"
+    }
+  ]
+}

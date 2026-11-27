@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-E81F5661FC-d2210b33ac",
+    "venue_id": "SHV-E81F5661FC",
+    "project_id": "",
+    "title": "安亭药斑布非遗传承基地（安亭农业生态园）：文化背景资料",
+    "url": "https://www.thepaper.cn/newsDetail_forward_24491274",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.085644+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面记载安亭药斑布传承基地内陈列多种药斑布蓝白物件，呈现该印染技艺的实物面貌。\n据《古今图书集成·职方典》记载，药斑布出自嘉定及安亭镇，宋嘉泰年间有归姓者创制。",
+    "sha256": "723ed75e719eeb23099d20f440c9ed00661b599c6910142f8e0b1c14e104c318",
+    "source_sha256": "05fb7ad1c8195f4e4d0cabfc7bb01c8fa6fc62d8bb454b572fec088fa388f3bb",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 72,
+      "original_url": "https://www.thepaper.cn/newsDetail_forward_24491274",
+      "content_url": "https://www.thepaper.cn/newsDetail_forward_24491274",
+      "original_title": "弄潮 | 那一抹靓蓝——记“安亭药斑布传承基地” | 杨绣丽_澎湃号·湃客_澎湃新闻-The Paper",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "走进“安亭药斑布传承基地”，满目皆见药斑布蓝白物件",
+        "据《古今图书集成·职方典》记载：“药斑布出嘉定及安亭镇。宋嘉泰中（1208年-1224年）有归姓者创为之。”"
+      ],
+      "identity_evidence": "因为需要抵达的地方是“安亭药斑布传承基地”"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-E81F5661FC-d2210b33ac",
+    "venue_id": "SHV-E81F5661FC",
+    "project_id": "",
+    "title": "Cultural background: 安亭药斑布非遗传承基地（安亭农业生态园）",
+    "url": "https://www.thepaper.cn/newsDetail_forward_24491274",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.085644+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that the Anting medicine-pattern cloth heritage base displays various blue-and-white medicine-pattern cloth objects, presenting the craft through material exhibits.\nCiting the Gujin Tushu Jicheng, the page states that medicine-pattern cloth came from Jiading and Anting Town and was created by a person surnamed Gui in the Song Jiatai era.",
+    "sha256": "723ed75e719eeb23099d20f440c9ed00661b599c6910142f8e0b1c14e104c318",
+    "source_sha256": "05fb7ad1c8195f4e4d0cabfc7bb01c8fa6fc62d8bb454b572fec088fa388f3bb",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 72,
+      "original_url": "https://www.thepaper.cn/newsDetail_forward_24491274",
+      "content_url": "https://www.thepaper.cn/newsDetail_forward_24491274",
+      "original_title": "弄潮 | 那一抹靓蓝——记“安亭药斑布传承基地” | 杨绣丽_澎湃号·湃客_澎湃新闻-The Paper",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "走进“安亭药斑布传承基地”，满目皆见药斑布蓝白物件",
+        "据《古今图书集成·职方典》记载：“药斑布出嘉定及安亭镇。宋嘉泰中（1208年-1224年）有归姓者创为之。”"
+      ],
+      "identity_evidence": "因为需要抵达的地方是“安亭药斑布传承基地”"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面记载安亭药斑布传承基地内陈列多种药斑布蓝白物件，呈现该印染技艺的实物面貌。",
+      "en": "The page records that the Anting medicine-pattern cloth heritage base displays various blue-and-white medicine-pattern cloth objects, presenting the craft through material exhibits.",
+      "support": "走进“安亭药斑布传承基地”，满目皆见药斑布蓝白物件"
+    },
+    {
+      "zh": "据《古今图书集成·职方典》记载，药斑布出自嘉定及安亭镇，宋嘉泰年间有归姓者创制。",
+      "en": "Citing the Gujin Tushu Jicheng, the page states that medicine-pattern cloth came from Jiading and Anting Town and was created by a person surnamed Gui in the Song Jiatai era.",
+      "support": "据《古今图书集成·职方典》记载：“药斑布出嘉定及安亭镇。宋嘉泰中（1208年-1224年）有归姓者创为之。”"
+    }
+  ]
+}

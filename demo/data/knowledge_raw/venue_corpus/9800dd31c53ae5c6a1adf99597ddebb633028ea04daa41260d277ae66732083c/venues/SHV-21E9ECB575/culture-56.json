@@ -1,0 +1,70 @@
+{
+  "document": {
+    "id": "VCORP-SHV-21E9ECB575-20f14d341c",
+    "venue_id": "SHV-21E9ECB575",
+    "project_id": "",
+    "title": "嘉定苏绣非遗实践基地：文化背景资料",
+    "url": "https://www.jiading.gov.cn/xinwen/jddt1/szxw/content_915234",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.058994+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面记载，嘉定苏绣非遗实践基地是展示传统文化的窗口，也是市民学习、体验和传承苏绣技艺的场所。",
+    "sha256": "b287dbd20c8608817f5241c11e1919f49c84d09ee37b0a7fd748a465992fa0d5",
+    "source_sha256": "106bf9160b2e80079b743f491561125c7d95d91180a2124393c8d5a3d7729a21",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 56,
+      "original_url": "https://www.jiading.gov.cn/xinwen/jddt1/szxw/content_915234",
+      "content_url": "https://www.jiading.gov.cn/xinwen/jddt1/szxw/content_915234",
+      "original_title": "文明实践在嘉定 | 一针一线，绣出文明锦绣图_时政新闻_嘉定动态_新闻频道_上海市嘉定区人民政府",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "这里不仅是传统文化的展示窗口，更是市民学习、体验、传承苏绣技艺的温馨家园。"
+      ],
+      "identity_evidence": "在马陆镇众芳社区新时代文明实践站，有一座小型的苏绣博物馆——嘉定苏绣非遗实践基地。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-21E9ECB575-20f14d341c",
+    "venue_id": "SHV-21E9ECB575",
+    "project_id": "",
+    "title": "Cultural background: 嘉定苏绣非遗实践基地",
+    "url": "https://www.jiading.gov.cn/xinwen/jddt1/szxw/content_915234",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.058994+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that the Jiading Suzhou Embroidery Intangible Cultural Heritage Practice Base is a window for traditional culture and a place for residents to learn, experience, and pass on Suzhou embroidery skills.",
+    "sha256": "b287dbd20c8608817f5241c11e1919f49c84d09ee37b0a7fd748a465992fa0d5",
+    "source_sha256": "106bf9160b2e80079b743f491561125c7d95d91180a2124393c8d5a3d7729a21",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 56,
+      "original_url": "https://www.jiading.gov.cn/xinwen/jddt1/szxw/content_915234",
+      "content_url": "https://www.jiading.gov.cn/xinwen/jddt1/szxw/content_915234",
+      "original_title": "文明实践在嘉定 | 一针一线，绣出文明锦绣图_时政新闻_嘉定动态_新闻频道_上海市嘉定区人民政府",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "这里不仅是传统文化的展示窗口，更是市民学习、体验、传承苏绣技艺的温馨家园。"
+      ],
+      "identity_evidence": "在马陆镇众芳社区新时代文明实践站，有一座小型的苏绣博物馆——嘉定苏绣非遗实践基地。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面记载，嘉定苏绣非遗实践基地是展示传统文化的窗口，也是市民学习、体验和传承苏绣技艺的场所。",
+      "en": "The page records that the Jiading Suzhou Embroidery Intangible Cultural Heritage Practice Base is a window for traditional culture and a place for residents to learn, experience, and pass on Suzhou embroidery skills.",
+      "support": "这里不仅是传统文化的展示窗口，更是市民学习、体验、传承苏绣技艺的温馨家园。"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-302A3337DD-8c3ca74da8",
+    "venue_id": "SHV-302A3337DD",
+    "project_id": "",
+    "title": "林曦明现代剪纸艺术馆：文化背景资料",
+    "url": "https://www.sohu.com/a/403538194_654845",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.029459+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "2010年枫林街道建立该馆，作为国家级非遗“上海剪纸”的保护单位；馆内收藏林曦明剪纸、书画及其他非遗作品逾百件。\n页面曾报道《纸·无止境》特展展出林曦明以纸作画的作品，呈现纸作为绘画媒介的创作方式。",
+    "sha256": "7b50505d0c7e329d05437334c93c3c7235d165aeb7c6d937632d0e3e090a00bf",
+    "source_sha256": "d5834dd69eea71f460030db85aca6da185cc9e317a9dfbd2da0c0fa1d6565636",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 40,
+      "original_url": "https://www.sohu.com/a/403538194_654845",
+      "content_url": "https://www.sohu.com/a/403538194_654845",
+      "original_title": "清枫盛夏，林曦明现代剪纸艺术馆开馆绽放，为你而来！_枫林",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "作为国家级非遗“上海剪纸”的保护单位，2010年枫林街道在双峰路420号建立了“林曦明现代剪纸艺术馆”。全馆占地近千平方米，收藏有林曦明先生的剪纸和书画作品以及其他非遗作品逾百件。",
+        "在林曦明现代剪纸艺术馆的《纸·无止境》特展里，大家可以看见剪纸大家林曦明以纸作画"
+      ],
+      "identity_evidence": "作为国家级非遗“上海剪纸”的保护单位，2010年枫林街道在双峰路420号建立了“林曦明现代剪纸艺术馆”。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-302A3337DD-8c3ca74da8",
+    "venue_id": "SHV-302A3337DD",
+    "project_id": "",
+    "title": "Cultural background: 林曦明现代剪纸艺术馆",
+    "url": "https://www.sohu.com/a/403538194_654845",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.029459+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "Established by Fenglin Subdistrict in 2010, the venue serves as a protection unit for the national intangible cultural heritage “Shanghai paper-cutting”; its collection includes over 100 paper-cutting, calligraphy and painting works by Lin Ximing and other intangible heritage items.\nThe page reported that the special exhibition “Paper: No End” displayed works by Lin Ximing made by painting with paper, presenting paper as a medium for pictorial creation.",
+    "sha256": "7b50505d0c7e329d05437334c93c3c7235d165aeb7c6d937632d0e3e090a00bf",
+    "source_sha256": "d5834dd69eea71f460030db85aca6da185cc9e317a9dfbd2da0c0fa1d6565636",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 40,
+      "original_url": "https://www.sohu.com/a/403538194_654845",
+      "content_url": "https://www.sohu.com/a/403538194_654845",
+      "original_title": "清枫盛夏，林曦明现代剪纸艺术馆开馆绽放，为你而来！_枫林",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "作为国家级非遗“上海剪纸”的保护单位，2010年枫林街道在双峰路420号建立了“林曦明现代剪纸艺术馆”。全馆占地近千平方米，收藏有林曦明先生的剪纸和书画作品以及其他非遗作品逾百件。",
+        "在林曦明现代剪纸艺术馆的《纸·无止境》特展里，大家可以看见剪纸大家林曦明以纸作画"
+      ],
+      "identity_evidence": "作为国家级非遗“上海剪纸”的保护单位，2010年枫林街道在双峰路420号建立了“林曦明现代剪纸艺术馆”。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "2010年枫林街道建立该馆，作为国家级非遗“上海剪纸”的保护单位；馆内收藏林曦明剪纸、书画及其他非遗作品逾百件。",
+      "en": "Established by Fenglin Subdistrict in 2010, the venue serves as a protection unit for the national intangible cultural heritage “Shanghai paper-cutting”; its collection includes over 100 paper-cutting, calligraphy and painting works by Lin Ximing and other intangible heritage items.",
+      "support": "作为国家级非遗“上海剪纸”的保护单位，2010年枫林街道在双峰路420号建立了“林曦明现代剪纸艺术馆”。全馆占地近千平方米，收藏有林曦明先生的剪纸和书画作品以及其他非遗作品逾百件。"
+    },
+    {
+      "zh": "页面曾报道《纸·无止境》特展展出林曦明以纸作画的作品，呈现纸作为绘画媒介的创作方式。",
+      "en": "The page reported that the special exhibition “Paper: No End” displayed works by Lin Ximing made by painting with paper, presenting paper as a medium for pictorial creation.",
+      "support": "在林曦明现代剪纸艺术馆的《纸·无止境》特展里，大家可以看见剪纸大家林曦明以纸作画"
+    }
+  ]
+}

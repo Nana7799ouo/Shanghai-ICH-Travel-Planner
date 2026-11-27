@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-D1A2C074A7-4370a3f0d5",
+    "venue_id": "SHV-D1A2C074A7",
+    "project_id": "",
+    "title": "南翔小笼馒头文化体验馆：文化背景资料",
+    "url": "http://wenlv.jiading.cn/ggfw/lyfw/you/content_858354",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.053994+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面记载，该馆于2015年9月28日开馆，设四大主题展示区和一个互动体验区，介绍南翔小笼文化历史与传承技艺。\n网页介绍南翔小笼制作讲究紧酵面皮，面团仅一钱重却擀得近透明，包入三钱鸡汁肉馅并捏出十八道褶子，强调现蒸现吃。",
+    "sha256": "c32cf973187fc029fee35519d4c90bdfc7261e6021a397b08ab7b0fa85856239",
+    "source_sha256": "1e167396ae31aebfe9a3b1a20a3f7ce984791de52e20522a0949a3d297e62caf",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 54,
+      "original_url": "http://wenlv.jiading.cn/ggfw/lyfw/you/content_858354",
+      "content_url": "http://wenlv.jiading.cn/ggfw/lyfw/you/content_858354",
+      "original_title": "南翔小笼馒头文化体验馆_游在嘉定_旅游服务_公共服务_上海市嘉定区文化和旅游局",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "于2015年9月28日正式开馆。馆展陈总面积为260平方米，是一所能让百姓近距离接触南翔小笼，深入了解小笼文化历史与传承技艺的具有地方代表性文化的体验馆。",
+        "面皮采用紧酵工艺。用一钱重的面团，擀薄到几近透明。然后包入三钱重的鸡汁拌合肉馅，再要揑出十八道褶子。还必须现蒸现吃"
+      ],
+      "identity_evidence": "南翔小笼馒头文化体验馆坐落于中国历史文化名镇南翔镇生产街134号，于2015年9月28日正式开馆。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-D1A2C074A7-4370a3f0d5",
+    "venue_id": "SHV-D1A2C074A7",
+    "project_id": "",
+    "title": "Cultural background: 南翔小笼馒头文化体验馆",
+    "url": "http://wenlv.jiading.cn/ggfw/lyfw/you/content_858354",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.053994+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that the venue opened on 28 September 2015, with four themed display areas and an interactive area presenting the history and inherited craft of Nanxiang xiaolong mantou.\nThe page describes Nanxiang xiaolong mantou as using tight-leavened dough rolled nearly transparent, filled with chicken-juice pork and pinched into eighteen pleats, and stresses steaming fresh before eating.",
+    "sha256": "c32cf973187fc029fee35519d4c90bdfc7261e6021a397b08ab7b0fa85856239",
+    "source_sha256": "1e167396ae31aebfe9a3b1a20a3f7ce984791de52e20522a0949a3d297e62caf",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 54,
+      "original_url": "http://wenlv.jiading.cn/ggfw/lyfw/you/content_858354",
+      "content_url": "http://wenlv.jiading.cn/ggfw/lyfw/you/content_858354",
+      "original_title": "南翔小笼馒头文化体验馆_游在嘉定_旅游服务_公共服务_上海市嘉定区文化和旅游局",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "于2015年9月28日正式开馆。馆展陈总面积为260平方米，是一所能让百姓近距离接触南翔小笼，深入了解小笼文化历史与传承技艺的具有地方代表性文化的体验馆。",
+        "面皮采用紧酵工艺。用一钱重的面团，擀薄到几近透明。然后包入三钱重的鸡汁拌合肉馅，再要揑出十八道褶子。还必须现蒸现吃"
+      ],
+      "identity_evidence": "南翔小笼馒头文化体验馆坐落于中国历史文化名镇南翔镇生产街134号，于2015年9月28日正式开馆。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面记载，该馆于2015年9月28日开馆，设四大主题展示区和一个互动体验区，介绍南翔小笼文化历史与传承技艺。",
+      "en": "The page records that the venue opened on 28 September 2015, with four themed display areas and an interactive area presenting the history and inherited craft of Nanxiang xiaolong mantou.",
+      "support": "于2015年9月28日正式开馆。馆展陈总面积为260平方米，是一所能让百姓近距离接触南翔小笼，深入了解小笼文化历史与传承技艺的具有地方代表性文化的体验馆。"
+    },
+    {
+      "zh": "网页介绍南翔小笼制作讲究紧酵面皮，面团仅一钱重却擀得近透明，包入三钱鸡汁肉馅并捏出十八道褶子，强调现蒸现吃。",
+      "en": "The page describes Nanxiang xiaolong mantou as using tight-leavened dough rolled nearly transparent, filled with chicken-juice pork and pinched into eighteen pleats, and stresses steaming fresh before eating.",
+      "support": "面皮采用紧酵工艺。用一钱重的面团，擀薄到几近透明。然后包入三钱重的鸡汁拌合肉馅，再要揑出十八道褶子。还必须现蒸现吃"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-C2BE98A17D-fdb4b7a702",
+    "venue_id": "SHV-C2BE98A17D",
+    "project_id": "",
+    "title": "江南三民文化村崇明土布馆：文化背景资料",
+    "url": "https://baike.baidu.com/item/%E5%B4%87%E6%98%8E%E5%9C%9F%E5%B8%83%E9%A6%86/69059367",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.105643+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "2013年6月，崇明土布馆开馆，由上海三民文化艺术中心为抢救崇明土布传统纺织技艺而建立。\n馆内收藏一台大圆框式整经车，由木制腰鼓式经轴、竖式经架及大小印筘组成，页面称其为华东地区仅存的两台最大半自动整经车之一。",
+    "sha256": "da987b63b6f442f619a8dde7e1646ea1bf66c1c10aa270741e83f343027e9244",
+    "source_sha256": "1f6332ea8c3a6dd7c93d3a691f2af7a276466db43197399f5d5485ebdef781d1",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 81,
+      "original_url": "https://baike.baidu.com/item/%E5%B4%87%E6%98%8E%E5%9C%9F%E5%B8%83%E9%A6%86/69059367",
+      "content_url": "https://bkso.baidu.com/item/%E5%B4%87%E6%98%8E%E5%9C%9F%E5%B8%83%E9%A6%86/69059367",
+      "original_title": "崇明土布馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "崇明土布馆位于上海崇明江南三民文化村内，2013年6月开馆，由上海三民文化艺术中心为抢救崇明土布传统纺织技艺而建立。",
+        "馆内还收藏有一台大圆框式整经车（又称鼓式经纱车），由木制腰鼓式经轴、竖式经架及大小印筘组成，是华东地区仅存的两台最大的半自动整经车之一。"
+      ],
+      "identity_evidence": "崇明土布馆位于上海崇明江南三民文化村内，2013年6月开馆，由上海三民文化艺术中心为抢救崇明土布传统纺织技艺而建立。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-C2BE98A17D-fdb4b7a702",
+    "venue_id": "SHV-C2BE98A17D",
+    "project_id": "",
+    "title": "Cultural background: 江南三民文化村崇明土布馆",
+    "url": "https://baike.baidu.com/item/%E5%B4%87%E6%98%8E%E5%9C%9F%E5%B8%83%E9%A6%86/69059367",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.105643+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "In June 2013, the Chongming Homespun Cloth Museum opened; it was established by the Shanghai Sanmin Culture and Art Center to rescue traditional Chongming homespun weaving skills.\nThe museum houses a large round-frame warping machine made of a wooden barrel-shaped warp beam, vertical warp frame, and large and small reeds; the page describes it as one of only two largest semi-automatic warping machines in East China.",
+    "sha256": "da987b63b6f442f619a8dde7e1646ea1bf66c1c10aa270741e83f343027e9244",
+    "source_sha256": "1f6332ea8c3a6dd7c93d3a691f2af7a276466db43197399f5d5485ebdef781d1",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 81,
+      "original_url": "https://baike.baidu.com/item/%E5%B4%87%E6%98%8E%E5%9C%9F%E5%B8%83%E9%A6%86/69059367",
+      "content_url": "https://bkso.baidu.com/item/%E5%B4%87%E6%98%8E%E5%9C%9F%E5%B8%83%E9%A6%86/69059367",
+      "original_title": "崇明土布馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "崇明土布馆位于上海崇明江南三民文化村内，2013年6月开馆，由上海三民文化艺术中心为抢救崇明土布传统纺织技艺而建立。",
+        "馆内还收藏有一台大圆框式整经车（又称鼓式经纱车），由木制腰鼓式经轴、竖式经架及大小印筘组成，是华东地区仅存的两台最大的半自动整经车之一。"
+      ],
+      "identity_evidence": "崇明土布馆位于上海崇明江南三民文化村内，2013年6月开馆，由上海三民文化艺术中心为抢救崇明土布传统纺织技艺而建立。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "2013年6月，崇明土布馆开馆，由上海三民文化艺术中心为抢救崇明土布传统纺织技艺而建立。",
+      "en": "In June 2013, the Chongming Homespun Cloth Museum opened; it was established by the Shanghai Sanmin Culture and Art Center to rescue traditional Chongming homespun weaving skills.",
+      "support": "崇明土布馆位于上海崇明江南三民文化村内，2013年6月开馆，由上海三民文化艺术中心为抢救崇明土布传统纺织技艺而建立。"
+    },
+    {
+      "zh": "馆内收藏一台大圆框式整经车，由木制腰鼓式经轴、竖式经架及大小印筘组成，页面称其为华东地区仅存的两台最大半自动整经车之一。",
+      "en": "The museum houses a large round-frame warping machine made of a wooden barrel-shaped warp beam, vertical warp frame, and large and small reeds; the page describes it as one of only two largest semi-automatic warping machines in East China.",
+      "support": "馆内还收藏有一台大圆框式整经车（又称鼓式经纱车），由木制腰鼓式经轴、竖式经架及大小印筘组成，是华东地区仅存的两台最大的半自动整经车之一。"
+    }
+  ]
+}

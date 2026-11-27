@@ -1,0 +1,23 @@
+{
+  "row": 71,
+  "name": "静朴坊古琴斫制非遗传承基地",
+  "url": "https://baike.baidu.com/item/%E7%94%B0%E9%9B%A8/62852339",
+  "link_cell": "https://baike.baidu.com/item/%E7%94%B0%E9%9B%A8/62852339",
+  "note": "",
+  "venue_id": "SHV-CA4DF9A6BE",
+  "canonical_name": "静朴坊古琴斫制非遗传承基地",
+  "status": "fetch_failed",
+  "error_type": "HTTPError",
+  "attempted_at": "2026-11-07T14:40:03.050206+00:00",
+  "context": "",
+  "retry_attempts": [
+    {
+      "status": "read",
+      "url": "https://bkso.baidu.com/item/%E7%94%B0%E9%9B%A8/62852339",
+      "final_url": "https://bkso.baidu.com/item/%E7%94%B0%E9%9B%A8/62852339",
+      "title": "田雨（中国上海市非物质文化遗产传承人、静朴坊创始人）_百度百科",
+      "source_sha256": "b6eab88d8f2b1f9b1d768a2657b5957a2a843dee224cba26cd326a4f59ac9b56",
+      "attempted_at": "2026-11-07T14:41:45.819235+00:00"
+    }
+  ]
+}

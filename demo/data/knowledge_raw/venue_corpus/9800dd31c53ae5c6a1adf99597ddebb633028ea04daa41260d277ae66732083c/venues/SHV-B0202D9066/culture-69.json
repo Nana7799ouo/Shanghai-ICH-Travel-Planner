@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-B0202D9066-6769bb76f5",
+    "venue_id": "SHV-B0202D9066",
+    "project_id": "",
+    "title": "曹杨社区文化活动中心（卢氏心意拳传承点）：文化背景资料",
+    "url": "https://www.shobserver.com/sgh/detail?id=4057015",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.078012+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页报道，2023年国家级非遗卢氏心意拳传承工作室落户曹杨社区文化活动中心，并配套花溪园居委会二级传承点，形成“中心+社区”传承阵地。\n页面介绍，该工作室既作为习武练功的实训空间，也作为非遗科普展示窗口，开展拳理讲解、招式练习和文化分享。",
+    "sha256": "e910e708e97272c3b2b470b236e2cf1f11c88e2d4b9394e4a1ec85ce6812e549",
+    "source_sha256": "eaa1604e3304f54c7c6bfd60007f0fb22aa43ecd112a5bd6877b571e2fb6197a",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 69,
+      "original_url": "https://www.shobserver.com/sgh/detail?id=4057015",
+      "content_url": "https://www.shobserver.com/sgh/detail?id=4057015",
+      "original_title": "让普陀居民触手可及的国家级非遗，“卢氏心意拳”打出新风采_上观新闻",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2023年，国家级非遗卢氏心意拳传承工作室正式落户曹杨社区文化活动中心，同时配套花溪园居委会二级传承点位，搭建起“中心+社区”立体化传承阵地。",
+        "工作室既是习武练功的实训空间，也是非遗科普展示窗口。拳理讲解、招式练习、文化分享轮番开展"
+      ],
+      "identity_evidence": "2023年，国家级非遗卢氏心意拳传承工作室正式落户曹杨社区文化活动中心"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-B0202D9066-6769bb76f5",
+    "venue_id": "SHV-B0202D9066",
+    "project_id": "",
+    "title": "Cultural background: 曹杨社区文化活动中心（卢氏心意拳传承点）",
+    "url": "https://www.shobserver.com/sgh/detail?id=4057015",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.078012+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page reported that in 2023 a national intangible cultural heritage inheritance studio for Lu-style Xinyiquan settled at Caoyang Community Cultural Activity Center, with a secondary transmission point at Huaxiyuan Neighborhood Committee, forming a center-plus-community base.\nThe page introduced the studio as both a training space for martial arts practice and a window for intangible heritage popularization, hosting explanations of boxing principles, movement practice and cultural sharing.",
+    "sha256": "e910e708e97272c3b2b470b236e2cf1f11c88e2d4b9394e4a1ec85ce6812e549",
+    "source_sha256": "eaa1604e3304f54c7c6bfd60007f0fb22aa43ecd112a5bd6877b571e2fb6197a",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 69,
+      "original_url": "https://www.shobserver.com/sgh/detail?id=4057015",
+      "content_url": "https://www.shobserver.com/sgh/detail?id=4057015",
+      "original_title": "让普陀居民触手可及的国家级非遗，“卢氏心意拳”打出新风采_上观新闻",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2023年，国家级非遗卢氏心意拳传承工作室正式落户曹杨社区文化活动中心，同时配套花溪园居委会二级传承点位，搭建起“中心+社区”立体化传承阵地。",
+        "工作室既是习武练功的实训空间，也是非遗科普展示窗口。拳理讲解、招式练习、文化分享轮番开展"
+      ],
+      "identity_evidence": "2023年，国家级非遗卢氏心意拳传承工作室正式落户曹杨社区文化活动中心"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页报道，2023年国家级非遗卢氏心意拳传承工作室落户曹杨社区文化活动中心，并配套花溪园居委会二级传承点，形成“中心+社区”传承阵地。",
+      "en": "The page reported that in 2023 a national intangible cultural heritage inheritance studio for Lu-style Xinyiquan settled at Caoyang Community Cultural Activity Center, with a secondary transmission point at Huaxiyuan Neighborhood Committee, forming a center-plus-community base.",
+      "support": "2023年，国家级非遗卢氏心意拳传承工作室正式落户曹杨社区文化活动中心，同时配套花溪园居委会二级传承点位，搭建起“中心+社区”立体化传承阵地。"
+    },
+    {
+      "zh": "页面介绍，该工作室既作为习武练功的实训空间，也作为非遗科普展示窗口，开展拳理讲解、招式练习和文化分享。",
+      "en": "The page introduced the studio as both a training space for martial arts practice and a window for intangible heritage popularization, hosting explanations of boxing principles, movement practice and cultural sharing.",
+      "support": "工作室既是习武练功的实训空间，也是非遗科普展示窗口。拳理讲解、招式练习、文化分享轮番开展"
+    }
+  ]
+}

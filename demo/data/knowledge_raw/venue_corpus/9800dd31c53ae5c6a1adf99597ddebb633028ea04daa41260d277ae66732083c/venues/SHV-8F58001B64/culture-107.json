@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-8F58001B64-1ee4e1175b",
+    "venue_id": "SHV-8F58001B64",
+    "project_id": "",
+    "title": "乔家栅体验中心（乔家栅非遗工坊）：文化背景资料",
+    "url": "https://www.sohu.com/a/320250036_654845",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.150693+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页介绍，体验中心重现旧时情景，呈现乔家栅1909年始于油布帐篷摊位、后开设“永茂昌”汤团店的历史。\n网页报道，体验中心非遗工作室由乔家栅糕点制作非物质文化遗产第三代传人领衔的特级点心师团队，展示并教授烧卖、粽子、绿豆糕等时令糕点制作工艺。",
+    "sha256": "0ecf92e0bad1dc457b06bedf4c91a8be57f3b975875c1d909e9fa74c4f1bb7b6",
+    "source_sha256": "646a57466f05a758cc662dee81cce502c34618f0748fe9ccbc43446925d9dd64",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 107,
+      "original_url": "https://www.sohu.com/a/320250036_654845",
+      "content_url": "https://www.sohu.com/a/320250036_654845",
+      "original_title": "上海小囡吃到大的非遗老字号！乔家栅首家体验中心亮相淮海大楼_剪纸",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "并重现了上世纪的情景——1909年时乔家栅还只是个油布帐篷摊位，后来开设了一家汤团店叫作“永茂昌”",
+        "由乔家栅糕点制作非物质文化遗产第三代传人领衔的特级点心师团队，在现场的非遗工作室内展示、教授各种中式糕点的制作工艺，包括烧卖、粽子、绿豆糕等时令产品"
+      ],
+      "identity_evidence": "走进新开业的乔家栅体验中心，这里集零售、定制、培训、研发、体验等功能于一体，也是徐汇区授牌的非物质文化遗产传习基地"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-8F58001B64-1ee4e1175b",
+    "venue_id": "SHV-8F58001B64",
+    "project_id": "",
+    "title": "Cultural background: 乔家栅体验中心（乔家栅非遗工坊）",
+    "url": "https://www.sohu.com/a/320250036_654845",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.150693+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page introduces that the experience center recreates an old-era scene, presenting Qiaojiashan's history from its 1909 beginning as a canvas-stall to the later opening of the “Yongmaochang” tangyuan shop.\nThe page reports that the experience center’s intangible-heritage workshop has a special-grade pastry-chef team led by a third-generation inheritor of Qiaojiashan pastry-making, demonstrating and teaching seasonal pastries such as shaomai, zongzi and mung-bean cakes.",
+    "sha256": "0ecf92e0bad1dc457b06bedf4c91a8be57f3b975875c1d909e9fa74c4f1bb7b6",
+    "source_sha256": "646a57466f05a758cc662dee81cce502c34618f0748fe9ccbc43446925d9dd64",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 107,
+      "original_url": "https://www.sohu.com/a/320250036_654845",
+      "content_url": "https://www.sohu.com/a/320250036_654845",
+      "original_title": "上海小囡吃到大的非遗老字号！乔家栅首家体验中心亮相淮海大楼_剪纸",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "并重现了上世纪的情景——1909年时乔家栅还只是个油布帐篷摊位，后来开设了一家汤团店叫作“永茂昌”",
+        "由乔家栅糕点制作非物质文化遗产第三代传人领衔的特级点心师团队，在现场的非遗工作室内展示、教授各种中式糕点的制作工艺，包括烧卖、粽子、绿豆糕等时令产品"
+      ],
+      "identity_evidence": "走进新开业的乔家栅体验中心，这里集零售、定制、培训、研发、体验等功能于一体，也是徐汇区授牌的非物质文化遗产传习基地"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页介绍，体验中心重现旧时情景，呈现乔家栅1909年始于油布帐篷摊位、后开设“永茂昌”汤团店的历史。",
+      "en": "The page introduces that the experience center recreates an old-era scene, presenting Qiaojiashan's history from its 1909 beginning as a canvas-stall to the later opening of the “Yongmaochang” tangyuan shop.",
+      "support": "并重现了上世纪的情景——1909年时乔家栅还只是个油布帐篷摊位，后来开设了一家汤团店叫作“永茂昌”"
+    },
+    {
+      "zh": "网页报道，体验中心非遗工作室由乔家栅糕点制作非物质文化遗产第三代传人领衔的特级点心师团队，展示并教授烧卖、粽子、绿豆糕等时令糕点制作工艺。",
+      "en": "The page reports that the experience center’s intangible-heritage workshop has a special-grade pastry-chef team led by a third-generation inheritor of Qiaojiashan pastry-making, demonstrating and teaching seasonal pastries such as shaomai, zongzi and mung-bean cakes.",
+      "support": "由乔家栅糕点制作非物质文化遗产第三代传人领衔的特级点心师团队，在现场的非遗工作室内展示、教授各种中式糕点的制作工艺，包括烧卖、粽子、绿豆糕等时令产品"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-5FD7C76918-583f6c71e1",
+    "venue_id": "SHV-5FD7C76918",
+    "project_id": "",
+    "title": "嘉定工业区娄塘塌饼非遗传承馆：文化背景资料",
+    "url": "https://www.sohu.com/a/725587169_121286085",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.992403+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页报道嘉定工业区娄塘塌饼非遗传承馆开馆，围绕区级非遗项目“娄塘塌饼制作技艺”打造传统文化保护传承空间。\n页面记载该馆分为文创展示、制作体验和互动区域，空间内可见卡通形象的厨房用品、食具和文创生活用品等。",
+    "sha256": "529f28a035a1c7176c7517a8d09fdb912766e3b21ca0b64662b0d01cf00deff9",
+    "source_sha256": "c7932def30f286c7ba70cc4a04d08f1e12044402b4226baf5738ddfe4e078b55",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 23,
+      "original_url": "https://www.sohu.com/a/725587169_121286085",
+      "content_url": "https://www.sohu.com/a/725587169_121286085",
+      "original_title": "食在四季！嘉定这家新开的非遗传承馆“四季可品”_娄塘_文化_空间",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "嘉定工业区娄塘塌饼非遗传承馆开馆，将围绕嘉定区非遗项目“娄塘塌饼制作技艺”",
+        "非遗传承馆分为文创展示、制作体验和互动区域，随处可见卡通形象的厨房用品、食具和文创生活用品等。"
+      ],
+      "identity_evidence": "嘉定工业区娄塘塌饼非遗传承馆开馆，将围绕嘉定区非遗项目“娄塘塌饼制作技艺”"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-5FD7C76918-583f6c71e1",
+    "venue_id": "SHV-5FD7C76918",
+    "project_id": "",
+    "title": "Cultural background: 嘉定工业区娄塘塌饼非遗传承馆",
+    "url": "https://www.sohu.com/a/725587169_121286085",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.992403+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page reported the opening of the Jiading Industrial Zone Loutang Taping intangible heritage center, framed around the district-level Loutang taping-making craft as a cultural preservation space.\nThe page records that the center has cultural-creative display, making-experience, and interactive areas, with cartoon-style kitchenware, tableware, and cultural-creative lifestyle products visible in the space.",
+    "sha256": "529f28a035a1c7176c7517a8d09fdb912766e3b21ca0b64662b0d01cf00deff9",
+    "source_sha256": "c7932def30f286c7ba70cc4a04d08f1e12044402b4226baf5738ddfe4e078b55",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 23,
+      "original_url": "https://www.sohu.com/a/725587169_121286085",
+      "content_url": "https://www.sohu.com/a/725587169_121286085",
+      "original_title": "食在四季！嘉定这家新开的非遗传承馆“四季可品”_娄塘_文化_空间",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "嘉定工业区娄塘塌饼非遗传承馆开馆，将围绕嘉定区非遗项目“娄塘塌饼制作技艺”",
+        "非遗传承馆分为文创展示、制作体验和互动区域，随处可见卡通形象的厨房用品、食具和文创生活用品等。"
+      ],
+      "identity_evidence": "嘉定工业区娄塘塌饼非遗传承馆开馆，将围绕嘉定区非遗项目“娄塘塌饼制作技艺”"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页报道嘉定工业区娄塘塌饼非遗传承馆开馆，围绕区级非遗项目“娄塘塌饼制作技艺”打造传统文化保护传承空间。",
+      "en": "The page reported the opening of the Jiading Industrial Zone Loutang Taping intangible heritage center, framed around the district-level Loutang taping-making craft as a cultural preservation space.",
+      "support": "嘉定工业区娄塘塌饼非遗传承馆开馆，将围绕嘉定区非遗项目“娄塘塌饼制作技艺”"
+    },
+    {
+      "zh": "页面记载该馆分为文创展示、制作体验和互动区域，空间内可见卡通形象的厨房用品、食具和文创生活用品等。",
+      "en": "The page records that the center has cultural-creative display, making-experience, and interactive areas, with cartoon-style kitchenware, tableware, and cultural-creative lifestyle products visible in the space.",
+      "support": "非遗传承馆分为文创展示、制作体验和互动区域，随处可见卡通形象的厨房用品、食具和文创生活用品等。"
+    }
+  ]
+}

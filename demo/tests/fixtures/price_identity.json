@@ -1,0 +1,46 @@
+{
+  "detail": {
+    "success": true,
+    "data": {
+      "hotel": {
+        "innId": "JJ60197",
+        "innName": {
+          "0": "锦江之星（上海松江大学城店）"
+        },
+        "brandCode": "JJINN"
+      },
+      "multiPrice": false
+    }
+  },
+  "rates": {
+    "success": true,
+    "data": [
+      {
+        "innId": "JJ60197",
+        "maxCheckIn": "2",
+        "roomTypeCode": "TEST",
+        "roomTypeName": {
+          "0": "测试房型"
+        },
+        "rate": [
+          {
+            "sellingRate": 119.0,
+            "bookingType": "2",
+            "needDoc": false,
+            "mustSelf": "0",
+            "cantBookingDate": [
+              "DATE"
+            ],
+            "roomRateName": {
+              "0": "公开测试价"
+            },
+            "liveRule": {
+              "arriveDateTimeStr": "DATE 12:00",
+              "leaveDateTimeStr": "END 12:00"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "ent205-demo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5174",
+    "build": "node scripts/build-share.mjs",
+    "test": "node tests/loadingRecovery.test.js && node tests/publishBuild.test.js && node tests/authEntry.test.js && node tests/publicEntry.test.js && node tests/pricePresentation.test.js && node tests/plannerPresentation.test.js && node tests/richText.test.js && node tests/numericInputs.test.js && node tests/mapConfig.test.js && node tests/projectToMap.test.js && node tests/catalogue.test.js && node tests/adminFilters.test.js && node tests/guidePresentation.test.js && node tests/citationPresentation.test.js && node tests/planA.test.js && node tests/translationLayer.test.js && node tests/resourceI18n.test.js && node tests/weatherSnapshot.test.js && node tests/routingSnapshot.test.js && node tests/dailyPlanning.test.js && node tests/multiDayPlan.test.js && node tests/emptyQuote.test.js && node tests/tripPreview.test.js && node tests/resourceOptions.test.js && node tests/visitorInformation.test.js && node tests/guideSession.test.js && node tests/quickTripSession.test.js && node tests/deepseekStreamBridge.test.js && node tests/plannerOutput.test.js && node tests/planGuideIntroduction.test.js && node tests/heritageInterests.test.js"
+  },
+  "dependencies": {
+    "dompurify": "^3.4.17",
+    "element-plus": "^2.11.0",
+    "maplibre-gl": "6.16.0",
+    "marked": "^18.1.1",
+    "vue": "^3.5.0",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.0",
+    "jsdom": "^30.1.3",
+    "vite": "^6.1.0"
+  }
+}

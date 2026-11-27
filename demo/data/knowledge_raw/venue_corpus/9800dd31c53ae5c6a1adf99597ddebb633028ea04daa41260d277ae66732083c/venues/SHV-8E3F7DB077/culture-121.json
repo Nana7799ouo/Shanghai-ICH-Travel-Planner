@@ -1,0 +1,79 @@
+{
+  "document": {
+    "id": "VCORP-SHV-8E3F7DB077-9db96e9e36",
+    "venue_id": "SHV-8E3F7DB077",
+    "project_id": "",
+    "title": "玉修文化香品非遗工坊：文化背景资料",
+    "url": "https://baike.baidu.com/item/%E4%BC%A0%E7%BB%9F%E9%A6%99%E5%88%B6%E4%BD%9C%E6%8A%80%E8%89%BA/68341583",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.179057+00:00",
+    "kind": "venue_culture",
+    "scope": "general_project_background",
+    "text": "关联技艺一般文化背景，不证明该场馆历史或现有服务。\n传统香制作技艺于2014年和2021年分两批列入国家级非物质文化遗产代表性项目名录，类别为传统技艺。\n该技艺以天然芳香本草药材为主要原料，遵循“君臣佐使”配伍原则，经炮制、研磨、和合、成型、窨藏等工序制香。",
+    "sha256": "1d9093afda9631df5e14b735bde0a29eb81885be01a9704cb69abb9571eeddef",
+    "source_sha256": "bf35c655bd7a8f03a12cc083e42f0538b018023095ba027660c0335e2014d19a",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "source_table_recorded",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 121,
+      "original_url": "https://baike.baidu.com/item/%E4%BC%A0%E7%BB%9F%E9%A6%99%E5%88%B6%E4%BD%9C%E6%8A%80%E8%89%BA/68341583",
+      "content_url": "https://bkso.baidu.com/item/%E4%BC%A0%E7%BB%9F%E9%A6%99%E5%88%B6%E4%BD%9C%E6%8A%80%E8%89%BA/68341583",
+      "original_title": "传统香制作技艺（中国国家级非物质文化遗产项目）_百度百科",
+      "summary_scope": "general_project_background",
+      "source_witnesses": [
+        "其国家级代表性项目于2014年（第四批）和2021年（第五批）被公布，类别为传统技艺。",
+        "以天然芳香本草药材为主要原料，遵循“君臣佐使”配伍原则，经过炮制、研磨、和合、成型、窨藏等多道工序制成香品"
+      ],
+      "identity_evidence": "传统香制作技艺是一项中国国家级非物质文化遗产"
+    },
+    "related_venue_id": "SHV-8E3F7DB077"
+  },
+  "english": {
+    "id": "VCORP-SHV-8E3F7DB077-9db96e9e36",
+    "venue_id": "SHV-8E3F7DB077",
+    "project_id": "",
+    "title": "Cultural background: 玉修文化香品非遗工坊",
+    "url": "https://baike.baidu.com/item/%E4%BC%A0%E7%BB%9F%E9%A6%99%E5%88%B6%E4%BD%9C%E6%8A%80%E8%89%BA/68341583",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.179057+00:00",
+    "kind": "venue_culture",
+    "scope": "general_project_background",
+    "text": "Related craft background; not evidence of this venue history or current services.\nTraditional incense-making was listed in China's national intangible cultural heritage representative project directory in 2014 and 2021, under traditional craft.\nThe craft uses natural aromatic herbs, follows the “sovereign-minister-assistant-envoy” compatibility principle, and includes processing, grinding, blending, shaping, and aging.",
+    "sha256": "1d9093afda9631df5e14b735bde0a29eb81885be01a9704cb69abb9571eeddef",
+    "source_sha256": "bf35c655bd7a8f03a12cc083e42f0538b018023095ba027660c0335e2014d19a",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "source_table_recorded",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 121,
+      "original_url": "https://baike.baidu.com/item/%E4%BC%A0%E7%BB%9F%E9%A6%99%E5%88%B6%E4%BD%9C%E6%8A%80%E8%89%BA/68341583",
+      "content_url": "https://bkso.baidu.com/item/%E4%BC%A0%E7%BB%9F%E9%A6%99%E5%88%B6%E4%BD%9C%E6%8A%80%E8%89%BA/68341583",
+      "original_title": "传统香制作技艺（中国国家级非物质文化遗产项目）_百度百科",
+      "summary_scope": "general_project_background",
+      "source_witnesses": [
+        "其国家级代表性项目于2014年（第四批）和2021年（第五批）被公布，类别为传统技艺。",
+        "以天然芳香本草药材为主要原料，遵循“君臣佐使”配伍原则，经过炮制、研磨、和合、成型、窨藏等多道工序制成香品"
+      ],
+      "identity_evidence": "传统香制作技艺是一项中国国家级非物质文化遗产"
+    },
+    "related_venue_id": "SHV-8E3F7DB077",
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "传统香制作技艺于2014年和2021年分两批列入国家级非物质文化遗产代表性项目名录，类别为传统技艺。",
+      "en": "Traditional incense-making was listed in China's national intangible cultural heritage representative project directory in 2014 and 2021, under traditional craft.",
+      "support": "其国家级代表性项目于2014年（第四批）和2021年（第五批）被公布，类别为传统技艺。"
+    },
+    {
+      "zh": "该技艺以天然芳香本草药材为主要原料，遵循“君臣佐使”配伍原则，经炮制、研磨、和合、成型、窨藏等工序制香。",
+      "en": "The craft uses natural aromatic herbs, follows the “sovereign-minister-assistant-envoy” compatibility principle, and includes processing, grinding, blending, shaping, and aging.",
+      "support": "以天然芳香本草药材为主要原料，遵循“君臣佐使”配伍原则，经过炮制、研磨、和合、成型、窨藏等多道工序制成香品"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-B93B3E8A24-16e3eb50f3",
+    "venue_id": "SHV-B93B3E8A24",
+    "project_id": "",
+    "title": "上海宝山国际民间艺术博览馆：文化背景资料",
+    "url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%AE%9D%E5%B1%B1%E5%9B%BD%E9%99%85%E6%B0%91%E9%97%B4%E8%89%BA%E6%9C%AF%E5%8D%9A%E8%A7%88%E9%A6%86/7425077",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.986397+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面介绍，该馆是集收藏展示、交流研究、社会服务于一体的公益性公共文化设施，以上海非物质文化遗产项目为展示重点，并致力于国际民间艺术交流。\n页面介绍，一层序厅主要展示宝山罗店龙舟和本区传统民间文化元素，海上宝山厅则分四个单元呈现地方文化。",
+    "sha256": "2516a09ec0dc518025939b5ba1ff04132230778597dc4d6eb552dc321e08dcb4",
+    "source_sha256": "e702ee3adb81076731fb32fefff5b7b48fa8562f1bfdc01f637ddd6c9e326e9c",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 19,
+      "original_url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%AE%9D%E5%B1%B1%E5%9B%BD%E9%99%85%E6%B0%91%E9%97%B4%E8%89%BA%E6%9C%AF%E5%8D%9A%E8%A7%88%E9%A6%86/7425077",
+      "content_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%AE%9D%E5%B1%B1%E5%9B%BD%E9%99%85%E6%B0%91%E9%97%B4%E8%89%BA%E6%9C%AF%E5%8D%9A%E8%A7%88%E9%A6%86/7425077",
+      "original_title": "上海宝山国际民间艺术博览馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "该馆是集收藏展示、交流研究、社会服务等功能于一体的公益性公共文化设施，以列入保护名录的中国国内外非物质文化遗产为展示对象，以上海非物质文化遗产项目为重点",
+        "“序厅”主要展示宝山罗店龙舟和本区的传统民间文化元素；“海上宝山厅”被划分成4个单元"
+      ],
+      "identity_evidence": "上海宝山国际民间艺术博览馆是上海大学与宝山政府合作建设的上海第一家融非物质文化遗产的展示、研究和保护为一体的博览馆"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-B93B3E8A24-16e3eb50f3",
+    "venue_id": "SHV-B93B3E8A24",
+    "project_id": "",
+    "title": "Cultural background: 上海宝山国际民间艺术博览馆",
+    "url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%AE%9D%E5%B1%B1%E5%9B%BD%E9%99%85%E6%B0%91%E9%97%B4%E8%89%BA%E6%9C%AF%E5%8D%9A%E8%A7%88%E9%A6%86/7425077",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.986397+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page describes the museum as a public cultural facility combining collection, exhibition, research and social services, focusing on Shanghai intangible cultural heritage and international folk-art exchange.\nThe page notes that the ground-floor prologue hall highlights Baoshan Luodian dragon boats and local folk culture, while the Baoshan maritime hall is divided into four units.",
+    "sha256": "2516a09ec0dc518025939b5ba1ff04132230778597dc4d6eb552dc321e08dcb4",
+    "source_sha256": "e702ee3adb81076731fb32fefff5b7b48fa8562f1bfdc01f637ddd6c9e326e9c",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 19,
+      "original_url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%AE%9D%E5%B1%B1%E5%9B%BD%E9%99%85%E6%B0%91%E9%97%B4%E8%89%BA%E6%9C%AF%E5%8D%9A%E8%A7%88%E9%A6%86/7425077",
+      "content_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%AE%9D%E5%B1%B1%E5%9B%BD%E9%99%85%E6%B0%91%E9%97%B4%E8%89%BA%E6%9C%AF%E5%8D%9A%E8%A7%88%E9%A6%86/7425077",
+      "original_title": "上海宝山国际民间艺术博览馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "该馆是集收藏展示、交流研究、社会服务等功能于一体的公益性公共文化设施，以列入保护名录的中国国内外非物质文化遗产为展示对象，以上海非物质文化遗产项目为重点",
+        "“序厅”主要展示宝山罗店龙舟和本区的传统民间文化元素；“海上宝山厅”被划分成4个单元"
+      ],
+      "identity_evidence": "上海宝山国际民间艺术博览馆是上海大学与宝山政府合作建设的上海第一家融非物质文化遗产的展示、研究和保护为一体的博览馆"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面介绍，该馆是集收藏展示、交流研究、社会服务于一体的公益性公共文化设施，以上海非物质文化遗产项目为展示重点，并致力于国际民间艺术交流。",
+      "en": "The page describes the museum as a public cultural facility combining collection, exhibition, research and social services, focusing on Shanghai intangible cultural heritage and international folk-art exchange.",
+      "support": "该馆是集收藏展示、交流研究、社会服务等功能于一体的公益性公共文化设施，以列入保护名录的中国国内外非物质文化遗产为展示对象，以上海非物质文化遗产项目为重点"
+    },
+    {
+      "zh": "页面介绍，一层序厅主要展示宝山罗店龙舟和本区传统民间文化元素，海上宝山厅则分四个单元呈现地方文化。",
+      "en": "The page notes that the ground-floor prologue hall highlights Baoshan Luodian dragon boats and local folk culture, while the Baoshan maritime hall is divided into four units.",
+      "support": "“序厅”主要展示宝山罗店龙舟和本区的传统民间文化元素；“海上宝山厅”被划分成4个单元"
+    }
+  ]
+}

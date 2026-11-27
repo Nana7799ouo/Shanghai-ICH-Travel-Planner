@@ -1,0 +1,71 @@
+{
+  "id": "CHUNK-EXP-STRAW-HISTORY-01",
+  "venue_id": "SHV-3672CB913D",
+  "project_id": "",
+  "title": "上海市金山区非物质文化遗产保护中心：麦秆画制作体验（历史活动）",
+  "url": "https://www.shanghai.gov.cn/nw17239/20260519/ef2e7b7719de4a57834f6ec36f4a7192.html",
+  "publisher": "上海市人民政府网站（来源：金山区人民政府）",
+  "published_on": "2026-05-19",
+  "acquired_at": "2026-11-27T15:55:35.266781+00:00",
+  "kind": "venue_culture",
+  "text": "2026年5月文化菜单曾在金山非遗中心安排麦秆画制作体验。此记录仅证明该次活动，不证明当前仍可预约。",
+  "source_record": {
+    "source_id": "SRC-KB-JS-MENU-20260519",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260519/ef2e7b7719de4a57834f6ec36f4a7192.html",
+    "title": "2026年5月18日—5月24日金山区城市文化菜单",
+    "publisher": "上海市人民政府网站（来源：金山区人民政府）",
+    "published_on": "2026-05-19",
+    "checked_on": "2026-10-22",
+    "evidence_scope": "Museum row: 麦秆画制作体验, 2026-05-23 13:30-15:30 at 干溪街258号. Historical event only.",
+    "rights_status": "reuse_not_cleared; concise fact paraphrase only; no full text"
+  },
+  "card": {
+    "venue_id": "SHV-3672CB913D",
+    "venue_name": "上海市金山区非物质文化遗产保护中心",
+    "activity_id": "ACT-EXP-STRAW-HISTORY",
+    "title": "麦秆画制作体验（历史活动）",
+    "experience_modes": [
+      "hands_on",
+      "learning"
+    ],
+    "content_summary": "2026年5月文化菜单曾在金山非遗中心安排麦秆画制作体验。此记录仅证明该次活动，不证明当前仍可预约。",
+    "evidence_status": "source_documented",
+    "availability_status": "historical_event",
+    "source_id": "SRC-KB-JS-MENU-20260519",
+    "source_section": "上海市金山区非物质文化遗产保护中心",
+    "fee_records": [
+      {
+        "fee_status": "no_fixed_fee_recorded",
+        "amount_cny": null,
+        "price_scope": "hands_on_activity",
+        "audience": "未限定",
+        "conditions": "所阅活动段落未列固定体验费，不表示免费或门票包含体验",
+        "source_id": "SRC-KB-JS-MENU-20260519",
+        "source_as_of": "2026-05-19"
+      }
+    ],
+    "duration_fact": {
+      "duration_status": "source_specified",
+      "fixed_minutes": 120,
+      "basis": "dated_event_schedule",
+      "source_id": "SRC-KB-JS-MENU-20260519",
+      "note": "历史场次，不用于当前推荐"
+    },
+    "duration_recommendation": null,
+    "schedule_fact": {
+      "text": "2026-05-23 13:30—15:30；已结束",
+      "source_id": "SRC-KB-JS-MENU-20260519",
+      "source_as_of": "2026-05-19"
+    },
+    "pending_checks": [
+      "后续是否再次举办",
+      "历史活动费用未列"
+    ],
+    "document_id": "DOC-EXP-STRAW-HISTORY",
+    "chunk_id": "CHUNK-EXP-STRAW-HISTORY-01",
+    "rag_status": "fact_summary_candidate_not_indexed",
+    "valid_from": "2026-05-23",
+    "valid_until": "2026-05-23"
+  },
+  "rights": "concise factual paraphrase; no full-page mirror"
+}

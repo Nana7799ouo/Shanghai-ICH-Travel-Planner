@@ -1,0 +1,15 @@
+**/node_modules/
+**/dist/
+**/__pycache__/
+**/*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+demo/data/database/
+demo/data/chroma/
+demo/data/models/
+demo/data/map/
+demo/outputs/
+*.log
+demo/data/knowledge_processed/index_manifest.json

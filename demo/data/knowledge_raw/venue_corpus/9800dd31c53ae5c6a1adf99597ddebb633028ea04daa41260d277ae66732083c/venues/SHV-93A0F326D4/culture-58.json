@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-93A0F326D4-eef3d3ba99",
+    "venue_id": "SHV-93A0F326D4",
+    "project_id": "",
+    "title": "米丈堂木作透明工坊和传习所：文化背景资料",
+    "url": "https://www.shhk.gov.cn/xwzx/002003/20231127/7323bd69-7527-4a15-b240-09094b4792ff.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.064002+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "2011年起，米丈堂木作以手工木艺制作为核心推广东方木作文化；2016年建立首席技师制度，并组建10人木作工坊团队。\n页面记载，获评中国建筑学会科普教育基地后，该场所多次调整展陈至12.0版本，设有木作“透明工坊”、传习所手作体验空间及非遗大师透明工作室。",
+    "sha256": "dfe53ebcec2efd1b96cbea616c7ba3a6bf8b6f31b72d5f619b373266c1f7ede2",
+    "source_sha256": "fcdafeb150e67e45814c7cf5184e9def4c50e9f63131bf2fec72c612b0cdc30a",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 58,
+      "original_url": "https://www.shhk.gov.cn/xwzx/002003/20231127/7323bd69-7527-4a15-b240-09094b4792ff.html",
+      "content_url": "https://www.shhk.gov.cn/xwzx/002003/20231127/7323bd69-7527-4a15-b240-09094b4792ff.html",
+      "original_title": "这个位于虹口的木作工坊，连续第二次获评中国建筑学会科普教育基地-上海市虹口区人民政府",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2011年始，米丈堂木作便以手工木艺制作为核心特色展开东方木作文化的推广和传承。2016年建立首席技师制度，同时组建木作工坊团队 10 人。",
+        "成功创建中国建筑学会科普教育基地之后，多次调整和丰富展陈内容，现在已经更新至 12.0 版本，并且配以独立划分功能区的木作“透明工坊”空间和“传习所”手作体验空间、非遗大师透明工作室等"
+      ],
+      "identity_evidence": "依托“米丈堂木作透明工坊和传习所”，目前已对约5000 名学生进行了相关木作课程教学。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-93A0F326D4-eef3d3ba99",
+    "venue_id": "SHV-93A0F326D4",
+    "project_id": "",
+    "title": "Cultural background: 米丈堂木作透明工坊和传习所",
+    "url": "https://www.shhk.gov.cn/xwzx/002003/20231127/7323bd69-7527-4a15-b240-09094b4792ff.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.064002+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "Since 2011, Mizhangtang Woodwork has promoted Eastern woodcraft with handmade woodwork as its core; in 2016 it established a chief technician system and formed a 10-person woodwork workshop team.\nThe page records that after being recognized as a China Architecture Society science education base, the venue repeatedly adjusted its displays to version 12.0 and set up a transparent woodwork workshop, a hands-on transmission space, and a transparent studio for intangible cultural heritage masters.",
+    "sha256": "dfe53ebcec2efd1b96cbea616c7ba3a6bf8b6f31b72d5f619b373266c1f7ede2",
+    "source_sha256": "fcdafeb150e67e45814c7cf5184e9def4c50e9f63131bf2fec72c612b0cdc30a",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 58,
+      "original_url": "https://www.shhk.gov.cn/xwzx/002003/20231127/7323bd69-7527-4a15-b240-09094b4792ff.html",
+      "content_url": "https://www.shhk.gov.cn/xwzx/002003/20231127/7323bd69-7527-4a15-b240-09094b4792ff.html",
+      "original_title": "这个位于虹口的木作工坊，连续第二次获评中国建筑学会科普教育基地-上海市虹口区人民政府",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2011年始，米丈堂木作便以手工木艺制作为核心特色展开东方木作文化的推广和传承。2016年建立首席技师制度，同时组建木作工坊团队 10 人。",
+        "成功创建中国建筑学会科普教育基地之后，多次调整和丰富展陈内容，现在已经更新至 12.0 版本，并且配以独立划分功能区的木作“透明工坊”空间和“传习所”手作体验空间、非遗大师透明工作室等"
+      ],
+      "identity_evidence": "依托“米丈堂木作透明工坊和传习所”，目前已对约5000 名学生进行了相关木作课程教学。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "2011年起，米丈堂木作以手工木艺制作为核心推广东方木作文化；2016年建立首席技师制度，并组建10人木作工坊团队。",
+      "en": "Since 2011, Mizhangtang Woodwork has promoted Eastern woodcraft with handmade woodwork as its core; in 2016 it established a chief technician system and formed a 10-person woodwork workshop team.",
+      "support": "2011年始，米丈堂木作便以手工木艺制作为核心特色展开东方木作文化的推广和传承。2016年建立首席技师制度，同时组建木作工坊团队 10 人。"
+    },
+    {
+      "zh": "页面记载，获评中国建筑学会科普教育基地后，该场所多次调整展陈至12.0版本，设有木作“透明工坊”、传习所手作体验空间及非遗大师透明工作室。",
+      "en": "The page records that after being recognized as a China Architecture Society science education base, the venue repeatedly adjusted its displays to version 12.0 and set up a transparent woodwork workshop, a hands-on transmission space, and a transparent studio for intangible cultural heritage masters.",
+      "support": "成功创建中国建筑学会科普教育基地之后，多次调整和丰富展陈内容，现在已经更新至 12.0 版本，并且配以独立划分功能区的木作“透明工坊”空间和“传习所”手作体验空间、非遗大师透明工作室等"
+    }
+  ]
+}

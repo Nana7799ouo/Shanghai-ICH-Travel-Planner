@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-ADB152CA18-acbfa549ac",
+    "venue_id": "SHV-ADB152CA18",
+    "project_id": "",
+    "title": "余天成中医药文化展示馆：文化背景资料",
+    "url": "https://www.sohu.com/a/323214616_120026096",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.148690+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页记载，松江老字号药店余天成堂始创于清乾隆47年，文章称其当时已有237年历史。\n展示馆以大量图文资料系统梳理中药发展史和余天成公司发展历程，并讲述中医药文化背景下的余天成故事。",
+    "sha256": "f7eb8ab8c9bf350bbbc6047762b740fdc88d68f68389ddbb5b015c91b6cc981f",
+    "source_sha256": "8218194d8c7392e31181824b6140080cc3143848ab23d1fe64d271067a9b1f96",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 106,
+      "original_url": "https://www.sohu.com/a/323214616_120026096",
+      "content_url": "https://www.sohu.com/a/323214616_120026096",
+      "original_title": "讲述237年老字号药房的故事：走近余天成中医药文化展示馆_松江",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "松江的老字号药店——余天成堂始创于清乾隆47年，至今已有237年。",
+        "1500平方米的展示面积用大量的图文资料，系统梳理了中药发展史、余天成公司发展历程，讲述了中医药文化发展背景下余天成的故事。"
+      ],
+      "identity_evidence": "余天成中医药文化展示馆日前开馆，并将于8月正式开门迎客。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-ADB152CA18-acbfa549ac",
+    "venue_id": "SHV-ADB152CA18",
+    "project_id": "",
+    "title": "Cultural background: 余天成中医药文化展示馆",
+    "url": "https://www.sohu.com/a/323214616_120026096",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.148690+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that Songjiang's time-honored pharmacy Yu Tiancheng Tang was founded in the 47th year of Qianlong, and the article says it then had 237 years of history.\nThe exhibition hall uses extensive texts and images to systematically outline the history of Chinese medicine and the company's development, telling Yu Tiancheng's story within Chinese medical culture.",
+    "sha256": "f7eb8ab8c9bf350bbbc6047762b740fdc88d68f68389ddbb5b015c91b6cc981f",
+    "source_sha256": "8218194d8c7392e31181824b6140080cc3143848ab23d1fe64d271067a9b1f96",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 106,
+      "original_url": "https://www.sohu.com/a/323214616_120026096",
+      "content_url": "https://www.sohu.com/a/323214616_120026096",
+      "original_title": "讲述237年老字号药房的故事：走近余天成中医药文化展示馆_松江",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "松江的老字号药店——余天成堂始创于清乾隆47年，至今已有237年。",
+        "1500平方米的展示面积用大量的图文资料，系统梳理了中药发展史、余天成公司发展历程，讲述了中医药文化发展背景下余天成的故事。"
+      ],
+      "identity_evidence": "余天成中医药文化展示馆日前开馆，并将于8月正式开门迎客。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页记载，松江老字号药店余天成堂始创于清乾隆47年，文章称其当时已有237年历史。",
+      "en": "The page records that Songjiang's time-honored pharmacy Yu Tiancheng Tang was founded in the 47th year of Qianlong, and the article says it then had 237 years of history.",
+      "support": "松江的老字号药店——余天成堂始创于清乾隆47年，至今已有237年。"
+    },
+    {
+      "zh": "展示馆以大量图文资料系统梳理中药发展史和余天成公司发展历程，并讲述中医药文化背景下的余天成故事。",
+      "en": "The exhibition hall uses extensive texts and images to systematically outline the history of Chinese medicine and the company's development, telling Yu Tiancheng's story within Chinese medical culture.",
+      "support": "1500平方米的展示面积用大量的图文资料，系统梳理了中药发展史、余天成公司发展历程，讲述了中医药文化发展背景下余天成的故事。"
+    }
+  ]
+}

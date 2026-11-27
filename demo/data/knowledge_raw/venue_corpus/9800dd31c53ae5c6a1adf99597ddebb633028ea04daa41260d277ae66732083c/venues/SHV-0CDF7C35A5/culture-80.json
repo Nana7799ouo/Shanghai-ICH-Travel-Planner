@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-0CDF7C35A5-249f005209",
+    "venue_id": "SHV-0CDF7C35A5",
+    "project_id": "",
+    "title": "长宁文化艺术中心民间美术项目展示基地：文化背景资料",
+    "url": "https://www.sohu.com/a/1001951808_121106842",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.102642+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "2025年，上海长宁文化艺术中心（长宁非遗保护中心）推出“ART邻里”艺术空间共享机制，为市民提供文化展示与实践平台。\n网页曾报道，2025年“ART邻里”成功举办两期特色展览，以展览实践呈现这一共享机制。",
+    "sha256": "23d8b045797362cd332c28f4887c25475ad9b5f136102d39ba4667ee64d0b0d7",
+    "source_sha256": "83782b139e6a3d0ca33100adf154e96f1d091a1fdfdc088a6c485133b764476a",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 80,
+      "original_url": "https://www.sohu.com/a/1001951808_121106842",
+      "content_url": "https://www.sohu.com/a/1001951808_121106842",
+      "original_title": "这是你想要的城市微空间吗——_文化_长宁_邻里",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2025年，上海长宁文化艺术中心（长宁非遗保护中心）推出“ART邻里”艺术空间共享机制，搭建市民专属的文化展示、实践平台",
+        "2025年，“ART邻里”成功举办了两期特色展览"
+      ],
+      "identity_evidence": "上海长宁文化艺术中心（长宁非遗保护中心）推出“ART邻里”艺术空间共享机制"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-0CDF7C35A5-249f005209",
+    "venue_id": "SHV-0CDF7C35A5",
+    "project_id": "",
+    "title": "Cultural background: 长宁文化艺术中心民间美术项目展示基地",
+    "url": "https://www.sohu.com/a/1001951808_121106842",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.102642+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "In 2025, the Shanghai Changning Culture and Art Center (Changning Intangible Cultural Heritage Protection Center) launched the “ART Neighborhood” shared art-space mechanism as a platform for public cultural display and practice.\nThe page reported that in 2025 “ART Neighborhood” successfully held two special exhibitions, presenting the shared mechanism through exhibition practice.",
+    "sha256": "23d8b045797362cd332c28f4887c25475ad9b5f136102d39ba4667ee64d0b0d7",
+    "source_sha256": "83782b139e6a3d0ca33100adf154e96f1d091a1fdfdc088a6c485133b764476a",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 80,
+      "original_url": "https://www.sohu.com/a/1001951808_121106842",
+      "content_url": "https://www.sohu.com/a/1001951808_121106842",
+      "original_title": "这是你想要的城市微空间吗——_文化_长宁_邻里",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2025年，上海长宁文化艺术中心（长宁非遗保护中心）推出“ART邻里”艺术空间共享机制，搭建市民专属的文化展示、实践平台",
+        "2025年，“ART邻里”成功举办了两期特色展览"
+      ],
+      "identity_evidence": "上海长宁文化艺术中心（长宁非遗保护中心）推出“ART邻里”艺术空间共享机制"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "2025年，上海长宁文化艺术中心（长宁非遗保护中心）推出“ART邻里”艺术空间共享机制，为市民提供文化展示与实践平台。",
+      "en": "In 2025, the Shanghai Changning Culture and Art Center (Changning Intangible Cultural Heritage Protection Center) launched the “ART Neighborhood” shared art-space mechanism as a platform for public cultural display and practice.",
+      "support": "2025年，上海长宁文化艺术中心（长宁非遗保护中心）推出“ART邻里”艺术空间共享机制，搭建市民专属的文化展示、实践平台"
+    },
+    {
+      "zh": "网页曾报道，2025年“ART邻里”成功举办两期特色展览，以展览实践呈现这一共享机制。",
+      "en": "The page reported that in 2025 “ART Neighborhood” successfully held two special exhibitions, presenting the shared mechanism through exhibition practice.",
+      "support": "2025年，“ART邻里”成功举办了两期特色展览"
+    }
+  ]
+}

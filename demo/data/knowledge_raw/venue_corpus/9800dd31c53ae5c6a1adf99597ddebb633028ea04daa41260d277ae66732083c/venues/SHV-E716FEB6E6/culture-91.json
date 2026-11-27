@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-E716FEB6E6-5d77d11b88",
+    "venue_id": "SHV-E716FEB6E6",
+    "project_id": "",
+    "title": "清禄书院香事非遗工坊：文化背景资料",
+    "url": "https://www.thepaper.cn/newsDetail_forward_26372781",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.123174+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面记载，吴清的清禄书院珍藏从汉代至今六百多件香事用具和诸多古籍。\n吴清潜心复原历代香方，并依据今人需要调制多种香品，延续传统香事技艺。",
+    "sha256": "f4b60df21f269908643e120432c3a1b48dcd9663c1c2e3cb89359fcabb02b2f3",
+    "source_sha256": "e376a35add1043ca64d7c09e29ee5a8e0a0e520fcaacbe322c5b7567eca3b22b",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 91,
+      "original_url": "https://www.thepaper.cn/newsDetail_forward_26372781",
+      "content_url": "https://www.thepaper.cn/newsDetail_forward_26372781",
+      "original_title": "源远流长，这“香”事你听“闻”过吗？_澎湃号·政务_澎湃新闻-The Paper",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "吴清有一间“清禄书院”，珍藏了从汉代至今六百多件香事用具和诸多古籍。",
+        "潜心于复原历代香方，取之精髓，又合乎今人之所需，调制各式各样的香品。"
+      ],
+      "identity_evidence": "吴清有一间“清禄书院”，珍藏了从汉代至今六百多件香事用具和诸多古籍。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-E716FEB6E6-5d77d11b88",
+    "venue_id": "SHV-E716FEB6E6",
+    "project_id": "",
+    "title": "Cultural background: 清禄书院香事非遗工坊",
+    "url": "https://www.thepaper.cn/newsDetail_forward_26372781",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.123174+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that Wu Qing's Qinglu Academy preserves over six hundred incense utensils and many ancient books dating from the Han dynasty to the present.\nWu Qing devotes himself to restoring historical incense formulas and making various incense products suited to modern needs, continuing traditional incense practice.",
+    "sha256": "f4b60df21f269908643e120432c3a1b48dcd9663c1c2e3cb89359fcabb02b2f3",
+    "source_sha256": "e376a35add1043ca64d7c09e29ee5a8e0a0e520fcaacbe322c5b7567eca3b22b",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 91,
+      "original_url": "https://www.thepaper.cn/newsDetail_forward_26372781",
+      "content_url": "https://www.thepaper.cn/newsDetail_forward_26372781",
+      "original_title": "源远流长，这“香”事你听“闻”过吗？_澎湃号·政务_澎湃新闻-The Paper",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "吴清有一间“清禄书院”，珍藏了从汉代至今六百多件香事用具和诸多古籍。",
+        "潜心于复原历代香方，取之精髓，又合乎今人之所需，调制各式各样的香品。"
+      ],
+      "identity_evidence": "吴清有一间“清禄书院”，珍藏了从汉代至今六百多件香事用具和诸多古籍。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面记载，吴清的清禄书院珍藏从汉代至今六百多件香事用具和诸多古籍。",
+      "en": "The page records that Wu Qing's Qinglu Academy preserves over six hundred incense utensils and many ancient books dating from the Han dynasty to the present.",
+      "support": "吴清有一间“清禄书院”，珍藏了从汉代至今六百多件香事用具和诸多古籍。"
+    },
+    {
+      "zh": "吴清潜心复原历代香方，并依据今人需要调制多种香品，延续传统香事技艺。",
+      "en": "Wu Qing devotes himself to restoring historical incense formulas and making various incense products suited to modern needs, continuing traditional incense practice.",
+      "support": "潜心于复原历代香方，取之精髓，又合乎今人之所需，调制各式各样的香品。"
+    }
+  ]
+}

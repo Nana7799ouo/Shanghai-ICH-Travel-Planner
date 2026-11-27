@@ -1,0 +1,70 @@
+{
+  "document": {
+    "id": "VCORP-SHV-B7C06EA17C-3e4bbf21cf",
+    "venue_id": "SHV-B7C06EA17C",
+    "project_id": "",
+    "title": "宜川社区文化活动中心（非遗工作室）：文化背景资料",
+    "url": "https://www.sohu.com/a/683329839_121106854",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.076014+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页曾报道，宜川路街道社区文化中心联合公益组织拟于6月9日举办非遗市集，计划展示剪纸、扎染、国画书法、编织和菊花展。",
+    "sha256": "ad5877b365ff5f204f52d310469e7875250b23dfbc6a0d08db4e7215f4967cc7",
+    "source_sha256": "745953b237d98848ac15cc7ad9531dce59550d6faa1008ce23fd43f72f2d1c13",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 68,
+      "original_url": "https://www.toutiao.com/article/7342005451124703759/",
+      "content_url": "https://www.sohu.com/a/683329839_121106854",
+      "original_title": "亮点纷呈！普陀区“文化和自然遗产日”系列活动即将拉开帷幕_上海市_非遗_传统",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "宜川路街道社区文化中心联合心连心公益在6月9日组办一场非遗市集活动，向广大居民宣传非遗。届时将在一楼大厅展示非遗剪纸、手工扎染、国画书法、手工编织、非遗菊花展等项目"
+      ],
+      "identity_evidence": "主办单位：宜川社区文化活动中心"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-B7C06EA17C-3e4bbf21cf",
+    "venue_id": "SHV-B7C06EA17C",
+    "project_id": "",
+    "title": "Cultural background: 宜川社区文化活动中心（非遗工作室）",
+    "url": "https://www.sohu.com/a/683329839_121106854",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.076014+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page reported that the Yichuan Road Subdistrict Community Cultural Center, with a charity, planned a June 9 intangible cultural heritage market featuring paper-cutting, tie-dye, calligraphy, weaving and chrysanthemum displays.",
+    "sha256": "ad5877b365ff5f204f52d310469e7875250b23dfbc6a0d08db4e7215f4967cc7",
+    "source_sha256": "745953b237d98848ac15cc7ad9531dce59550d6faa1008ce23fd43f72f2d1c13",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 68,
+      "original_url": "https://www.toutiao.com/article/7342005451124703759/",
+      "content_url": "https://www.sohu.com/a/683329839_121106854",
+      "original_title": "亮点纷呈！普陀区“文化和自然遗产日”系列活动即将拉开帷幕_上海市_非遗_传统",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "宜川路街道社区文化中心联合心连心公益在6月9日组办一场非遗市集活动，向广大居民宣传非遗。届时将在一楼大厅展示非遗剪纸、手工扎染、国画书法、手工编织、非遗菊花展等项目"
+      ],
+      "identity_evidence": "主办单位：宜川社区文化活动中心"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页曾报道，宜川路街道社区文化中心联合公益组织拟于6月9日举办非遗市集，计划展示剪纸、扎染、国画书法、编织和菊花展。",
+      "en": "The page reported that the Yichuan Road Subdistrict Community Cultural Center, with a charity, planned a June 9 intangible cultural heritage market featuring paper-cutting, tie-dye, calligraphy, weaving and chrysanthemum displays.",
+      "support": "宜川路街道社区文化中心联合心连心公益在6月9日组办一场非遗市集活动，向广大居民宣传非遗。届时将在一楼大厅展示非遗剪纸、手工扎染、国画书法、手工编织、非遗菊花展等项目"
+    }
+  ]
+}

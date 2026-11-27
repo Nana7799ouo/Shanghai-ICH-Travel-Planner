@@ -1,0 +1,3434 @@
+[
+  {
+    "id": 1,
+    "title": "江南丝竹",
+    "num": "Ⅰ-1",
+    "typeName": "传统音乐",
+    "districtName": "市属单位",
+    "department": "上海市群众艺术馆"
+  },
+  {
+    "id": 2,
+    "title": "江南丝竹",
+    "num": "Ⅰ-1",
+    "typeName": "传统音乐",
+    "districtName": "闵行区",
+    "department": "上海市闵行区群众艺术馆（上海市闵行区文化资源配送中心）"
+  },
+  {
+    "id": 3,
+    "title": "江南丝竹",
+    "num": "Ⅰ-1",
+    "typeName": "传统音乐",
+    "districtName": "长宁区",
+    "department": "上海市长宁区新泾镇社区文化事务中心"
+  },
+  {
+    "id": 4,
+    "title": "江南丝竹",
+    "num": "Ⅰ-1",
+    "typeName": "传统音乐",
+    "districtName": "杨浦区",
+    "department": "上海市杨浦区人民政府四平路街道办事处"
+  },
+  {
+    "id": 5,
+    "title": "江南丝竹",
+    "num": "Ⅰ-1",
+    "typeName": "传统音乐",
+    "districtName": "嘉定区",
+    "department": "上海市嘉定区嘉定镇街道文化体育服务中心"
+  },
+  {
+    "id": 6,
+    "title": "江南丝竹",
+    "num": "Ⅰ-1",
+    "typeName": "传统音乐",
+    "districtName": "崇明区",
+    "department": "上海阳刚民间音乐馆"
+  },
+  {
+    "id": 7,
+    "title": "江南丝竹",
+    "num": "Ⅰ-1",
+    "typeName": "传统音乐",
+    "districtName": "徐汇区",
+    "department": "上海市徐汇区人民政府长桥街道办事处"
+  },
+  {
+    "id": 8,
+    "title": "江南丝竹",
+    "num": "Ⅰ-1",
+    "typeName": "传统音乐",
+    "districtName": "普陀区",
+    "department": "上海市普陀区文化馆"
+  },
+  {
+    "id": 9,
+    "title": "江南丝竹",
+    "num": "Ⅰ-1",
+    "typeName": "传统音乐",
+    "districtName": "奉贤区",
+    "department": "上海市奉贤区金汇镇社会事业服务中心"
+  },
+  {
+    "id": 10,
+    "title": "江南丝竹",
+    "num": "Ⅰ-1",
+    "typeName": "传统音乐",
+    "districtName": "浦东新区",
+    "department": "上海市浦东新区文化艺术指导中心（上海市浦东新区群众文化艺术馆、上海市浦东新区电影发行放映管理站）"
+  },
+  {
+    "id": 11,
+    "title": "江南丝竹",
+    "num": "Ⅰ-1",
+    "typeName": "传统音乐",
+    "districtName": "宝山区",
+    "department": "上海市宝山区大场镇社会事务服务中心（上海市宝山区大场镇社区文化活动中心）"
+  },
+  {
+    "id": 12,
+    "title": "江南丝竹",
+    "num": "Ⅰ-1",
+    "typeName": "传统音乐",
+    "districtName": "青浦区",
+    "department": "上海市青浦区白鹤镇文化体育服务中心"
+  },
+  {
+    "id": 372,
+    "title": "江南丝竹",
+    "num": "Ⅰ-1",
+    "typeName": "传统音乐",
+    "districtName": "徐汇区",
+    "department": "上海市徐汇区人民政府湖南路街道办事处"
+  },
+  {
+    "id": 88,
+    "title": "吴歌",
+    "num": "Ⅰ-2",
+    "typeName": "民间文学",
+    "districtName": "青浦区",
+    "department": "上海市青浦区文化馆（上海青浦画院）"
+  },
+  {
+    "id": 89,
+    "title": "上海田山歌",
+    "num": "Ⅰ-2",
+    "typeName": "民间文学",
+    "districtName": "金山区",
+    "department": "上海市金山区金山卫镇文化体育服务中心"
+  },
+  {
+    "id": 13,
+    "title": "上海港码头号子",
+    "num": "Ⅰ-3",
+    "typeName": "传统音乐",
+    "districtName": "浦东新区",
+    "department": "上海市浦东新区人民政府塘桥街道办事处"
+  },
+  {
+    "id": 14,
+    "title": "上海港码头号子",
+    "num": "Ⅰ-3",
+    "typeName": "传统音乐",
+    "districtName": "杨浦区",
+    "department": "上海市杨浦区人民政府定海路街道办事处"
+  },
+  {
+    "id": 15,
+    "title": "上海道教音乐",
+    "num": "Ⅰ-4",
+    "typeName": "传统音乐",
+    "districtName": "黄浦区",
+    "department": "上海市道教协会"
+  },
+  {
+    "id": 16,
+    "title": "上海道教音乐",
+    "num": "Ⅰ-4",
+    "typeName": "传统音乐",
+    "districtName": "嘉定区",
+    "department": "上海市嘉定区嘉定镇街道文化体育服务中心"
+  },
+  {
+    "id": 17,
+    "title": "孙文明民间二胡曲及演奏技艺",
+    "num": "Ⅰ-5",
+    "typeName": "传统音乐",
+    "districtName": "奉贤区",
+    "department": "上海市奉贤区文化馆（上海市奉贤区非物质文化遗产保护和传承中心）"
+  },
+  {
+    "id": 18,
+    "title": "泗泾十锦细锣鼓",
+    "num": "Ⅰ-6",
+    "typeName": "传统音乐",
+    "districtName": "松江区",
+    "department": "上海市松江区泗泾镇社区服务中心（上海市松江区泗泾镇文化体育服务所）"
+  },
+  {
+    "id": 19,
+    "title": "琵琶艺术（瀛洲古调派）",
+    "num": "Ⅰ-7",
+    "typeName": "传统音乐",
+    "districtName": "崇明区",
+    "department": "上海市崇明区文化馆"
+  },
+  {
+    "id": 20,
+    "title": "琵琶艺术（浦东派）",
+    "num": "Ⅰ-8",
+    "typeName": "传统音乐",
+    "districtName": "浦东新区",
+    "department": "上海市浦东新区文化艺术指导中心（上海市浦东新区群众文化艺术馆、上海市浦东新区电影发行放映管理站）"
+  },
+  {
+    "id": 21,
+    "title": "海派锣鼓",
+    "num": "Ⅰ-9",
+    "typeName": "传统音乐",
+    "districtName": "宝山区",
+    "department": " 上海市宝山区月浦镇社会事务服务中心（上海市宝山区月浦镇社区文化活动中心）"
+  },
+  {
+    "id": 22,
+    "title": "海派锣鼓",
+    "num": "Ⅰ-9",
+    "typeName": "传统音乐",
+    "districtName": "市属单位",
+    "department": "上海鼓舞东方文化传播有限公司"
+  },
+  {
+    "id": 23,
+    "title": "华漕小锣鼓",
+    "num": "Ⅰ-10",
+    "typeName": "传统音乐",
+    "districtName": "闵行区",
+    "department": "闵行区文化广播影视管理局"
+  },
+  {
+    "id": 24,
+    "title": "古琴艺术",
+    "num": "Ⅰ-11",
+    "typeName": "传统音乐",
+    "districtName": "市属单位",
+    "department": "上海七弦古琴文化发展基金会"
+  },
+  {
+    "id": 25,
+    "title": "古琴艺术",
+    "num": "Ⅰ-11",
+    "typeName": "传统音乐",
+    "districtName": "市属单位",
+    "department": " 上海音乐学院"
+  },
+  {
+    "id": 373,
+    "title": "古琴艺术",
+    "num": "Ⅰ-11",
+    "typeName": "传统音乐",
+    "districtName": "徐汇区",
+    "department": "上海徐汇古琴文化艺术研究中心"
+  },
+  {
+    "id": 374,
+    "title": "古琴艺术",
+    "num": "Ⅰ-11",
+    "typeName": "传统音乐",
+    "districtName": "杨浦区",
+    "department": "上海德素文化传播有限公司"
+  },
+  {
+    "id": 26,
+    "title": "上海玉佛禅寺传统梵呗艺术",
+    "num": "Ⅰ-12",
+    "typeName": "传统音乐",
+    "districtName": "普陀区",
+    "department": "上海玉佛禅寺"
+  },
+  {
+    "id": 27,
+    "title": "崇明吹打乐",
+    "num": "Ⅰ-13",
+    "typeName": "传统音乐",
+    "districtName": "崇明区",
+    "department": " 上海市崇明区新河镇文化体育广播电视站"
+  },
+  {
+    "id": 28,
+    "title": "浦东山歌",
+    "num": "Ⅰ-14",
+    "typeName": "传统音乐",
+    "districtName": "浦东新区",
+    "department": "张江镇文化服务中心"
+  },
+  {
+    "id": 29,
+    "title": "上海工人大锣鼓",
+    "num": "Ⅰ-15",
+    "typeName": "传统音乐",
+    "districtName": "杨浦区",
+    "department": "上海市杨浦区文化馆"
+  },
+  {
+    "id": 30,
+    "title": "浙派古筝艺术",
+    "num": "Ⅰ-16",
+    "typeName": "传统音乐",
+    "districtName": "市属单位",
+    "department": "上海音乐学院"
+  },
+  {
+    "id": 371,
+    "title": "竹笛艺术",
+    "num": "Ⅰ-17",
+    "typeName": "传统音乐",
+    "districtName": "市属单位",
+    "department": "上海音乐学院"
+  },
+  {
+    "id": 31,
+    "title": "奉贤滚灯",
+    "num": "Ⅱ-1",
+    "typeName": "传统舞蹈",
+    "districtName": "奉贤区",
+    "department": "上海市奉贤区柘林镇社会事业服务中心"
+  },
+  {
+    "id": 32,
+    "title": "马桥手狮舞",
+    "num": "Ⅱ-2",
+    "typeName": "传统舞蹈",
+    "districtName": "闵行区",
+    "department": "上海市闵行区马桥镇文化体育事业发展中心"
+  },
+  {
+    "id": 33,
+    "title": "卖盐茶",
+    "num": "Ⅱ-3",
+    "typeName": "传统舞蹈",
+    "districtName": "浦东新区",
+    "department": "上海市浦东新区文化艺术指导中心（上海市浦东新区群众文化艺术馆、上海市浦东新区电影发行放映管理站）"
+  },
+  {
+    "id": 34,
+    "title": "花篮马灯舞",
+    "num": "Ⅱ-4",
+    "typeName": "传统舞蹈",
+    "districtName": "松江区",
+    "department": "上海市松江区新浜镇社区服务中心（上海市松江区新浜镇文化体育服务所）"
+  },
+  {
+    "id": 35,
+    "title": "打莲湘",
+    "num": "Ⅱ-5",
+    "typeName": "传统舞蹈",
+    "districtName": "金山区",
+    "department": "上海市金山区廊下镇文化体育服务中心"
+  },
+  {
+    "id": 36,
+    "title": "打莲湘",
+    "num": "Ⅱ-5",
+    "typeName": "传统舞蹈",
+    "districtName": "浦东新区",
+    "department": " 上海市浦东新区惠南镇文化服务中心"
+  },
+  {
+    "id": 37,
+    "title": "打莲湘",
+    "num": "Ⅱ-5",
+    "typeName": "传统舞蹈",
+    "districtName": "奉贤区",
+    "department": "上海市奉贤区青村镇社会事业服务中心"
+  },
+  {
+    "id": 38,
+    "title": "花篮灯舞",
+    "num": "Ⅱ-6",
+    "typeName": "传统舞蹈",
+    "districtName": "浦东新区",
+    "department": " 上海市浦东新区曹路镇文化服务中心"
+  },
+  {
+    "id": 39,
+    "title": "吕巷小白龙",
+    "num": "Ⅱ-7",
+    "typeName": "传统舞蹈",
+    "districtName": "金山区",
+    "department": "上海市金山区吕巷镇社区党群服务中心（上海市金山区吕巷镇文化体育服务中心）"
+  },
+  {
+    "id": 40,
+    "title": "调狮子",
+    "num": "Ⅱ-8",
+    "typeName": "传统舞蹈",
+    "districtName": "崇明区",
+    "department": "上海市崇明区文化馆"
+  },
+  {
+    "id": 41,
+    "title": "腰鼓",
+    "num": "Ⅱ-9",
+    "typeName": "传统舞蹈",
+    "districtName": "金山区",
+    "department": "上海市金山区亭林镇文化体育服务中心"
+  },
+  {
+    "id": 42,
+    "title": "鲤鱼跳龙门",
+    "num": "Ⅱ-10",
+    "typeName": "传统舞蹈",
+    "districtName": "闵行区",
+    "department": "上海市闵行区江川文化馆"
+  },
+  {
+    "id": 45,
+    "title": "昆曲",
+    "num": "Ⅲ-1",
+    "typeName": "传统戏剧",
+    "districtName": "市属单位",
+    "department": "上海昆剧团"
+  },
+  {
+    "id": 46,
+    "title": "京剧",
+    "num": "Ⅲ-2",
+    "typeName": "传统戏剧",
+    "districtName": "市属单位",
+    "department": "上海京剧院"
+  },
+  {
+    "id": 47,
+    "title": "越剧",
+    "num": "Ⅲ-3",
+    "typeName": "传统戏剧",
+    "districtName": "市属单位",
+    "department": "上海越剧艺术传习所（上海越剧院）"
+  },
+  {
+    "id": 48,
+    "title": "越剧",
+    "num": "Ⅲ-3",
+    "typeName": "传统戏剧",
+    "districtName": "静安区",
+    "department": " 上海百乐门文化发展有限公司"
+  },
+  {
+    "id": 49,
+    "title": "沪剧",
+    "num": "Ⅲ-4",
+    "typeName": "传统戏剧",
+    "districtName": "市属单位",
+    "department": "上海沪剧艺术传习所（上海沪剧院）"
+  },
+  {
+    "id": 50,
+    "title": "沪剧",
+    "num": "Ⅲ-4",
+    "typeName": "传统戏剧",
+    "districtName": "长宁区",
+    "department": " 上海市长宁区沪剧传承中心（长宁沪剧团）"
+  },
+  {
+    "id": 51,
+    "title": "沪剧",
+    "num": "Ⅲ-4",
+    "typeName": "传统戏剧",
+    "districtName": "宝山区",
+    "department": "上海宝山沪剧艺术传承中心（宝山沪剧团）"
+  },
+  {
+    "id": 52,
+    "title": "沪剧",
+    "num": "Ⅲ-4",
+    "typeName": "传统戏剧",
+    "districtName": "浦东新区",
+    "department": "上海市浦东新区川沙新镇文化服务中心"
+  },
+  {
+    "id": 53,
+    "title": "沪剧",
+    "num": "Ⅲ-4",
+    "typeName": "传统戏剧",
+    "districtName": "浦东新区",
+    "department": "上海市浦东新区宣桥镇文化服务中心"
+  },
+  {
+    "id": 54,
+    "title": "淮剧",
+    "num": "Ⅲ-5",
+    "typeName": "传统戏剧",
+    "districtName": "市属单位",
+    "department": "上海淮剧艺术传习所（上海淮剧团）"
+  },
+  {
+    "id": 55,
+    "title": "皮影戏",
+    "num": "Ⅲ-6",
+    "typeName": "传统戏剧",
+    "districtName": "闵行区",
+    "department": "上海市闵行区七宝镇文化体育事业发展中心"
+  },
+  {
+    "id": 56,
+    "title": "皮影戏",
+    "num": "Ⅲ-6",
+    "typeName": "传统戏剧",
+    "districtName": "奉贤区",
+    "department": " 上海市奉贤区金汇镇社会事业服务中心"
+  },
+  {
+    "id": 57,
+    "title": "皮影戏",
+    "num": "Ⅲ-6",
+    "typeName": "传统戏剧",
+    "districtName": "松江区",
+    "department": "上海市松江区泗泾镇社区服务中心（上海市松江区泗泾镇文化体育服务所）"
+  },
+  {
+    "id": 58,
+    "title": "皮影戏",
+    "num": "Ⅲ-6",
+    "typeName": "传统戏剧",
+    "districtName": "徐汇区",
+    "department": "上海市徐汇区人民政府康健新村街道办事处"
+  },
+  {
+    "id": 59,
+    "title": "奉贤山歌剧",
+    "num": "Ⅲ-7",
+    "typeName": "传统戏剧",
+    "districtName": "奉贤区",
+    "department": " 上海市奉贤区南桥镇社会事业服务中心"
+  },
+  {
+    "id": 60,
+    "title": "扁担戏",
+    "num": "Ⅲ-8",
+    "typeName": "传统戏剧",
+    "districtName": "崇明区",
+    "department": " 上海市崇明区中兴镇文化体育广播电视站"
+  },
+  {
+    "id": 61,
+    "title": "滑稽戏",
+    "num": "Ⅲ-9",
+    "typeName": "传统戏剧",
+    "districtName": "市属单位",
+    "department": "上海滑稽剧团有限公司"
+  },
+  {
+    "id": 62,
+    "title": "海派木偶戏",
+    "num": "Ⅲ-10",
+    "typeName": "传统戏剧",
+    "districtName": "市属单位",
+    "department": "上海木偶剧团有限公司"
+  },
+  {
+    "id": 63,
+    "title": "锣鼓书",
+    "num": "Ⅳ-1",
+    "typeName": "曲艺",
+    "districtName": "浦东新区",
+    "department": "上海市浦东新区文化艺术指导中心（上海市浦东新区群众文化艺术馆、上海市浦东新区电影发行放映管理站）"
+  },
+  {
+    "id": 64,
+    "title": "评弹",
+    "num": "Ⅳ-2",
+    "typeName": "曲艺",
+    "districtName": "市属单位",
+    "department": "上海市书场工作者协会"
+  },
+  {
+    "id": 65,
+    "title": "评弹",
+    "num": "Ⅳ-2",
+    "typeName": "曲艺",
+    "districtName": "市属单位",
+    "department": " 上海评弹艺术传习所（上海评弹团）"
+  },
+  {
+    "id": 66,
+    "title": "浦东说书",
+    "num": "Ⅳ-3",
+    "typeName": "曲艺",
+    "districtName": "浦东新区",
+    "department": "上海市浦东新区北蔡镇文化服务中心"
+  },
+  {
+    "id": 67,
+    "title": "独脚戏",
+    "num": "Ⅳ-4",
+    "typeName": "曲艺",
+    "districtName": "黄浦区",
+    "department": "上海独脚戏艺术传承中心（上海市人民滑稽剧团）"
+  },
+  {
+    "id": 68,
+    "title": "宣卷",
+    "num": "Ⅳ-5",
+    "typeName": "曲艺",
+    "districtName": "青浦区",
+    "department": "上海市青浦区金泽镇文化体育服务中心"
+  },
+  {
+    "id": 69,
+    "title": "宣卷",
+    "num": "Ⅳ-5",
+    "typeName": "曲艺",
+    "districtName": "闵行区",
+    "department": "上海市闵行区浦江镇文化体育事业发展中心"
+  },
+  {
+    "id": 70,
+    "title": "浦东宣卷",
+    "num": "Ⅳ-5",
+    "typeName": "曲艺",
+    "districtName": "浦东新区",
+    "department": "上海市浦东新区周浦镇文化服务中心"
+  },
+  {
+    "id": 71,
+    "title": "上海说唱",
+    "num": "Ⅳ-6",
+    "typeName": "曲艺",
+    "districtName": "徐汇区",
+    "department": "上海市徐汇区人民政府徐家汇街道办事处"
+  },
+  {
+    "id": 72,
+    "title": "上海说唱",
+    "num": "Ⅳ-6",
+    "typeName": "曲艺",
+    "districtName": "浦东新区",
+    "department": " 上海市浦东新区祝桥镇文化服务中心"
+  },
+  {
+    "id": 73,
+    "title": "白杨村山歌",
+    "num": "Ⅴ-1",
+    "typeName": "民间文学",
+    "districtName": "奉贤区",
+    "department": " 上海市奉贤区金汇镇社会事业服务中心"
+  },
+  {
+    "id": 74,
+    "title": "浦东地区哭嫁哭丧歌",
+    "num": "Ⅴ-2",
+    "typeName": "民间文学",
+    "districtName": "浦东新区",
+    "department": "上海市浦东新区文化艺术指导中心（上海市浦东新区群众文化艺术馆、上海市浦东新区电影发行放映管理站）"
+  },
+  {
+    "id": 75,
+    "title": "沪谚",
+    "num": "Ⅴ-3",
+    "typeName": "民间文学",
+    "districtName": "闵行区",
+    "department": "上海市闵行区浦江镇文化体育事业发展中心"
+  },
+  {
+    "id": 76,
+    "title": "沪上闻人名宅掌故与口碑",
+    "num": "Ⅴ-4",
+    "typeName": "民间文学",
+    "districtName": "徐汇区",
+    "department": "上海市徐汇区人民政府湖南路街道办事处"
+  },
+  {
+    "id": 77,
+    "title": "上海花样经",
+    "num": "Ⅴ-5",
+    "typeName": "民间文学",
+    "districtName": "杨浦区",
+    "department": "上海市杨浦区人民政府长海路街道办事处"
+  },
+  {
+    "id": 78,
+    "title": "崇明山歌",
+    "num": "Ⅴ-6",
+    "typeName": "民间文学",
+    "districtName": "崇明区",
+    "department": "上海市崇明区陈家镇文化体育广播电视站"
+  },
+  {
+    "id": 79,
+    "title": "新浜山歌",
+    "num": "Ⅴ-7",
+    "typeName": "民间文学",
+    "districtName": "松江区",
+    "department": "上海市松江区新浜镇社区服务中心（上海市松江区新浜镇文化体育服务所）"
+  },
+  {
+    "id": 80,
+    "title": "杨瑟严的故事",
+    "num": "Ⅴ-8",
+    "typeName": "民间文学",
+    "districtName": "崇明区",
+    "department": "上海市崇明区建设镇文化体育广播电视站"
+  },
+  {
+    "id": 81,
+    "title": "萧泾寺传说",
+    "num": "Ⅴ-9",
+    "typeName": "民间文学",
+    "districtName": "宝山区",
+    "department": "上海市宝山区罗泾镇社会事务服务中心（上海市宝山区罗泾镇社区文化活动中心）"
+  },
+  {
+    "id": 82,
+    "title": "小刀会传说",
+    "num": "Ⅴ-10",
+    "typeName": "民间文学",
+    "districtName": "青浦区",
+    "department": " 上海市青浦区白鹤镇文化体育服务中心"
+  },
+  {
+    "id": 83,
+    "title": "上海绕口令",
+    "num": "Ⅴ-11",
+    "typeName": "民间文学",
+    "districtName": "徐汇区",
+    "department": "上海市徐汇区人民政府天平路街道办事处"
+  },
+  {
+    "id": 84,
+    "title": "川沙民间故事",
+    "num": "Ⅴ-12",
+    "typeName": "民间文学",
+    "districtName": "浦东新区",
+    "department": " 上海市浦东新区川沙新镇文化服务中心"
+  },
+  {
+    "id": 85,
+    "title": "淀山湖传说",
+    "num": "Ⅴ-13",
+    "typeName": "民间文学",
+    "districtName": "青浦区",
+    "department": " 上海市青浦区朱家角镇文化体育服务中心"
+  },
+  {
+    "id": 86,
+    "title": "崇明俗语",
+    "num": "Ⅴ-14",
+    "typeName": "民间文学",
+    "districtName": "崇明区",
+    "department": " 上海市崇明区文化馆"
+  },
+  {
+    "id": 87,
+    "title": "曹路民间故事",
+    "num": "Ⅴ-15",
+    "typeName": "民间文学",
+    "districtName": "浦东新区",
+    "department": " 上海市浦东新区曹路镇文化服务中心"
+  },
+  {
+    "id": 375,
+    "title": "灯谜",
+    "num": "Ⅴ-16",
+    "typeName": "民间文学",
+    "districtName": "浦东新区",
+    "department": "上海市浦东新区浦东文化馆"
+  },
+  {
+    "id": 376,
+    "title": "灯谜",
+    "num": "Ⅴ-16",
+    "typeName": "民间文学",
+    "districtName": "嘉定区",
+    "department": "上海市嘉定区南翔镇文化体育服务中心"
+  },
+  {
+    "id": 377,
+    "title": "上海童谣",
+    "num": "Ⅴ-17",
+    "typeName": "民间文学",
+    "districtName": "市属单位",
+    "department": "上海民间文艺家协会"
+  },
+  {
+    "id": 43,
+    "title": "浦东绕龙灯",
+    "num": "Ⅵ-1",
+    "typeName": "传统舞蹈",
+    "districtName": "浦东新区",
+    "department": "上海市浦东新区三林镇文化服务中心"
+  },
+  {
+    "id": 90,
+    "title": "鸟哨",
+    "num": "Ⅵ-2",
+    "typeName": "传统体育、游艺与杂技",
+    "districtName": "浦东新区",
+    "department": " 上海市浦东新区南汇新城镇文化服务中心"
+  },
+  {
+    "id": 91,
+    "title": "鸟哨",
+    "num": "Ⅵ-2",
+    "typeName": "传统体育、游艺与杂技",
+    "districtName": "崇明区",
+    "department": "上海市崇明区陈家镇文化体育广播电视站"
+  },
+  {
+    "id": 92,
+    "title": "耍石担石锁",
+    "num": "Ⅵ-3",
+    "typeName": "传统体育、游艺与杂技",
+    "districtName": "静安区",
+    "department": " 上海静安区天目西路街道社区文化活动中心"
+  },
+  {
+    "id": 93,
+    "title": "摇快船",
+    "num": "Ⅵ-4",
+    "typeName": "传统体育、游艺与杂技",
+    "districtName": "青浦区",
+    "department": " 上海市青浦区朱家角镇文化体育服务中心"
+  },
+  {
+    "id": 347,
+    "title": "中医导引法（古本易筋经十二势导引法）",
+    "num": "Ⅵ-5",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海传承导引医学研究所"
+  },
+  {
+    "id": 348,
+    "title": "中医导引法（坐姿八段锦导引法）",
+    "num": "Ⅵ-5",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海传承导引医学研究所"
+  },
+  {
+    "id": 94,
+    "title": "练功十八法",
+    "num": "Ⅵ-6",
+    "typeName": "传统体育、游艺与杂技",
+    "districtName": "市属单位",
+    "department": "上海市练功十八法协会"
+  },
+  {
+    "id": 95,
+    "title": "海派杂技",
+    "num": "Ⅵ-7",
+    "typeName": "传统体育、游艺与杂技",
+    "districtName": "市属单位",
+    "department": "上海杂技团有限公司"
+  },
+  {
+    "id": 96,
+    "title": "海派魔术",
+    "num": "Ⅵ-8",
+    "typeName": "传统体育、游艺与杂技",
+    "districtName": "浦东新区",
+    "department": "上海市浦东新区南码头社区文化活动中心"
+  },
+  {
+    "id": 97,
+    "title": "绵拳",
+    "num": "Ⅵ-9",
+    "typeName": "传统体育、游艺与杂技",
+    "districtName": "杨浦区",
+    "department": "上海市杨浦区江浦社区文化活动中心"
+  },
+  {
+    "id": 380,
+    "title": "绵拳",
+    "num": "Ⅵ-9",
+    "typeName": "传统体育、游艺与杂技",
+    "districtName": "嘉定区",
+    "department": "上海嘉绵坊文化发展有限公司"
+  },
+  {
+    "id": 98,
+    "title": "益智图",
+    "num": "Ⅵ-10",
+    "typeName": "传统体育、游艺与杂技",
+    "districtName": "崇明区",
+    "department": "上海市崇明区文化馆"
+  },
+  {
+    "id": 99,
+    "title": "船拳",
+    "num": "Ⅵ-11",
+    "typeName": "传统体育、游艺与杂技",
+    "districtName": "青浦区",
+    "department": "上海市青浦区文化馆（上海青浦画院）"
+  },
+  {
+    "id": 100,
+    "title": "太极拳",
+    "num": "Ⅵ-12",
+    "typeName": "传统体育、游艺与杂技",
+    "districtName": "市属单位",
+    "department": " 上海鉴泉太极拳社"
+  },
+  {
+    "id": 101,
+    "title": "太极拳",
+    "num": "Ⅵ-12",
+    "typeName": "传统体育、游艺与杂技",
+    "districtName": "浦东新区",
+    "department": " 龙演文化发展（上海）有限公司"
+  },
+  {
+    "id": 102,
+    "title": "太极拳",
+    "num": "Ⅵ-12",
+    "typeName": "传统体育、游艺与杂技",
+    "districtName": "徐汇区",
+    "department": " 上海市徐汇区人民政府斜土路街道办事处"
+  },
+  {
+    "id": 103,
+    "title": "太极拳",
+    "num": "Ⅵ-12",
+    "typeName": "传统体育、游艺与杂技",
+    "districtName": "浦东新区",
+    "department": " 上海市浦东新区金桥镇文化服务中心"
+  },
+  {
+    "id": 104,
+    "title": "卢氏心意拳",
+    "num": "Ⅵ-13",
+    "typeName": "传统体育、游艺与杂技",
+    "districtName": "普陀区",
+    "department": "上海心意六合健身咨询有限公司"
+  },
+  {
+    "id": 105,
+    "title": "打花棍",
+    "num": "Ⅵ-14",
+    "typeName": "传统体育、游艺与杂技",
+    "districtName": "静安区",
+    "department": "上海市静安区宝山路街道社区文化活动中心"
+  },
+  {
+    "id": 106,
+    "title": "八卦掌",
+    "num": "Ⅵ-15",
+    "typeName": "传统体育、游艺与杂技",
+    "districtName": "市属单位",
+    "department": "上海市八卦掌协会"
+  },
+  {
+    "id": 107,
+    "title": "形意拳",
+    "num": "Ⅵ-16",
+    "typeName": "传统体育、游艺与杂技",
+    "districtName": "徐汇区",
+    "department": "上海梅陇文化馆"
+  },
+  {
+    "id": 108,
+    "title": "形意拳",
+    "num": "Ⅵ-16",
+    "typeName": "传统体育、游艺与杂技",
+    "districtName": "松江区",
+    "department": "上海市松江区小昆山镇社区服务中心（上海市松江区小昆山镇文化体育服务所）"
+  },
+  {
+    "id": 109,
+    "title": "查拳",
+    "num": "Ⅵ-17",
+    "typeName": "传统体育、游艺与杂技",
+    "districtName": "市属单位",
+    "department": "上海中华武术会"
+  },
+  {
+    "id": 378,
+    "title": "华拳",
+    "num": "Ⅵ-18",
+    "typeName": "传统体育、游艺与杂技",
+    "districtName": "浦东新区",
+    "department": "上海市浦东新区高东镇文化服务中心"
+  },
+  {
+    "id": 379,
+    "title": "风筝制作与放飞技艺",
+    "num": "Ⅵ-19",
+    "typeName": "传统体育、游艺与杂技",
+    "districtName": "杨浦区",
+    "department": "上海杨浦区新江湾城社区体育健身俱乐部"
+  },
+  {
+    "id": 111,
+    "title": "顾绣",
+    "num": "Ⅶ-1",
+    "typeName": "传统美术",
+    "districtName": "松江区",
+    "department": "上海市松江区文化馆"
+  },
+  {
+    "id": 385,
+    "title": "顾绣",
+    "num": "Ⅶ-1",
+    "typeName": "传统美术",
+    "districtName": "嘉定区",
+    "department": "露香园顾绣（上海）艺术品有限公司"
+  },
+  {
+    "id": 112,
+    "title": "嘉定竹刻",
+    "num": "Ⅶ-2",
+    "typeName": "传统美术",
+    "districtName": "嘉定区",
+    "department": "上海市嘉定区竹刻协会"
+  },
+  {
+    "id": 113,
+    "title": "黄杨木雕",
+    "num": "Ⅶ-3",
+    "typeName": "传统美术",
+    "districtName": "徐汇区",
+    "department": "上海市徐汇区人民政府长桥街道办事处"
+  },
+  {
+    "id": 114,
+    "title": "上海剪纸",
+    "num": "Ⅶ-4",
+    "typeName": "传统美术",
+    "districtName": "徐汇区",
+    "department": "上海市徐汇区人民政府枫林路街道办事处"
+  },
+  {
+    "id": 115,
+    "title": "上海剪纸",
+    "num": "Ⅶ-4",
+    "typeName": "传统美术",
+    "districtName": "市属单位",
+    "department": "上海工艺美术有限公司工艺美术研究所"
+  },
+  {
+    "id": 116,
+    "title": "上海剪纸",
+    "num": "Ⅶ-4",
+    "typeName": "传统美术",
+    "districtName": "黄浦区",
+    "department": "上海守白文化艺术有限公司"
+  },
+  {
+    "id": 117,
+    "title": "上海剪纸",
+    "num": "Ⅶ-4",
+    "typeName": "传统美术",
+    "districtName": "闵行区",
+    "department": "上海市闵行区颛桥镇文化体育事业发展中心"
+  },
+  {
+    "id": 118,
+    "title": "上海剪纸",
+    "num": "Ⅶ-4",
+    "typeName": "传统美术",
+    "districtName": "松江区",
+    "department": "上海市松江区文化馆"
+  },
+  {
+    "id": 119,
+    "title": "上海剪纸",
+    "num": "Ⅶ-4",
+    "typeName": "传统美术",
+    "districtName": "长宁区",
+    "department": "上海市长宁区新泾镇社区文化事务中心"
+  },
+  {
+    "id": 120,
+    "title": "上海剪纸",
+    "num": "Ⅶ-4",
+    "typeName": "传统美术",
+    "districtName": "虹口区",
+    "department": "上海市虹口区凉城新村街道办事处"
+  },
+  {
+    "id": 121,
+    "title": "上海面人赵",
+    "num": "Ⅶ-5",
+    "typeName": "传统美术",
+    "districtName": "市属单位",
+    "department": "上海工艺美术有限公司工艺美术研究所"
+  },
+  {
+    "id": 122,
+    "title": "面塑",
+    "num": "Ⅶ-5",
+    "typeName": "传统美术",
+    "districtName": "杨浦区",
+    "department": " 上海市杨浦区人民政府新江湾城社区文化活动中心"
+  },
+  {
+    "id": 123,
+    "title": "面塑",
+    "num": "Ⅶ-5",
+    "typeName": "传统美术",
+    "districtName": "长宁区",
+    "department": "上海市长宁区天山社区文化活动中心"
+  },
+  {
+    "id": 124,
+    "title": "上海灯彩",
+    "num": "Ⅶ-6",
+    "typeName": "传统美术",
+    "districtName": "黄浦区",
+    "department": "上海大世界传艺中心"
+  },
+  {
+    "id": 125,
+    "title": "上海灯彩",
+    "num": "Ⅶ-6",
+    "typeName": "传统美术",
+    "districtName": "市属单位",
+    "department": "上海工艺美术有限公司工艺美术研究所"
+  },
+  {
+    "id": 126,
+    "title": "连环画",
+    "num": "Ⅶ-7",
+    "typeName": "传统美术",
+    "districtName": "徐汇区",
+    "department": "上海市徐汇区土山湾博物馆"
+  },
+  {
+    "id": 127,
+    "title": "连环画",
+    "num": "Ⅶ-7",
+    "typeName": "传统美术",
+    "districtName": "徐汇区",
+    "department": "上海市徐汇区人民政府湖南路街道办事处"
+  },
+  {
+    "id": 128,
+    "title": "连环画",
+    "num": "Ⅶ-7",
+    "typeName": "传统美术",
+    "districtName": "市属单位",
+    "department": "上海人民美术出版社"
+  },
+  {
+    "id": 129,
+    "title": "连环画",
+    "num": "Ⅶ-7",
+    "typeName": "传统美术",
+    "districtName": "市属单位",
+    "department": " 上海海派连环画中心"
+  },
+  {
+    "id": 130,
+    "title": "农民画（金山农民画）",
+    "num": "Ⅶ-8",
+    "typeName": "传统美术",
+    "districtName": "金山区",
+    "department": "上海市金山农民画院"
+  },
+  {
+    "id": 131,
+    "title": "农民画（西郊农民画）",
+    "num": "Ⅶ-8",
+    "typeName": "传统美术",
+    "districtName": "长宁区",
+    "department": "上海市长宁新泾镇社区文化事务中心"
+  },
+  {
+    "id": 132,
+    "title": "灶花",
+    "num": "Ⅶ-9",
+    "typeName": "传统美术",
+    "districtName": "浦东新区",
+    "department": "上海市浦东新区文化艺术指导中心（上海市浦东新区群众文化艺术馆、上海市浦东新区电影发行放映管理站）"
+  },
+  {
+    "id": 133,
+    "title": "灶花",
+    "num": "Ⅶ-9",
+    "typeName": "传统美术",
+    "districtName": "崇明区",
+    "department": "上海市崇明灶文化研究会"
+  },
+  {
+    "id": 134,
+    "title": "奉贤乡土纸艺",
+    "num": "Ⅶ-10",
+    "typeName": "传统美术",
+    "districtName": "奉贤区",
+    "department": "上海市奉贤区文化馆（上海市奉贤区非物质文化遗产保护和传承中心）"
+  },
+  {
+    "id": 135,
+    "title": "罗店彩灯",
+    "num": "Ⅶ-11",
+    "typeName": "传统美术",
+    "districtName": "宝山区",
+    "department": "上海市宝山区罗店镇社会事务服务中心（上海市宝山区罗店镇社区文化活动中心）"
+  },
+  {
+    "id": 136,
+    "title": "吹塑纸版画",
+    "num": "Ⅶ-12",
+    "typeName": "传统美术",
+    "districtName": "宝山区",
+    "department": "上海市宝山区杨行镇社会事务服务中心（上海市宝山区杨行镇社区文化活动中心）"
+  },
+  {
+    "id": 137,
+    "title": "石雕",
+    "num": "Ⅶ-13",
+    "typeName": "传统美术",
+    "districtName": "浦东新区",
+    "department": "上海市浦东新区书院镇文化服务中心"
+  },
+  {
+    "id": 138,
+    "title": "石雕",
+    "num": "Ⅶ-13",
+    "typeName": "传统美术",
+    "districtName": "长宁区",
+    "department": "上海市长宁民俗文化中心"
+  },
+  {
+    "id": 139,
+    "title": "石雕",
+    "num": "Ⅶ-13",
+    "typeName": "传统美术",
+    "districtName": "普陀区",
+    "department": "上海市普陀区甘泉社区文化活动中心"
+  },
+  {
+    "id": 140,
+    "title": "月份牌年画",
+    "num": "Ⅶ-14",
+    "typeName": "传统美术",
+    "districtName": "静安区",
+    "department": "上海市静安区文物史料馆"
+  },
+  {
+    "id": 141,
+    "title": "月份牌年画",
+    "num": "Ⅶ-14",
+    "typeName": "传统美术",
+    "districtName": "市属单位",
+    "department": "上海市美术家协会"
+  },
+  {
+    "id": 142,
+    "title": "紫檀雕刻",
+    "num": "Ⅶ-15",
+    "typeName": "传统美术",
+    "districtName": "市属单位",
+    "department": "上海中国紫檀文化研究院"
+  },
+  {
+    "id": 143,
+    "title": "紫檀雕刻",
+    "num": "Ⅶ-15",
+    "typeName": "传统美术",
+    "districtName": "市属单位",
+    "department": " 上海市收藏协会"
+  },
+  {
+    "id": 144,
+    "title": "海派玉雕",
+    "num": "Ⅶ-16",
+    "typeName": "传统美术",
+    "districtName": "市属单位",
+    "department": "上海海派玉雕文化协会"
+  },
+  {
+    "id": 145,
+    "title": "海派玉雕（水晶雕刻）",
+    "num": "Ⅶ-16",
+    "typeName": "传统美术",
+    "districtName": "普陀区",
+    "department": "上海市普陀区文化馆"
+  },
+  {
+    "id": 146,
+    "title": "海派玉雕（琥珀雕刻）",
+    "num": "Ⅶ-16",
+    "typeName": "传统美术",
+    "districtName": "市属单位",
+    "department": " 上海工艺美术职业学院"
+  },
+  {
+    "id": 147,
+    "title": "海派玉雕（琥珀雕刻）",
+    "num": "Ⅶ-16",
+    "typeName": "传统美术",
+    "districtName": "市属单位",
+    "department": "上海市非物质文化遗产保护协会"
+  },
+  {
+    "id": 148,
+    "title": "象牙篾丝编织",
+    "num": "Ⅶ-17",
+    "typeName": "传统美术",
+    "districtName": "静安区",
+    "department": "上海爱醒文化传播有限公司"
+  },
+  {
+    "id": 149,
+    "title": "上海绒绣",
+    "num": "Ⅶ-18",
+    "typeName": "传统美术",
+    "districtName": "浦东新区",
+    "department": "上海黎辉绒绣文化发展有限公司"
+  },
+  {
+    "id": 150,
+    "title": "上海绒绣",
+    "num": "Ⅶ-18",
+    "typeName": "传统美术",
+    "districtName": "浦东新区",
+    "department": " 上海市浦东新区高桥镇文化服务中心"
+  },
+  {
+    "id": 151,
+    "title": "上海绒绣",
+    "num": "Ⅶ-18",
+    "typeName": "传统美术",
+    "districtName": "市属单位",
+    "department": "上海工艺美术有限公司工艺美术研究所"
+  },
+  {
+    "id": 152,
+    "title": "上海绒绣",
+    "num": "Ⅶ-18",
+    "typeName": "传统美术",
+    "districtName": "市属单位",
+    "department": "恒源祥（集团）有限公司"
+  },
+  {
+    "id": 153,
+    "title": "棕榈叶编织",
+    "num": "Ⅶ-19",
+    "typeName": "传统美术",
+    "districtName": "杨浦区",
+    "department": "上海市杨浦区人民政府五角场街道办事处"
+  },
+  {
+    "id": 154,
+    "title": "建筑微雕",
+    "num": "Ⅶ-20",
+    "typeName": "传统美术",
+    "districtName": "杨浦区",
+    "department": " 上海杨浦区殷行社区文化活动中心"
+  },
+  {
+    "id": 155,
+    "title": "上海宣传画",
+    "num": "Ⅶ-21",
+    "typeName": "传统美术",
+    "districtName": "市属单位",
+    "department": "上海人民美术出版社"
+  },
+  {
+    "id": 156,
+    "title": "烙画",
+    "num": "Ⅶ-22",
+    "typeName": "传统美术",
+    "districtName": "青浦区",
+    "department": "上海市青浦区金泽镇文化体育服务中心"
+  },
+  {
+    "id": 157,
+    "title": "上海细刻",
+    "num": "Ⅶ-23",
+    "typeName": "传统美术",
+    "districtName": "市属单位",
+    "department": "上海工艺美术研究所"
+  },
+  {
+    "id": 158,
+    "title": "上海细刻",
+    "num": "Ⅶ-23",
+    "typeName": "传统美术",
+    "districtName": "闵行区",
+    "department": "上海市闵行区梅陇镇文化体育事业发展中心"
+  },
+  {
+    "id": 386,
+    "title": "海派紫砂艺术",
+    "num": "Ⅶ-24",
+    "typeName": "传统美术",
+    "districtName": "市属单位",
+    "department": "上海供春陶业有限公司"
+  },
+  {
+    "id": 159,
+    "title": "海派紫砂艺术",
+    "num": "Ⅶ-24",
+    "typeName": "传统美术",
+    "districtName": "市属单位",
+    "department": " 上海市收藏协会"
+  },
+  {
+    "id": 160,
+    "title": "印章艺术雕刻",
+    "num": "Ⅶ-25",
+    "typeName": "传统美术",
+    "districtName": "市属单位",
+    "department": "上海长江企业发展合作公司"
+  },
+  {
+    "id": 161,
+    "title": "瓷刻",
+    "num": "Ⅶ-26",
+    "typeName": "传统美术",
+    "districtName": "浦东新区",
+    "department": " 上海市浦东新区三林镇文化服务中心"
+  },
+  {
+    "id": 162,
+    "title": "瓷刻",
+    "num": "Ⅶ-26",
+    "typeName": "传统美术",
+    "districtName": "普陀区",
+    "department": "上海市普陀区宜川路街道社区学校"
+  },
+  {
+    "id": 387,
+    "title": "木雕",
+    "num": "Ⅶ-27",
+    "typeName": "传统美术",
+    "districtName": "奉贤区",
+    "department": "上海翰林家具制造有限公司"
+  },
+  {
+    "id": 163,
+    "title": "奉城木雕",
+    "num": "Ⅶ-27",
+    "typeName": "传统美术",
+    "districtName": "奉贤区",
+    "department": "上海市奉贤区奉城镇社会事业服务中心"
+  },
+  {
+    "id": 164,
+    "title": "上海砚刻",
+    "num": "Ⅶ-28",
+    "typeName": "传统美术",
+    "districtName": "市属单位",
+    "department": "上海工艺美术有限公司工艺美术研究所"
+  },
+  {
+    "id": 165,
+    "title": "海派瓷艺",
+    "num": "Ⅶ-29",
+    "typeName": "传统美术",
+    "districtName": "普陀区",
+    "department": "上海半岛瓷艺馆"
+  },
+  {
+    "id": 166,
+    "title": "海上书法",
+    "num": "Ⅶ-30",
+    "typeName": "传统美术",
+    "districtName": "市属单位",
+    "department": "上海市书法家协会"
+  },
+  {
+    "id": 167,
+    "title": "上海牙雕",
+    "num": "Ⅶ-31",
+    "typeName": "传统美术",
+    "districtName": "市属单位",
+    "department": "上海工艺美术有限公司工艺美术研究所"
+  },
+  {
+    "id": 168,
+    "title": "帛画",
+    "num": "Ⅶ-32",
+    "typeName": "传统美术",
+    "districtName": "市属单位",
+    "department": "上海穆益林帛画艺术馆"
+  },
+  {
+    "id": 388,
+    "title": "海派盆景技艺",
+    "num": "Ⅶ-33",
+    "typeName": "传统美术",
+    "districtName": "徐汇区",
+    "department": "上海植物园"
+  },
+  {
+    "id": 169,
+    "title": "海派盆景技艺",
+    "num": "Ⅶ-33",
+    "typeName": "传统美术",
+    "districtName": "浦东新区",
+    "department": "上海市浦东新区三林镇文化服务中心"
+  },
+  {
+    "id": 170,
+    "title": "微型明清家具制作技艺",
+    "num": "Ⅶ-34",
+    "typeName": "传统美术",
+    "districtName": "浦东新区",
+    "department": "上海市浦东新区浦兴社区文化活动中心"
+  },
+  {
+    "id": 171,
+    "title": "根雕",
+    "num": "Ⅶ-35",
+    "typeName": "传统美术",
+    "districtName": "市属单位",
+    "department": "上海市收藏协会"
+  },
+  {
+    "id": 172,
+    "title": "根雕",
+    "num": "Ⅶ-35",
+    "typeName": "传统美术",
+    "districtName": "长宁区",
+    "department": "上海奇木斋文化艺术有限公司"
+  },
+  {
+    "id": 173,
+    "title": "琉璃烧制技艺",
+    "num": "Ⅶ-36",
+    "typeName": "传统美术",
+    "districtName": "黄浦区",
+    "department": "上海琉璃艺术博物馆"
+  },
+  {
+    "id": 174,
+    "title": "琉璃烧制技艺",
+    "num": "Ⅶ-36",
+    "typeName": "传统美术",
+    "districtName": "奉贤区",
+    "department": "上海大伦实业有限公司"
+  },
+  {
+    "id": 175,
+    "title": "海派插花",
+    "num": "Ⅶ-37",
+    "typeName": "传统美术",
+    "districtName": "市属单位",
+    "department": "上海市插花花艺协会"
+  },
+  {
+    "id": 381,
+    "title": "上海丝绣",
+    "num": "Ⅶ-38",
+    "typeName": "传统美术",
+    "districtName": "市属单位",
+    "department": "上海工艺美术有限公司工艺美术研究所"
+  },
+  {
+    "id": 382,
+    "title": "上海丝绣",
+    "num": "Ⅶ-38",
+    "typeName": "传统美术",
+    "districtName": "长宁区",
+    "department": "上海善霖商务咨询有限公司"
+  },
+  {
+    "id": 383,
+    "title": "蛋雕",
+    "num": "Ⅶ-39",
+    "typeName": "传统美术",
+    "districtName": "长宁区",
+    "department": "上海廿四文化发展交流中心"
+  },
+  {
+    "id": 384,
+    "title": "水印版画",
+    "num": "Ⅶ-40",
+    "typeName": "传统美术",
+    "districtName": "青浦区",
+    "department": "上海市青浦区文化馆（上海青浦画院）"
+  },
+  {
+    "id": 177,
+    "title": "乌泥泾手工棉纺织技艺",
+    "num": "Ⅷ-1",
+    "typeName": "传统技艺",
+    "districtName": "徐汇区",
+    "department": "上海市徐汇区华泾镇人民政府"
+  },
+  {
+    "id": 178,
+    "title": "朵云轩木版水印技艺",
+    "num": "Ⅷ-2",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海朵云轩集团有限公司"
+  },
+  {
+    "id": 179,
+    "title": "老凤祥金银细工制作技艺",
+    "num": "Ⅷ-3",
+    "typeName": "传统技艺",
+    "districtName": "黄浦区",
+    "department": "上海老凤祥有限公司"
+  },
+  {
+    "id": 180,
+    "title": "杏花楼广式月饼制作技艺",
+    "num": "Ⅷ-4",
+    "typeName": "传统技艺",
+    "districtName": "黄浦区",
+    "department": "杏花楼食品餐饮股份有限公司"
+  },
+  {
+    "id": 181,
+    "title": "培罗蒙奉帮裁缝技艺",
+    "num": "Ⅷ-5",
+    "typeName": "传统技艺",
+    "districtName": "黄浦区",
+    "department": "上海培罗蒙西服公司"
+  },
+  {
+    "id": 182,
+    "title": "亨生奉帮裁缝技艺",
+    "num": "Ⅷ-6",
+    "typeName": "传统技艺",
+    "districtName": "静安区",
+    "department": "上海亨生西服有限公司"
+  },
+  {
+    "id": 183,
+    "title": "鼎丰乳腐酿造工艺",
+    "num": "Ⅷ-7",
+    "typeName": "传统技艺",
+    "districtName": "奉贤区",
+    "department": "上海鼎丰酿造食品有限公司"
+  },
+  {
+    "id": 184,
+    "title": "南翔小笼馒头制作技艺",
+    "num": "Ⅷ-8",
+    "typeName": "传统技艺",
+    "districtName": "黄浦区",
+    "department": "上海豫园南翔馒头店有限公司"
+  },
+  {
+    "id": 185,
+    "title": "南翔小笼馒头制作技艺",
+    "num": "Ⅷ-8",
+    "typeName": "传统技艺",
+    "districtName": "嘉定区",
+    "department": "上海南翔老街建设发展有限公司"
+  },
+  {
+    "id": 186,
+    "title": "功德林素食制作技艺",
+    "num": "Ⅷ-9",
+    "typeName": "传统技艺",
+    "districtName": "黄浦区",
+    "department": "上海功德林素食有限公司"
+  },
+  {
+    "id": 187,
+    "title": "绿杨村川扬菜点制作工艺",
+    "num": "Ⅷ-10",
+    "typeName": "传统技艺",
+    "districtName": "静安区",
+    "department": "上海绿杨村酒家股份有限公司"
+  },
+  {
+    "id": 188,
+    "title": "凯司令蛋糕制作技艺",
+    "num": "Ⅷ-11",
+    "typeName": "传统技艺",
+    "districtName": "静安区",
+    "department": "上海凯司令食品股份有限公司"
+  },
+  {
+    "id": 189,
+    "title": "海派旗袍制作技艺",
+    "num": "Ⅷ-12",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海市非物质文化遗产保护协会"
+  },
+  {
+    "id": 190,
+    "title": "海派旗袍制作技艺",
+    "num": "Ⅷ-12",
+    "typeName": "传统技艺",
+    "districtName": "徐汇区",
+    "department": "上海丝绸集团文化发展有限公司分公司"
+  },
+  {
+    "id": 191,
+    "title": "钱币生产的手工雕刻技艺",
+    "num": "Ⅷ-13",
+    "typeName": "传统技艺",
+    "districtName": "普陀区",
+    "department": "上海造币有限公司"
+  },
+  {
+    "id": 192,
+    "title": "钩针编织技艺",
+    "num": "Ⅷ-14",
+    "typeName": "传统技艺",
+    "districtName": "闵行区",
+    "department": "上海市闵行区莘庄镇文化体育事业发展中心"
+  },
+  {
+    "id": 193,
+    "title": "印泥制作技艺（鲁庵印泥制作技艺）",
+    "num": "Ⅷ-15",
+    "typeName": "传统技艺",
+    "districtName": "静安区",
+    "department": "上海市静安区文物史料馆（中国劳动组合书记部旧址陈列馆）"
+  },
+  {
+    "id": 194,
+    "title": "印泥制作技艺（潜泉印泥制作技艺）",
+    "num": "Ⅷ-15",
+    "typeName": "传统技艺",
+    "districtName": "黄浦区",
+    "department": "上海西泠印社有限公司"
+  },
+  {
+    "id": 401,
+    "title": "中式服装制作技艺（中式礼服制作技艺）",
+    "num": "Ⅷ-16",
+    "typeName": "传统技艺",
+    "districtName": "虹口区",
+    "department": "上海蔓楼兰企业发展有限公司"
+  },
+  {
+    "id": 195,
+    "title": "中式服装制作技艺（中式女装制作技艺）",
+    "num": "Ⅷ-16",
+    "typeName": "传统技艺",
+    "districtName": "静安区",
+    "department": " 上海鸿翔制衣有限公司"
+  },
+  {
+    "id": 196,
+    "title": "中式服装制作技艺（中式女装制作技艺）",
+    "num": "Ⅷ-16",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海市服饰学会"
+  },
+  {
+    "id": 197,
+    "title": "中式服装制作技艺（中式男装制作技艺）",
+    "num": "Ⅷ-16",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海市非物质文化遗产保护协会"
+  },
+  {
+    "id": 198,
+    "title": "钱万隆酱油酿造技艺",
+    "num": "Ⅷ-17",
+    "typeName": "传统技艺",
+    "districtName": "浦东新区",
+    "department": "上海钱万隆酿造厂"
+  },
+  {
+    "id": 199,
+    "title": "王家沙本帮点心制作技艺",
+    "num": "Ⅷ-18",
+    "typeName": "传统技艺",
+    "districtName": "静安区",
+    "department": " 上海王家沙餐饮股份有限公司"
+  },
+  {
+    "id": 200,
+    "title": "三林刺绣技艺",
+    "num": "Ⅷ-19",
+    "typeName": "传统技艺",
+    "districtName": "浦东新区",
+    "department": " 上海市浦东新区三林镇文化服务中心"
+  },
+  {
+    "id": 176,
+    "title": "徐行草编",
+    "num": "Ⅷ-20",
+    "typeName": "传统美术",
+    "districtName": "嘉定区",
+    "department": "上海徐行黄草编织专业合作社"
+  },
+  {
+    "id": 201,
+    "title": "罗泾十字挑花技艺",
+    "num": "Ⅷ-21",
+    "typeName": "传统技艺",
+    "districtName": "宝山区",
+    "department": " 上海市宝山区罗泾镇社会事务服务中心（上海市宝山区罗泾镇社区文化活动中心）"
+  },
+  {
+    "id": 202,
+    "title": "上海黄酒传统酿造技艺",
+    "num": "Ⅷ-22",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海石库门酿酒有限公司"
+  },
+  {
+    "id": 203,
+    "title": "枫泾丁蹄制作技艺",
+    "num": "Ⅷ-23",
+    "typeName": "传统技艺",
+    "districtName": "金山区",
+    "department": "上海丁义兴食品股份有限公司"
+  },
+  {
+    "id": 204,
+    "title": "高桥松饼制作技艺",
+    "num": "Ⅷ-24",
+    "typeName": "传统技艺",
+    "districtName": "浦东新区",
+    "department": " 上海市浦东新区高桥镇文化服务中心"
+  },
+  {
+    "id": 205,
+    "title": "羊肉加工技艺（真如羊肉加工技艺）",
+    "num": "Ⅷ-25",
+    "typeName": "传统技艺",
+    "districtName": "普陀区",
+    "department": "上海市普陀区人民政府真如镇街道办事处"
+  },
+  {
+    "id": 206,
+    "title": "羊肉加工技艺（江桥羊肉加工技艺）",
+    "num": "Ⅷ-25",
+    "typeName": "传统技艺",
+    "districtName": "嘉定区",
+    "department": " 上海市嘉定区江桥镇文化体育服务中心"
+  },
+  {
+    "id": 207,
+    "title": "马陆篾竹编织技艺",
+    "num": "Ⅷ-26",
+    "typeName": "传统技艺",
+    "districtName": "嘉定区",
+    "department": " 上海市嘉定区马陆镇文化体育服务中心"
+  },
+  {
+    "id": 208,
+    "title": "龙凤旗袍手工制作技艺",
+    "num": "Ⅷ-27",
+    "typeName": "传统技艺",
+    "districtName": "静安区",
+    "department": "上海龙凤中式服装有限公司"
+  },
+  {
+    "id": 402,
+    "title": "石库门里弄建筑营造技艺",
+    "num": "Ⅷ-28",
+    "typeName": "传统技艺",
+    "districtName": "静安区",
+    "department": "上海静安建筑装饰实业股份有限公司"
+  },
+  {
+    "id": 209,
+    "title": "石库门里弄建筑营造技艺",
+    "num": "Ⅷ-28",
+    "typeName": "传统技艺",
+    "districtName": "黄浦区",
+    "department": "上海美达建筑工程有限公司"
+  },
+  {
+    "id": 210,
+    "title": "五香豆制作技艺",
+    "num": "Ⅷ-29",
+    "typeName": "传统技艺",
+    "districtName": "黄浦区",
+    "department": "上海老城隍庙五香豆食品有限公司"
+  },
+  {
+    "id": 211,
+    "title": "梨膏糖制作技艺",
+    "num": "Ⅷ-30",
+    "typeName": "传统技艺",
+    "districtName": "黄浦区",
+    "department": "上海梨膏糖食品厂"
+  },
+  {
+    "id": 212,
+    "title": "郁金香酒酿造技艺",
+    "num": "Ⅷ-31",
+    "typeName": "传统技艺",
+    "districtName": "嘉定区",
+    "department": "上海郁金香酿造有限公司"
+  },
+  {
+    "id": 213,
+    "title": "崇明老白酒传统酿造技法",
+    "num": "Ⅷ-32",
+    "typeName": "传统技艺",
+    "districtName": "崇明区",
+    "department": " 上海大陆酿造有限公司"
+  },
+  {
+    "id": 214,
+    "title": "三阳泰糕点制作技艺",
+    "num": "Ⅷ-33",
+    "typeName": "传统技艺",
+    "districtName": "浦东新区",
+    "department": " 上海市浦东新区周浦镇文化服务中心"
+  },
+  {
+    "id": 403,
+    "title": "酱菜制作技艺(闻万泰酱菜制作技艺)",
+    "num": "Ⅷ-34",
+    "typeName": "传统技艺",
+    "districtName": "金山区",
+    "department": "上海市金山区张堰镇文化体育服务中心"
+  },
+  {
+    "id": 215,
+    "title": "酱菜制作技艺（涵大隆酱菜制作技艺）",
+    "num": "Ⅷ-34",
+    "typeName": "传统技艺",
+    "districtName": "青浦区",
+    "department": "上海朱家角古镇旅游发展有限公司"
+  },
+  {
+    "id": 216,
+    "title": "酱菜制作技艺（崇明甜包瓜制作技艺）",
+    "num": "Ⅷ-34",
+    "typeName": "传统技艺",
+    "districtName": "崇明区",
+    "department": "上海大陆酿造有限公司"
+  },
+  {
+    "id": 217,
+    "title": "酱菜制作技艺（草头盐齑制作技艺）",
+    "num": "Ⅷ-34",
+    "typeName": "传统技艺",
+    "districtName": "崇明区",
+    "department": "上海农家酿酒有限公司"
+  },
+  {
+    "id": 218,
+    "title": "汉字印刷字体书写技艺",
+    "num": "Ⅷ-35",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海印刷技术研究所有限公司"
+  },
+  {
+    "id": 219,
+    "title": "周虎臣毛笔制作技艺",
+    "num": "Ⅷ-36",
+    "typeName": "传统技艺",
+    "districtName": "黄浦区",
+    "department": "上海周虎臣曹素功笔墨有限公司"
+  },
+  {
+    "id": 220,
+    "title": "曹素功墨锭制作技艺",
+    "num": "Ⅷ-37",
+    "typeName": "传统技艺",
+    "districtName": "黄浦区",
+    "department": "上海周虎臣曹素功笔墨有限公司"
+  },
+  {
+    "id": 221,
+    "title": "土山湾手工工艺",
+    "num": "Ⅷ-38",
+    "typeName": "传统技艺",
+    "districtName": "徐汇区",
+    "department": "上海市徐汇区人民政府徐家汇街道办事处"
+  },
+  {
+    "id": 222,
+    "title": "海派绒线编结技艺",
+    "num": "Ⅷ-39",
+    "typeName": "传统技艺",
+    "districtName": "黄浦区",
+    "department": "上海大世界传艺中心"
+  },
+  {
+    "id": 223,
+    "title": "海派绒线编结技艺",
+    "num": "Ⅷ-39",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海工艺美术有限公司工艺美术研究所"
+  },
+  {
+    "id": 224,
+    "title": "海派绒线编结技艺",
+    "num": "Ⅷ-39",
+    "typeName": "传统技艺",
+    "districtName": "黄浦区",
+    "department": "恒源祥（集团）有限公司"
+  },
+  {
+    "id": 225,
+    "title": "上海民族乐器制作技艺",
+    "num": "Ⅷ-40",
+    "typeName": "传统技艺",
+    "districtName": "闵行区",
+    "department": "上海民族乐器一厂"
+  },
+  {
+    "id": 226,
+    "title": "传统戏曲服装制作技艺",
+    "num": "Ⅷ-41",
+    "typeName": "传统技艺",
+    "districtName": "奉贤区",
+    "department": "上海市奉贤区文化广播影视管理局"
+  },
+  {
+    "id": 227,
+    "title": "传统戏曲服装制作技艺",
+    "num": "Ⅷ-41",
+    "typeName": "传统技艺",
+    "districtName": "长宁区",
+    "department": "上海瀚艺服饰有限公司"
+  },
+  {
+    "id": 228,
+    "title": "传统戏曲服装制作技艺",
+    "num": "Ⅷ-41",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": " 上海燮茏服饰有限公司"
+  },
+  {
+    "id": 229,
+    "title": "中式服装盘扣制作技艺",
+    "num": "Ⅷ-42",
+    "typeName": "传统技艺",
+    "districtName": "徐汇区",
+    "department": "上海市徐汇区人民政府漕河泾街道办事处"
+  },
+  {
+    "id": 230,
+    "title": "土布染织技艺",
+    "num": "Ⅷ-43",
+    "typeName": "传统技艺",
+    "districtName": "奉贤区",
+    "department": "上海市奉贤区庄行镇社会事业服务中心"
+  },
+  {
+    "id": 231,
+    "title": "土布染织技艺",
+    "num": "Ⅷ-43",
+    "typeName": "传统技艺",
+    "districtName": "青浦区",
+    "department": " 上海市青浦区练塘镇文化体育服务中心"
+  },
+  {
+    "id": 232,
+    "title": "土布染织技艺",
+    "num": "Ⅷ-43",
+    "typeName": "传统技艺",
+    "districtName": "金山区",
+    "department": "上海市金山区吕巷镇文化体育服务中心"
+  },
+  {
+    "id": 233,
+    "title": "土布染织技艺",
+    "num": "Ⅷ-43",
+    "typeName": "传统技艺",
+    "districtName": "崇明区",
+    "department": " 上海三民文化艺术中心"
+  },
+  {
+    "id": 234,
+    "title": "土布染织技艺",
+    "num": "Ⅷ-43",
+    "typeName": "传统技艺",
+    "districtName": "金山区",
+    "department": "上海市金山区金山工业区文化体育服务中心"
+  },
+  {
+    "id": 235,
+    "title": "药斑布印染技艺",
+    "num": "Ⅷ-44",
+    "typeName": "传统技艺",
+    "districtName": "嘉定区",
+    "department": " 上海市嘉定区安亭镇文化体育服务中心"
+  },
+  {
+    "id": 236,
+    "title": "手工织带技艺",
+    "num": "Ⅷ-45",
+    "typeName": "传统技艺",
+    "districtName": "浦东新区",
+    "department": "上海市浦东新区万祥镇文化服务中心"
+  },
+  {
+    "id": 237,
+    "title": "法华牡丹嫁接技艺",
+    "num": "Ⅷ-46",
+    "typeName": "传统技艺",
+    "districtName": "长宁区",
+    "department": "上海长宁区新华社区文化活动中心"
+  },
+  {
+    "id": 238,
+    "title": "古陶瓷修复技艺",
+    "num": "Ⅷ-47",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海博物馆"
+  },
+  {
+    "id": 239,
+    "title": "古陶瓷修复技艺",
+    "num": "Ⅷ-47",
+    "typeName": "传统技艺",
+    "districtName": "长宁区",
+    "department": "上海高古陶瓷修复有限公司"
+  },
+  {
+    "id": 240,
+    "title": "老正兴本帮菜肴传统烹饪技艺",
+    "num": "Ⅷ-48",
+    "typeName": "传统技艺",
+    "districtName": "黄浦区",
+    "department": "上海杏花楼（集团）股份有限公司老正兴菜馆"
+  },
+  {
+    "id": 241,
+    "title": "上海老饭店本帮菜肴传统烹饪技艺",
+    "num": "Ⅷ-49",
+    "typeName": "传统技艺",
+    "districtName": "黄浦区",
+    "department": "上海老饭店"
+  },
+  {
+    "id": 242,
+    "title": "本帮菜肴传统烹饪技艺",
+    "num": "Ⅷ-50",
+    "typeName": "传统技艺",
+    "districtName": "浦东新区",
+    "department": " 上海市浦东新区高桥镇文化服务中心"
+  },
+  {
+    "id": 243,
+    "title": "本帮菜肴传统烹饪技艺",
+    "num": "Ⅷ-50",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": " 上海市餐饮烹饪行业协会"
+  },
+  {
+    "id": 244,
+    "title": "本帮菜肴传统烹饪技艺（宝山鮰鱼烹饪技艺）",
+    "num": "Ⅷ-50",
+    "typeName": "传统技艺",
+    "districtName": "宝山区",
+    "department": "上海点然餐饮有限公司"
+  },
+  {
+    "id": 245,
+    "title": "本帮菜肴传统烹饪技艺（金山堰菜烹饪技艺）",
+    "num": "Ⅷ-50",
+    "typeName": "传统技艺",
+    "districtName": "金山区",
+    "department": "上海市金山区张堰镇文化体育服务中心"
+  },
+  {
+    "id": 246,
+    "title": "本帮菜肴传统烹饪技艺（徐泾汤炒烹饪技艺）",
+    "num": "Ⅷ-50",
+    "typeName": "传统技艺",
+    "districtName": "青浦区",
+    "department": " 上海市青浦区徐泾镇文化体育服务中心"
+  },
+  {
+    "id": 247,
+    "title": "小绍兴白斩鸡制作技艺",
+    "num": "Ⅷ-51",
+    "typeName": "传统技艺",
+    "districtName": "黄浦区",
+    "department": "上海小绍兴餐饮连锁有限公司"
+  },
+  {
+    "id": 248,
+    "title": "神仙酒传统酿造技艺",
+    "num": "Ⅷ-52",
+    "typeName": "传统技艺",
+    "districtName": "奉贤区",
+    "department": "上海市奉贤区四团镇社会事业服务中心"
+  },
+  {
+    "id": 249,
+    "title": "上海米糕制作技艺",
+    "num": "Ⅷ-53",
+    "typeName": "传统技艺",
+    "districtName": "松江区",
+    "department": "上海市松江区叶榭镇社区服务中心（上海市松江区叶榭镇文化体育服务所）"
+  },
+  {
+    "id": 250,
+    "title": "上海米糕制作技艺",
+    "num": "Ⅷ-53",
+    "typeName": "传统技艺",
+    "districtName": "闵行区",
+    "department": "上海市闵行区颛桥镇文化体育事业发展中心"
+  },
+  {
+    "id": 251,
+    "title": "上海米糕制作技艺",
+    "num": "Ⅷ-53",
+    "typeName": "传统技艺",
+    "districtName": "金山区",
+    "department": "上海市金山区吕巷镇文化体育服务中心"
+  },
+  {
+    "id": 252,
+    "title": "上海米糕制作技艺",
+    "num": "Ⅷ-53",
+    "typeName": "传统技艺",
+    "districtName": "崇明区",
+    "department": "上海永飞食品加工场"
+  },
+  {
+    "id": 253,
+    "title": "上海米糕制作技艺",
+    "num": "Ⅷ-53",
+    "typeName": "传统技艺",
+    "districtName": "嘉定区",
+    "department": " 上海市嘉定区嘉定镇街道解荣光食品店"
+  },
+  {
+    "id": 254,
+    "title": "国际饭店京帮点心制作技艺",
+    "num": "Ⅷ-54",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海锦江国际饭店有限公司"
+  },
+  {
+    "id": 256,
+    "title": "古琴斫制技艺",
+    "num": "Ⅷ-55",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": " 上海音乐学院"
+  },
+  {
+    "id": 257,
+    "title": "古琴斫制技艺",
+    "num": "Ⅷ-55",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海七弦古琴文化发展基金会"
+  },
+  {
+    "id": 404,
+    "title": "古琴斫制技艺",
+    "num": "Ⅷ-55",
+    "typeName": "传统技艺",
+    "districtName": "嘉定区",
+    "department": "上海市嘉定区江桥镇文化体育服务中心"
+  },
+  {
+    "id": 255,
+    "title": "古琴斫制技艺",
+    "num": "Ⅷ-55",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海市收藏协会"
+  },
+  {
+    "id": 258,
+    "title": "漆器制作技艺",
+    "num": "Ⅷ-56",
+    "typeName": "传统技艺",
+    "districtName": "闵行区",
+    "department": "上海市闵行区华漕镇文化体育事业发展中心"
+  },
+  {
+    "id": 405,
+    "title": "漆器制作技艺（款彩）",
+    "num": "Ⅷ-56",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海工艺美术职业学院"
+  },
+  {
+    "id": 406,
+    "title": "漆器制作技艺（揩漆）",
+    "num": "Ⅷ-56",
+    "typeName": "传统技艺",
+    "districtName": "闵行区",
+    "department": "上海雅典娜家具设计有限公司"
+  },
+  {
+    "id": 259,
+    "title": "木牛流马制作技艺",
+    "num": "Ⅷ-57",
+    "typeName": "传统技艺",
+    "districtName": "长宁区",
+    "department": "上海市长宁民俗文化中心"
+  },
+  {
+    "id": 260,
+    "title": "王宝和蟹宴烹饪技艺",
+    "num": "Ⅷ-58",
+    "typeName": "传统技艺",
+    "districtName": "黄浦区",
+    "department": "上海王宝和大酒店有限公司"
+  },
+  {
+    "id": 261,
+    "title": "永青假发制作技艺",
+    "num": "Ⅷ-59",
+    "typeName": "传统技艺",
+    "districtName": "黄浦区",
+    "department": "上海豫园商贸发展有限公司"
+  },
+  {
+    "id": 262,
+    "title": "兰花栽培技艺",
+    "num": "Ⅷ-60",
+    "typeName": "传统技艺",
+    "districtName": "浦东新区",
+    "department": " 上海兰蕙园林绿化发展有限公司"
+  },
+  {
+    "id": 407,
+    "title": "兰花栽培技艺",
+    "num": "Ⅷ-60",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海植物园"
+  },
+  {
+    "id": 263,
+    "title": "赵家花园菊花种植技艺",
+    "num": "Ⅷ-61",
+    "typeName": "传统技艺",
+    "districtName": "普陀区",
+    "department": "上海普陀区宜川社区文化活动中心"
+  },
+  {
+    "id": 264,
+    "title": "碑刻传拓及拓片装裱技艺",
+    "num": "Ⅷ-62",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": " 上海图书馆（上海科学技术情报研究所）"
+  },
+  {
+    "id": 408,
+    "title": "金石传拓技艺",
+    "num": "Ⅷ-62",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海博物馆"
+  },
+  {
+    "id": 409,
+    "title": "金石传拓技艺",
+    "num": "Ⅷ-62",
+    "typeName": "传统技艺",
+    "districtName": "徐汇区",
+    "department": "上海宁国禅寺"
+  },
+  {
+    "id": 265,
+    "title": "青铜器修复技艺",
+    "num": "Ⅷ-63",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海博物馆"
+  },
+  {
+    "id": 266,
+    "title": "犀皮髹饰工艺",
+    "num": "Ⅷ-64",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海市收藏协会"
+  },
+  {
+    "id": 267,
+    "title": "金银玉石镶嵌技艺",
+    "num": "Ⅷ-65",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": " 上海海派玉雕文化协会"
+  },
+  {
+    "id": 268,
+    "title": "传统建筑营造和装饰技艺",
+    "num": "Ⅷ-66",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海云丽莎艺术装饰设计有限公司"
+  },
+  {
+    "id": 269,
+    "title": "传统家具制作技艺（海派家具制作技艺）",
+    "num": "Ⅷ-67",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海亚振家具有限公司"
+  },
+  {
+    "id": 270,
+    "title": "传统家具制作技艺（明清家具榫卯制作技艺）",
+    "num": "Ⅷ-67",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海紫东阁艺术馆"
+  },
+  {
+    "id": 271,
+    "title": "传统家具制作技艺",
+    "num": "Ⅷ-67",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海市非物质文化遗产保护协会"
+  },
+  {
+    "id": 410,
+    "title": "传统家具制作技艺（镶嵌家具制作技艺）",
+    "num": "Ⅷ-67",
+    "typeName": "传统技艺",
+    "districtName": "青浦区",
+    "department": "明顺（上海）红木艺术品有限公司"
+  },
+  {
+    "id": 272,
+    "title": "传统木结构营造技艺",
+    "num": "Ⅷ-68",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海市房地产学校"
+  },
+  {
+    "id": 273,
+    "title": "传统木结构营造技艺（宝山寺木结构营造技艺）",
+    "num": "Ⅷ-68",
+    "typeName": "传统技艺",
+    "districtName": "宝山区",
+    "department": "上海宝山寺传统木结构技艺传承馆"
+  },
+  {
+    "id": 274,
+    "title": "埿金彩塑",
+    "num": "Ⅷ-69",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海市房地产学校"
+  },
+  {
+    "id": 275,
+    "title": "传统铜香炉铸造技艺",
+    "num": "Ⅷ-70",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": " 上海市收藏协会"
+  },
+  {
+    "id": 276,
+    "title": "錾刻技艺",
+    "num": "Ⅷ-71",
+    "typeName": "传统技艺",
+    "districtName": "徐汇区",
+    "department": "上海錾刻艺术设计事务所"
+  },
+  {
+    "id": 277,
+    "title": "古书画装裱修复技艺",
+    "num": "Ⅷ-72",
+    "typeName": "传统技艺",
+    "districtName": "徐汇区",
+    "department": "上海传弘文化发展有限公司"
+  },
+  {
+    "id": 278,
+    "title": "古书画装裱修复技艺",
+    "num": "Ⅷ-72",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海博物馆"
+  },
+  {
+    "id": 411,
+    "title": "书画装裱修复技艺",
+    "num": "Ⅷ-72",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海朵云轩集团有限公司朵云轩木版水印分公司"
+  },
+  {
+    "id": 412,
+    "title": "书画装裱修复技艺",
+    "num": "Ⅷ-72",
+    "typeName": "传统技艺",
+    "districtName": "闵行区",
+    "department": "上海观缘文化传播有限公司"
+  },
+  {
+    "id": 279,
+    "title": "古船模型制作技艺",
+    "num": "Ⅷ-73",
+    "typeName": "传统技艺",
+    "districtName": "浦东新区",
+    "department": "上海浦东新区陆家嘴金融城文化中心"
+  },
+  {
+    "id": 413,
+    "title": "古船模型制作技艺",
+    "num": "Ⅷ-73",
+    "typeName": "传统技艺",
+    "districtName": "闵行区",
+    "department": "上海扬舸模型有限公司"
+  },
+  {
+    "id": 280,
+    "title": "沉香香品制作技艺",
+    "num": "Ⅷ-74",
+    "typeName": "传统技艺",
+    "districtName": "徐汇区",
+    "department": "上海雍禾文化传播有限公司"
+  },
+  {
+    "id": 281,
+    "title": "香囊制作技艺",
+    "num": "Ⅷ-75",
+    "typeName": "传统技艺",
+    "districtName": "杨浦区",
+    "department": "上海荣庆堂实业发展有限公司"
+  },
+  {
+    "id": 414,
+    "title": "香囊制作技艺",
+    "num": "Ⅷ-75",
+    "typeName": "传统技艺",
+    "districtName": "闵行区",
+    "department": "上海迅马光电科技有限公司"
+  },
+  {
+    "id": 282,
+    "title": "风筝制作技艺",
+    "num": "Ⅷ-76",
+    "typeName": "传统技艺",
+    "districtName": "奉贤区",
+    "department": "上海市奉贤区柘林镇社会事业服务中心"
+  },
+  {
+    "id": 283,
+    "title": "簖具制作技艺",
+    "num": "Ⅷ-77",
+    "typeName": "传统技艺",
+    "districtName": "青浦区",
+    "department": "上海市青浦区金泽镇文化体育服务中心"
+  },
+  {
+    "id": 284,
+    "title": "老大同香糟制作技艺",
+    "num": "Ⅷ-78",
+    "typeName": "传统技艺",
+    "districtName": "黄浦区",
+    "department": "上海老大同调味品有限公司"
+  },
+  {
+    "id": 285,
+    "title": "乔家栅糕点制作技艺",
+    "num": "Ⅷ-79",
+    "typeName": "传统技艺",
+    "districtName": "徐汇区",
+    "department": "上海乔家栅饮食食品发展有限公司"
+  },
+  {
+    "id": 286,
+    "title": "下沙烧卖制作技艺",
+    "num": "Ⅷ-80",
+    "typeName": "传统技艺",
+    "districtName": "浦东新区",
+    "department": " 上海市浦东新区航头镇文化服务中心"
+  },
+  {
+    "id": 287,
+    "title": "清真菜点制作技艺",
+    "num": "Ⅷ-81",
+    "typeName": "传统技艺",
+    "districtName": "杨浦区",
+    "department": "上海一心斋清真饭店有限公司"
+  },
+  {
+    "id": 288,
+    "title": "精制花茶制作技艺",
+    "num": "Ⅷ-82",
+    "typeName": "传统技艺",
+    "districtName": "嘉定区",
+    "department": "上海鸿怡泰食品商行"
+  },
+  {
+    "id": 289,
+    "title": "青团制作技艺",
+    "num": "Ⅷ-83",
+    "typeName": "传统技艺",
+    "districtName": "奉贤区",
+    "department": "上海市奉贤区庄行镇社会事业服务中心"
+  },
+  {
+    "id": 290,
+    "title": "古代家具修复技艺",
+    "num": "Ⅷ-84",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海博物馆"
+  },
+  {
+    "id": 291,
+    "title": "古籍修复技艺",
+    "num": "Ⅷ-85",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海图书馆（上海科学技术情报研究所）"
+  },
+  {
+    "id": 292,
+    "title": "古籍修复技艺",
+    "num": "Ⅷ-85",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海博物馆"
+  },
+  {
+    "id": 293,
+    "title": "珂罗版书画复制技艺",
+    "num": "Ⅷ-86",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海博物馆"
+  },
+  {
+    "id": 294,
+    "title": "蜡笺制作技艺",
+    "num": "Ⅷ-87",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海市非物质文化遗产保护协会"
+  },
+  {
+    "id": 295,
+    "title": "江南园林营造技艺",
+    "num": "Ⅷ-88",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海建工集团股份有限公司"
+  },
+  {
+    "id": 296,
+    "title": "江南园林营造技艺",
+    "num": "Ⅷ-88",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海阮仪三城市遗产保护基金会"
+  },
+  {
+    "id": 297,
+    "title": "玫瑰栽培技艺",
+    "num": "Ⅷ-89",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海市花卉协会"
+  },
+  {
+    "id": 298,
+    "title": "南派鸟笼制作技艺",
+    "num": "Ⅷ-90",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海市收藏协会"
+  },
+  {
+    "id": 299,
+    "title": "干肉制品加工技艺",
+    "num": "Ⅷ-91",
+    "typeName": "传统技艺",
+    "districtName": "静安区",
+    "department": " 上海立丰食品有限公司"
+  },
+  {
+    "id": 300,
+    "title": "生煎馒头制作技艺",
+    "num": "Ⅷ-92",
+    "typeName": "传统技艺",
+    "districtName": "黄浦区",
+    "department": "上海水泽餐饮管理有限公司"
+  },
+  {
+    "id": 301,
+    "title": "崇明水仙栽培技艺",
+    "num": "Ⅷ-93",
+    "typeName": "传统技艺",
+    "districtName": "崇明区",
+    "department": " 上海崇明百叶水仙花专业合作社"
+  },
+  {
+    "id": 302,
+    "title": "崇明酒曲制作技艺",
+    "num": "Ⅷ-94",
+    "typeName": "传统技艺",
+    "districtName": "崇明区",
+    "department": "上海市崇明信诚酒药加工场"
+  },
+  {
+    "id": 303,
+    "title": "花格榫卯制作技艺",
+    "num": "Ⅷ-95",
+    "typeName": "传统技艺",
+    "districtName": "宝山区",
+    "department": "上海市宝山区大场镇社会事务服务中心（上海市宝山区大场镇社区文化活动中心）"
+  },
+  {
+    "id": 304,
+    "title": "书画摹搨技艺",
+    "num": "Ⅷ-96",
+    "typeName": "传统技艺",
+    "districtName": "徐汇区",
+    "department": "上海交通大学"
+  },
+  {
+    "id": 305,
+    "title": "珐琅器制作技艺",
+    "num": "Ⅷ-97",
+    "typeName": "传统技艺",
+    "districtName": "徐汇区",
+    "department": "上海老凤祥珐琅艺术有限公司"
+  },
+  {
+    "id": 306,
+    "title": "龙华禅食制作技艺",
+    "num": "Ⅷ-98",
+    "typeName": "传统技艺",
+    "districtName": "徐汇区",
+    "department": "上海龙华古寺"
+  },
+  {
+    "id": 307,
+    "title": "丝毯织造技艺",
+    "num": "Ⅷ-99",
+    "typeName": "传统技艺",
+    "districtName": "金山区",
+    "department": "上海美华丝毯创意工作室"
+  },
+  {
+    "id": 308,
+    "title": "陶瓷修复技艺（锔瓷）",
+    "num": "Ⅷ-100",
+    "typeName": "传统技艺",
+    "districtName": "奉贤区",
+    "department": "上海市奉贤区博物馆"
+  },
+  {
+    "id": 309,
+    "title": "传统木船制作技艺",
+    "num": "Ⅷ-101",
+    "typeName": "传统技艺",
+    "districtName": "奉贤区",
+    "department": "上海市奉贤区四团镇社会事业服务中心"
+  },
+  {
+    "id": 310,
+    "title": "芦苇编织",
+    "num": "Ⅷ-102",
+    "typeName": "传统技艺",
+    "districtName": "浦东新区",
+    "department": " 上海市浦东新区书院镇文化服务中心"
+  },
+  {
+    "id": 311,
+    "title": "杆秤制作技艺",
+    "num": "Ⅷ-103",
+    "typeName": "传统技艺",
+    "districtName": "浦东新区",
+    "department": " 上海市浦东新区书院镇文化服务中心"
+  },
+  {
+    "id": 389,
+    "title": "古代漆器修复技艺",
+    "num": "Ⅷ-104",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海博物馆"
+  },
+  {
+    "id": 390,
+    "title": "囊匣制作技艺",
+    "num": "Ⅷ-105",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海博物馆"
+  },
+  {
+    "id": 391,
+    "title": "传统调香技艺",
+    "num": "Ⅷ-106",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海制皂（集团）有限公司"
+  },
+  {
+    "id": 392,
+    "title": "手工皮鞋制作技艺",
+    "num": "Ⅷ-107",
+    "typeName": "传统技艺",
+    "districtName": "市属单位",
+    "department": "上海皮鞋厂"
+  },
+  {
+    "id": 393,
+    "title": "黑陶制作技艺",
+    "num": "Ⅷ-108",
+    "typeName": "传统技艺",
+    "districtName": "金山区",
+    "department": "上海土源陶瓷科技中心"
+  },
+  {
+    "id": 394,
+    "title": "绿波廊点心制作技艺",
+    "num": "Ⅷ-109",
+    "typeName": "传统技艺",
+    "districtName": "黄浦区",
+    "department": "上海豫园旅游商城（集团）股份有限公司绿波廊酒楼"
+  },
+  {
+    "id": 395,
+    "title": "大富贵徽菜烹饪技艺",
+    "num": "Ⅷ-110",
+    "typeName": "传统技艺",
+    "districtName": "黄浦区",
+    "department": "上海大富贵酒楼有限公司"
+  },
+  {
+    "id": 396,
+    "title": "沈大成点心制作技艺",
+    "num": "Ⅷ-111",
+    "typeName": "传统技艺",
+    "districtName": "黄浦区",
+    "department": "上海沈大成餐饮速食有限公司"
+  },
+  {
+    "id": 397,
+    "title": "传统面点制作技艺",
+    "num": "Ⅷ-112",
+    "typeName": "传统技艺",
+    "districtName": "嘉定区",
+    "department": "长兴楼（上海）品牌管理有限公司"
+  },
+  {
+    "id": 398,
+    "title": "哈氏海派糕点制作技艺",
+    "num": "Ⅷ-113",
+    "typeName": "传统技艺",
+    "districtName": "黄浦区",
+    "department": "上海哈尔滨食品厂有限公司"
+  },
+  {
+    "id": 399,
+    "title": "酒酿制作技艺",
+    "num": "Ⅷ-114",
+    "typeName": "传统技艺",
+    "districtName": "浦东新区",
+    "department": "上海市浦东新区大团镇文化服务中心"
+  },
+  {
+    "id": 400,
+    "title": "酒酿制作技艺",
+    "num": "Ⅷ-114",
+    "typeName": "传统技艺",
+    "districtName": "崇明区",
+    "department": "上海东明酿造有限公司"
+  },
+  {
+    "id": 312,
+    "title": "伤科疗法（石氏伤科疗法）",
+    "num": "Ⅸ-1",
+    "typeName": "传统医药",
+    "districtName": "黄浦区",
+    "department": "上海交通大学医学院附属第九人民医院黄浦分院"
+  },
+  {
+    "id": 313,
+    "title": "伤科疗法（石氏伤科疗法）",
+    "num": "Ⅸ-1",
+    "typeName": "传统医药",
+    "districtName": "静安区",
+    "department": "上海市静安区闸北中心医院（上海长征医院闸北分院）"
+  },
+  {
+    "id": 314,
+    "title": "伤科疗法（石氏伤科疗法）",
+    "num": "Ⅸ-1",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海中医药大学附属曙光医院"
+  },
+  {
+    "id": 315,
+    "title": "伤科疗法（魏氏伤科疗法）",
+    "num": "Ⅸ-1",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": " 上海交通大学医学院附属瑞金医院"
+  },
+  {
+    "id": 316,
+    "title": "伤科疗法（施氏伤科疗法）",
+    "num": "Ⅸ-1",
+    "typeName": "传统医药",
+    "districtName": "黄浦区",
+    "department": "上海市黄浦区香山中医医院"
+  },
+  {
+    "id": 317,
+    "title": "伤科疗法（陆氏伤科疗法）",
+    "num": "Ⅸ-1",
+    "typeName": "传统医药",
+    "districtName": "静安区",
+    "department": "上海市静安区中心医院（复旦大学附属华山医院静安分院）"
+  },
+  {
+    "id": 416,
+    "title": "伤科疗法（石氏伤科疗法）",
+    "num": "Ⅸ-1",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海中医药大学附属龙华医院"
+  },
+  {
+    "id": 318,
+    "title": "六神丸制作技艺",
+    "num": "Ⅸ-2",
+    "typeName": "传统医药",
+    "districtName": "黄浦区",
+    "department": "雷允上药业集团有限公司"
+  },
+  {
+    "id": 319,
+    "title": "余天成堂传统中药文化",
+    "num": "Ⅸ-3",
+    "typeName": "传统医药",
+    "districtName": "松江区",
+    "department": "上药余天成（上海）医药有限公司"
+  },
+  {
+    "id": 320,
+    "title": "敛痔散制作技艺",
+    "num": "Ⅸ-4",
+    "typeName": "传统医药",
+    "districtName": "金山区",
+    "department": "上海市金山区中西医结合医院"
+  },
+  {
+    "id": 321,
+    "title": "针灸疗法（陆氏针灸疗法）",
+    "num": "Ⅸ-5",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海市针灸经络研究所"
+  },
+  {
+    "id": 322,
+    "title": "针灸疗法（杨氏针灸疗法）",
+    "num": "Ⅸ-5",
+    "typeName": "传统医药",
+    "districtName": "浦东新区",
+    "department": "上海市浦东新区周浦镇文化服务中心"
+  },
+  {
+    "id": 323,
+    "title": "针灸疗法（杨氏针灸疗法）",
+    "num": "Ⅸ-5",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海中医药大学附属曙光医院"
+  },
+  {
+    "id": 324,
+    "title": "针灸疗法（方氏针灸疗法）",
+    "num": "Ⅸ-5",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海市中医文献馆"
+  },
+  {
+    "id": 325,
+    "title": "针灸疗法（严氏化脓灸疗法）",
+    "num": "Ⅸ-5",
+    "typeName": "传统医药",
+    "districtName": "徐汇区",
+    "department": "上海承志堂中医门诊部"
+  },
+  {
+    "id": 326,
+    "title": "针灸疗法（盛氏针灸疗法）",
+    "num": "Ⅸ-5",
+    "typeName": "传统医药",
+    "districtName": "虹口区",
+    "department": "上海市中西医结合医院"
+  },
+  {
+    "id": 417,
+    "title": "针灸疗法（东氏针灸疗法）",
+    "num": "Ⅸ-5",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海中医药大学附属岳阳中西医结合医院"
+  },
+  {
+    "id": 418,
+    "title": "针灸疗法（海派灸法）",
+    "num": "Ⅸ-5",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海市针灸经络研究所"
+  },
+  {
+    "id": 419,
+    "title": "针灸疗法（陆氏针灸疗法）",
+    "num": "Ⅸ-5",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海中医药大学附属龙华医院"
+  },
+  {
+    "id": 420,
+    "title": "针灸疗法（马氏面瘫疗法）",
+    "num": "Ⅸ-5",
+    "typeName": "传统医药",
+    "districtName": "长宁区",
+    "department": "上海市长宁区天山中医医院"
+  },
+  {
+    "id": 327,
+    "title": "朱氏一指禅推拿疗法",
+    "num": "Ⅸ-6",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "华东医院"
+  },
+  {
+    "id": 328,
+    "title": "外科疗法（顾氏外科疗法）",
+    "num": "Ⅸ-7",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海中医药大学附属龙华医院"
+  },
+  {
+    "id": 329,
+    "title": "外科疗法（夏氏外科疗法）",
+    "num": "Ⅸ-7",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海中医药大学附属曙光医院"
+  },
+  {
+    "id": 421,
+    "title": "外科疗法（夏氏外科疗法）",
+    "num": "Ⅸ-7",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海中医药大学附属岳阳中西医结合医院"
+  },
+  {
+    "id": 330,
+    "title": "张氏风科疗法",
+    "num": "Ⅸ-8",
+    "typeName": "传统医药",
+    "districtName": "浦东新区",
+    "department": "上海市浦东新区祝桥镇文化服务中心"
+  },
+  {
+    "id": 331,
+    "title": "竿山何氏中医文化",
+    "num": "Ⅸ-9",
+    "typeName": "传统医药",
+    "districtName": "青浦区",
+    "department": "上海市青浦区中医医院"
+  },
+  {
+    "id": 332,
+    "title": "竿山何氏中医文化",
+    "num": "Ⅸ-9",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海中医药大学"
+  },
+  {
+    "id": 333,
+    "title": "范氏眼科疗法",
+    "num": "Ⅸ-10",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海中医药大学附属龙华医院"
+  },
+  {
+    "id": 334,
+    "title": "益大中药饮片炮制技艺",
+    "num": "Ⅸ-11",
+    "typeName": "传统医药",
+    "districtName": "浦东新区",
+    "department": " 上海康桥中药饮片有限公司"
+  },
+  {
+    "id": 422,
+    "title": "中药炮制技艺（雷允上毒性饮片炮制技术）",
+    "num": "Ⅸ-11",
+    "typeName": "传统医药",
+    "districtName": "虹口区",
+    "department": "上海雷允上中药饮片厂有限公司"
+  },
+  {
+    "id": 335,
+    "title": "内科疗法（丁氏内科疗法）",
+    "num": "Ⅸ-12",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海中医药大学"
+  },
+  {
+    "id": 336,
+    "title": "内科疗法（张氏内科疗法）",
+    "num": "Ⅸ-12",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海市第一人民医院"
+  },
+  {
+    "id": 423,
+    "title": "内科疗法（丁氏内科疗法）",
+    "num": "Ⅸ-12",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海中医药大学附属曙光医院"
+  },
+  {
+    "id": 424,
+    "title": "内科疗法（颜氏内科疗法）",
+    "num": "Ⅸ-12",
+    "typeName": "传统医药",
+    "districtName": "静安区",
+    "department": "上海市第十人民医院"
+  },
+  {
+    "id": 337,
+    "title": "妇科疗法（朱氏妇科疗法）",
+    "num": "Ⅸ-13",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海中医药大学附属岳阳中西医结合医院"
+  },
+  {
+    "id": 338,
+    "title": "妇科疗法（蔡氏妇科疗法）",
+    "num": "Ⅸ-13",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海市中医文献馆"
+  },
+  {
+    "id": 339,
+    "title": "妇科疗法（陈氏妇科疗法）",
+    "num": "Ⅸ-13",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海中医药大学附属龙华医院"
+  },
+  {
+    "id": 340,
+    "title": "妇科疗法（郑氏妇科疗法）",
+    "num": "Ⅸ-13",
+    "typeName": "传统医药",
+    "districtName": "嘉定区",
+    "department": "上海市嘉定区中医医院"
+  },
+  {
+    "id": 341,
+    "title": "推拿疗法（丁氏推拿疗法）",
+    "num": "Ⅸ-14",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海中医药大学附属岳阳中西医结合医院"
+  },
+  {
+    "id": 342,
+    "title": "推拿疗法（内功推拿疗法）",
+    "num": "Ⅸ-14",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海中医药大学"
+  },
+  {
+    "id": 343,
+    "title": "徐氏儿科疗法",
+    "num": "Ⅸ-15",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海中医药大学附属龙华医院"
+  },
+  {
+    "id": 344,
+    "title": "徐氏儿科疗法",
+    "num": "Ⅸ-15",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海中医药大学附属曙光医院"
+  },
+  {
+    "id": 425,
+    "title": "徐氏儿科疗法",
+    "num": "Ⅸ-15",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海市中医医院"
+  },
+  {
+    "id": 426,
+    "title": "中医传统制剂方法（海派膏方制作技艺）",
+    "num": "Ⅸ-17",
+    "typeName": "传统医药",
+    "districtName": "市属单位",
+    "department": "上海中医药大学附属岳阳中西医结合医院"
+  },
+  {
+    "id": 415,
+    "title": "杞柳支具制作技艺",
+    "num": "Ⅸ-18",
+    "typeName": "传统医药",
+    "districtName": "宝山区",
+    "department": "上海高宇医疗器材厂"
+  },
+  {
+    "id": 110,
+    "title": "精武武术",
+    "num": "Ⅹ-1",
+    "typeName": "传统体育、游艺与杂技",
+    "districtName": "虹口区",
+    "department": "上海精武体育总会"
+  },
+  {
+    "id": 349,
+    "title": "庙会（上海龙华庙会）",
+    "num": "Ⅹ-2",
+    "typeName": "民俗",
+    "districtName": "徐汇区",
+    "department": "上海市徐汇区人民政府龙华街道办事处"
+  },
+  {
+    "id": 350,
+    "title": "庙会（金泽庙会）",
+    "num": "Ⅹ-2",
+    "typeName": "民俗",
+    "districtName": "青浦区",
+    "department": " 上海市青浦区金泽镇文化体育服务中心"
+  },
+  {
+    "id": 351,
+    "title": "元宵节（豫园灯会）",
+    "num": "Ⅹ-3",
+    "typeName": "民俗",
+    "districtName": "黄浦区",
+    "department": "上海豫园旅游商城股份有限公司"
+  },
+  {
+    "id": 352,
+    "title": "元宵节（元宵行街会）",
+    "num": "Ⅹ-3",
+    "typeName": "民俗",
+    "districtName": "杨浦区",
+    "department": "上海市杨浦区人民政府四平路街道办事处"
+  },
+  {
+    "id": 353,
+    "title": "端午节（罗店划龙船习俗）",
+    "num": "Ⅹ-4",
+    "typeName": "民俗",
+    "districtName": "宝山区",
+    "department": "上海市宝山区罗店镇社会事务服务中心（上海市宝山区罗店镇社区文化活动中心）"
+  },
+  {
+    "id": 354,
+    "title": "端午节（熏中药、挂香袋习俗）",
+    "num": "Ⅹ-4",
+    "typeName": "民俗",
+    "districtName": "市属单位",
+    "department": "华东医院"
+  },
+  {
+    "id": 355,
+    "title": "匾额习俗",
+    "num": "Ⅹ-5",
+    "typeName": "民俗",
+    "districtName": "徐汇区",
+    "department": "上海市徐汇区土山湾博物馆"
+  },
+  {
+    "id": 44,
+    "title": "舞草龙",
+    "num": "Ⅹ-6",
+    "typeName": "传统舞蹈",
+    "districtName": "松江区",
+    "department": "上海市松江区叶榭镇社区服务中心（上海市松江区叶榭镇文化体育服务所）"
+  },
+  {
+    "id": 356,
+    "title": "阿婆茶",
+    "num": "Ⅹ-7",
+    "typeName": "民俗",
+    "districtName": "青浦区",
+    "department": " 上海市青浦区金泽镇文化体育服务中心"
+  },
+  {
+    "id": 357,
+    "title": "天气谚语及其应用",
+    "num": "Ⅹ-8",
+    "typeName": "民俗",
+    "districtName": "崇明区",
+    "department": "上海市崇明区气象局"
+  },
+  {
+    "id": 358,
+    "title": "石库门里弄居住习俗",
+    "num": "Ⅹ-9",
+    "typeName": "民俗",
+    "districtName": "虹口区",
+    "department": "上海市虹口区文化馆"
+  },
+  {
+    "id": 359,
+    "title": "生肖文化",
+    "num": "Ⅹ-10",
+    "typeName": "民俗",
+    "districtName": "虹口区",
+    "department": "上海市虹口区文化馆"
+  },
+  {
+    "id": 360,
+    "title": "生肖文化",
+    "num": "Ⅹ-10",
+    "typeName": "民俗",
+    "districtName": "市属单位",
+    "department": "上海夏征农民族文化教育发展基金会"
+  },
+  {
+    "id": 361,
+    "title": "小青龙舞龙会",
+    "num": "Ⅹ-11",
+    "typeName": "民俗",
+    "districtName": "嘉定区",
+    "department": "上海市嘉定区菊园新区社区党建服务中心（上海市嘉定区菊园新区文化体育服务中心）"
+  },
+  {
+    "id": 362,
+    "title": "羊肉烧酒食俗",
+    "num": "Ⅹ-12",
+    "typeName": "民俗",
+    "districtName": "奉贤区",
+    "department": " 上海市奉贤区庄行镇社会事业服务中心"
+  },
+  {
+    "id": 363,
+    "title": "圣堂庙会",
+    "num": "Ⅹ-13",
+    "typeName": "民俗",
+    "districtName": "浦东新区",
+    "department": " 上海市浦东新区三林镇文化服务中心"
+  },
+  {
+    "id": 364,
+    "title": "钱氏家训及其家教传承",
+    "num": "Ⅹ-14",
+    "typeName": "民俗",
+    "districtName": "市属单位",
+    "department": "上海市地方史志学会"
+  },
+  {
+    "id": 365,
+    "title": "海派膏方文化",
+    "num": "Ⅹ-15",
+    "typeName": "民俗",
+    "districtName": "市属单位",
+    "department": " 上海中医药大学附属曙光医院"
+  },
+  {
+    "id": 366,
+    "title": "珠算",
+    "num": "Ⅹ-16",
+    "typeName": "民俗",
+    "districtName": "市属单位",
+    "department": "上海市珠算心算协会"
+  },
+  {
+    "id": 367,
+    "title": "三林老街民俗仪式",
+    "num": "Ⅹ-17",
+    "typeName": "民俗",
+    "districtName": "浦东新区",
+    "department": "上海三林塘老街投资发展有限公司"
+  },
+  {
+    "id": 368,
+    "title": "朱泾花灯会",
+    "num": "Ⅹ-18",
+    "typeName": "民俗",
+    "districtName": "金山区",
+    "department": "上海市金山区朱泾镇文化体育服务中心"
+  },
+  {
+    "id": 369,
+    "title": "金山嘴渔村生活习俗",
+    "num": "Ⅹ-19",
+    "typeName": "民俗",
+    "districtName": "金山区",
+    "department": "上海市金山区山阳镇文化体育服务中心"
+  },
+  {
+    "id": 370,
+    "title": "楹联习俗",
+    "num": "Ⅹ-20",
+    "typeName": "民俗",
+    "districtName": "市属单位",
+    "department": " 华东师范大学"
+  },
+  {
+    "id": 427,
+    "title": "文人香道",
+    "num": "Ⅹ-21",
+    "typeName": "民俗",
+    "districtName": "长宁区",
+    "department": "上海长宁清禄书院"
+  },
+  {
+    "id": 428,
+    "title": "茶艺",
+    "num": "Ⅹ-22",
+    "typeName": "民俗",
+    "districtName": "嘉定区",
+    "department": "上海艺聚文化发展有限公司"
+  },
+  {
+    "id": 429,
+    "title": "茶艺",
+    "num": "Ⅹ-22",
+    "typeName": "民俗",
+    "districtName": "金山区",
+    "department": "上海正龙文化传媒有限公司"
+  },
+  {
+    "id": 345,
+    "title": "喉吹药制作技艺",
+    "num": "Ⅸ-16",
+    "typeName": "传统医药",
+    "districtName": "浦东新区",
+    "department": " 上海市浦东新区北蔡社区卫生服务中心"
+  },
+  {
+    "id": 346,
+    "title": "蔡同德堂中药煎膏技艺",
+    "num": "Ⅸ-17",
+    "typeName": "传统医药",
+    "districtName": "黄浦区",
+    "department": "上海蔡同德堂药号有限公司"
+  }
+]

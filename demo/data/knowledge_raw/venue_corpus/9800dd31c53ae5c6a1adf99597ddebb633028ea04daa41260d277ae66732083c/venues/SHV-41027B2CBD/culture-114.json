@@ -1,0 +1,79 @@
+{
+  "document": {
+    "id": "VCORP-SHV-41027B2CBD-3eb6483af0",
+    "venue_id": "SHV-41027B2CBD",
+    "project_id": "",
+    "title": "新江湾城社区文化活动中心（面塑非遗传承点）：文化背景资料",
+    "url": "https://www.shyp.gov.cn/shypq/xwzx-jzdt/20260206/499543.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.162056+00:00",
+    "kind": "venue_culture",
+    "scope": "general_project_background",
+    "text": "关联技艺一般文化背景，不证明该场馆历史或现有服务。\n网页曾报道，新江湾城街道在立春当天举办“非遗迎新春——面塑手作：马携福至”主题活动，居民与亲子家庭参与。\n上海市级非遗项目“面塑”代表性传承人戚依平在活动中讲解面塑的历史渊源与文化内涵，并教授揉、捏、搓、压、挑、切等基本技巧。",
+    "sha256": "79d30024d500ad28f9bb334c2fae449f6ca57e928dc633164a9d4e14e224e889",
+    "source_sha256": "9317a001324f71ab6b652f89fa1bfa3c34e7ce2f2f479e4b8ef8e1d5f04cdc3d",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "source_table_recorded",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 114,
+      "original_url": "https://www.shyp.gov.cn/shypq/xwzx-jzdt/20260206/499543.html",
+      "content_url": "https://www.shyp.gov.cn/shypq/xwzx-jzdt/20260206/499543.html",
+      "original_title": "非遗面塑喜迎春 “马携福至”传文明——新江湾城街道开展非遗迎春文明实践活动_上海市杨浦区人民政府",
+      "summary_scope": "general_project_background",
+      "source_witnesses": [
+        "区新时代文明实践中心联合新江湾城街道新时代文明实践分中心，于2月4日立春当天共同举办了“非遗迎新春——面塑手作：马携福至”主题活动。活动吸引了二十余位社区居民与亲子家庭成员参与",
+        "戚老师首先为居民讲解了面塑的历史渊源与文化内涵，随后逐步教授揉、捏、搓、压、挑、切等基本技巧"
+      ],
+      "identity_evidence": "来自新江湾城街道的上海市级非遗项目“面塑”的代表性传承人戚依平老师"
+    },
+    "related_venue_id": "SHV-41027B2CBD"
+  },
+  "english": {
+    "id": "VCORP-SHV-41027B2CBD-3eb6483af0",
+    "venue_id": "SHV-41027B2CBD",
+    "project_id": "",
+    "title": "Cultural background: 新江湾城社区文化活动中心（面塑非遗传承点）",
+    "url": "https://www.shyp.gov.cn/shypq/xwzx-jzdt/20260206/499543.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.162056+00:00",
+    "kind": "venue_culture",
+    "scope": "general_project_background",
+    "text": "Related craft background; not evidence of this venue history or current services.\nThe page reported that Xinjiangwancheng Subdistrict held a dough-figurine workshop themed “Horse Bringing Blessings” on the first day of spring, with residents and families taking part.\nQi Yiping, a representative inheritor of the Shanghai-level intangible cultural heritage project “dough figurine,” explained its history and cultural meaning and taught basic techniques including kneading, pinching, rolling, pressing, lifting, and cutting.",
+    "sha256": "79d30024d500ad28f9bb334c2fae449f6ca57e928dc633164a9d4e14e224e889",
+    "source_sha256": "9317a001324f71ab6b652f89fa1bfa3c34e7ce2f2f479e4b8ef8e1d5f04cdc3d",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "source_table_recorded",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 114,
+      "original_url": "https://www.shyp.gov.cn/shypq/xwzx-jzdt/20260206/499543.html",
+      "content_url": "https://www.shyp.gov.cn/shypq/xwzx-jzdt/20260206/499543.html",
+      "original_title": "非遗面塑喜迎春 “马携福至”传文明——新江湾城街道开展非遗迎春文明实践活动_上海市杨浦区人民政府",
+      "summary_scope": "general_project_background",
+      "source_witnesses": [
+        "区新时代文明实践中心联合新江湾城街道新时代文明实践分中心，于2月4日立春当天共同举办了“非遗迎新春——面塑手作：马携福至”主题活动。活动吸引了二十余位社区居民与亲子家庭成员参与",
+        "戚老师首先为居民讲解了面塑的历史渊源与文化内涵，随后逐步教授揉、捏、搓、压、挑、切等基本技巧"
+      ],
+      "identity_evidence": "来自新江湾城街道的上海市级非遗项目“面塑”的代表性传承人戚依平老师"
+    },
+    "related_venue_id": "SHV-41027B2CBD",
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页曾报道，新江湾城街道在立春当天举办“非遗迎新春——面塑手作：马携福至”主题活动，居民与亲子家庭参与。",
+      "en": "The page reported that Xinjiangwancheng Subdistrict held a dough-figurine workshop themed “Horse Bringing Blessings” on the first day of spring, with residents and families taking part.",
+      "support": "区新时代文明实践中心联合新江湾城街道新时代文明实践分中心，于2月4日立春当天共同举办了“非遗迎新春——面塑手作：马携福至”主题活动。活动吸引了二十余位社区居民与亲子家庭成员参与"
+    },
+    {
+      "zh": "上海市级非遗项目“面塑”代表性传承人戚依平在活动中讲解面塑的历史渊源与文化内涵，并教授揉、捏、搓、压、挑、切等基本技巧。",
+      "en": "Qi Yiping, a representative inheritor of the Shanghai-level intangible cultural heritage project “dough figurine,” explained its history and cultural meaning and taught basic techniques including kneading, pinching, rolling, pressing, lifting, and cutting.",
+      "support": "戚老师首先为居民讲解了面塑的历史渊源与文化内涵，随后逐步教授揉、捏、搓、压、挑、切等基本技巧"
+    }
+  ]
+}

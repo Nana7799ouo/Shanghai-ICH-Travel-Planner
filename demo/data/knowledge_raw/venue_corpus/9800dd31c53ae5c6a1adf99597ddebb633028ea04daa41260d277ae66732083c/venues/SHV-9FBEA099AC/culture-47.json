@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-9FBEA099AC-34e5b9cfa8",
+    "venue_id": "SHV-9FBEA099AC",
+    "project_id": "",
+    "title": "雷允上药城医药健康馆：文化背景资料",
+    "url": "https://www.shobserver.cn/wx/detail.do?id=973249",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.043993+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "报道介绍，雷允上医药健康馆总面积800余平方米，整体布局“5+1”核心功能及服务板块。\n页面记载，“允上生活”国潮文创产品首次集中展示亮相，报道称其诠释中医药文化与都市潮流的和谐共生。",
+    "sha256": "3656241d69938bb47f0080976c625ed5a13a20f9d48a6dd1858fd77921013159",
+    "source_sha256": "21bf720591999fddc55d66f091e16c0b038ef9f11162b85726656cec675b3954",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 47,
+      "original_url": "https://www.toutiao.com/article/7543967516508111400/",
+      "content_url": "https://www.shobserver.cn/wx/detail.do?id=973249",
+      "original_title": "焕新启幕！雷允上药城打造沪上多维健康服务新地标",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "该医药健康馆总面积达800余平方米，围绕“滋养、智护、悦己、乐活”四大维度，整体布局“5+1”核心功能及服务板块",
+        "荣获“上海优选特色伴手礼”“上海礼物”的“允上生活”国潮文创产品首次集中展示亮相，诠释中医药文化与都市潮流的和谐共生"
+      ],
+      "identity_evidence": "位于雷允上药城二楼的医药健康馆（下文简称“新馆”）正式焕新开业"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-9FBEA099AC-34e5b9cfa8",
+    "venue_id": "SHV-9FBEA099AC",
+    "project_id": "",
+    "title": "Cultural background: 雷允上药城医药健康馆",
+    "url": "https://www.shobserver.cn/wx/detail.do?id=973249",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.043993+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The report introduced the Leiyunshang medical health hall, covering over 800 square meters and arranged around a “5+1” layout of core functions and services.\nThe page recorded that “Yunshang Life” national-trend cultural products were displayed together for the first time, described as blending traditional Chinese medicine culture with urban trends.",
+    "sha256": "3656241d69938bb47f0080976c625ed5a13a20f9d48a6dd1858fd77921013159",
+    "source_sha256": "21bf720591999fddc55d66f091e16c0b038ef9f11162b85726656cec675b3954",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 47,
+      "original_url": "https://www.toutiao.com/article/7543967516508111400/",
+      "content_url": "https://www.shobserver.cn/wx/detail.do?id=973249",
+      "original_title": "焕新启幕！雷允上药城打造沪上多维健康服务新地标",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "该医药健康馆总面积达800余平方米，围绕“滋养、智护、悦己、乐活”四大维度，整体布局“5+1”核心功能及服务板块",
+        "荣获“上海优选特色伴手礼”“上海礼物”的“允上生活”国潮文创产品首次集中展示亮相，诠释中医药文化与都市潮流的和谐共生"
+      ],
+      "identity_evidence": "位于雷允上药城二楼的医药健康馆（下文简称“新馆”）正式焕新开业"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "报道介绍，雷允上医药健康馆总面积800余平方米，整体布局“5+1”核心功能及服务板块。",
+      "en": "The report introduced the Leiyunshang medical health hall, covering over 800 square meters and arranged around a “5+1” layout of core functions and services.",
+      "support": "该医药健康馆总面积达800余平方米，围绕“滋养、智护、悦己、乐活”四大维度，整体布局“5+1”核心功能及服务板块"
+    },
+    {
+      "zh": "页面记载，“允上生活”国潮文创产品首次集中展示亮相，报道称其诠释中医药文化与都市潮流的和谐共生。",
+      "en": "The page recorded that “Yunshang Life” national-trend cultural products were displayed together for the first time, described as blending traditional Chinese medicine culture with urban trends.",
+      "support": "荣获“上海优选特色伴手礼”“上海礼物”的“允上生活”国潮文创产品首次集中展示亮相，诠释中医药文化与都市潮流的和谐共生"
+    }
+  ]
+}

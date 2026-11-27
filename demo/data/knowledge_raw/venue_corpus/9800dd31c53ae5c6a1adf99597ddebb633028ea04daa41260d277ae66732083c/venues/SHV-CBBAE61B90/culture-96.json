@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-CBBAE61B90-492854db64",
+    "venue_id": "SHV-CBBAE61B90",
+    "project_id": "",
+    "title": "墨涟居：文化背景资料",
+    "url": "https://www.shanghai.gov.cn/nw4411/20251210/9f642fd26c4c420185a544fa9ad355be.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.134692+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面记载，墨涟居经升级后成为集餐饮、团建、展厅、手工坊于一体的复合型空间，也作为居民交流议事的公共空间。\n网页记载，两年前居民以社区自治金集体创业，依托青溪老街旅游资源提供餐饮、团建、手作等服务，收益反哺社区治理。",
+    "sha256": "6570026eb77e8f08971cfe4027e454bbc7b79e02aca52c8f3ad505e320c2dfbb",
+    "source_sha256": "719db2fb9af4a63befb5b89ed8c3070fd54a7b84910791bc7ce248dcf4021f84",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 96,
+      "original_url": "https://www.shanghai.gov.cn/nw4411/20251210/9f642fd26c4c420185a544fa9ad355be.html",
+      "content_url": "https://www.shanghai.gov.cn/nw4411/20251210/9f642fd26c4c420185a544fa9ad355be.html",
+      "original_title": "老街高品质物业服务从何而来 奉贤区青村镇青村社区居民共同创业开设景区小店 收益反哺社区",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "成了集餐饮、团建、展厅、手工坊于一体的复合型空间。它既对外营业创收，也是居民们交流议事的公共空间。",
+        "两年前，青村社区的居民用社区自治金集体创业，主要依托青溪老街的旅游资源，提供餐饮、团建、手作等服务"
+      ],
+      "identity_evidence": "奉贤区青村镇青村社区“墨涟居”完成了3.0版本升级"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-CBBAE61B90-492854db64",
+    "venue_id": "SHV-CBBAE61B90",
+    "project_id": "",
+    "title": "Cultural background: 墨涟居",
+    "url": "https://www.shanghai.gov.cn/nw4411/20251210/9f642fd26c4c420185a544fa9ad355be.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.134692+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that after upgrading, Molianju became a composite space combining dining, team building, an exhibition hall, and a handicraft workshop, and also serves as a public space for residents' discussion.\nThe page records that two years earlier residents used community self-governance funds to start a collective business, drawing on Qingxi Old Street tourism to offer dining, team building, and handicraft services, with proceeds feeding back into community governance.",
+    "sha256": "6570026eb77e8f08971cfe4027e454bbc7b79e02aca52c8f3ad505e320c2dfbb",
+    "source_sha256": "719db2fb9af4a63befb5b89ed8c3070fd54a7b84910791bc7ce248dcf4021f84",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 96,
+      "original_url": "https://www.shanghai.gov.cn/nw4411/20251210/9f642fd26c4c420185a544fa9ad355be.html",
+      "content_url": "https://www.shanghai.gov.cn/nw4411/20251210/9f642fd26c4c420185a544fa9ad355be.html",
+      "original_title": "老街高品质物业服务从何而来 奉贤区青村镇青村社区居民共同创业开设景区小店 收益反哺社区",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "成了集餐饮、团建、展厅、手工坊于一体的复合型空间。它既对外营业创收，也是居民们交流议事的公共空间。",
+        "两年前，青村社区的居民用社区自治金集体创业，主要依托青溪老街的旅游资源，提供餐饮、团建、手作等服务"
+      ],
+      "identity_evidence": "奉贤区青村镇青村社区“墨涟居”完成了3.0版本升级"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面记载，墨涟居经升级后成为集餐饮、团建、展厅、手工坊于一体的复合型空间，也作为居民交流议事的公共空间。",
+      "en": "The page records that after upgrading, Molianju became a composite space combining dining, team building, an exhibition hall, and a handicraft workshop, and also serves as a public space for residents' discussion.",
+      "support": "成了集餐饮、团建、展厅、手工坊于一体的复合型空间。它既对外营业创收，也是居民们交流议事的公共空间。"
+    },
+    {
+      "zh": "网页记载，两年前居民以社区自治金集体创业，依托青溪老街旅游资源提供餐饮、团建、手作等服务，收益反哺社区治理。",
+      "en": "The page records that two years earlier residents used community self-governance funds to start a collective business, drawing on Qingxi Old Street tourism to offer dining, team building, and handicraft services, with proceeds feeding back into community governance.",
+      "support": "两年前，青村社区的居民用社区自治金集体创业，主要依托青溪老街的旅游资源，提供餐饮、团建、手作等服务"
+    }
+  ]
+}

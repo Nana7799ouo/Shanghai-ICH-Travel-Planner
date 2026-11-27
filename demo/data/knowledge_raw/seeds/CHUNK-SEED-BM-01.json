@@ -1,0 +1,78 @@
+{
+  "id": "CHUNK-SEED-BM-01",
+  "venue_id": "SHV-8762613D4E",
+  "project_id": "",
+  "title": "笔墨宫坊：笔墨技艺观摩、拓印与描金体验候选",
+  "url": "https://www.shanghai.gov.cn/yangpu/index.html",
+  "publisher": "上海市人民政府网站",
+  "published_on": null,
+  "acquired_at": "2026-11-27T15:55:35.266781+00:00",
+  "kind": "venue_culture",
+  "text": "官方介绍列出周虎臣制笔、曹素功制墨技艺，记载可观摩制作，并有拓印、描金和墨锭制作体验。具体可预约内容另核。",
+  "source_record": {
+    "source_id": "SRC-KB-YP-OVERVIEW",
+    "url": "https://www.shanghai.gov.cn/yangpu/index.html",
+    "title": "杨浦区（笔墨宫坊专题段落）",
+    "publisher": "上海市人民政府网站",
+    "published_on": null,
+    "checked_on": "2026-10-22",
+    "evidence_scope": "Only the 笔墨宫坊 section; page publication date not established.",
+    "rights_status": "reuse_not_cleared; source link and concise factual paraphrase only; full text not ingested"
+  },
+  "card": {
+    "venue_id": "SHV-8762613D4E",
+    "venue_name": "笔墨宫坊",
+    "activity_id": "ACT-SEED-BM-INK",
+    "title": "笔墨技艺观摩、拓印与描金体验候选",
+    "experience_modes": [
+      "exhibition",
+      "hands_on",
+      "learning"
+    ],
+    "content_summary": "官方介绍列出周虎臣制笔、曹素功制墨技艺，记载可观摩制作，并有拓印、描金和墨锭制作体验。具体可预约内容另核。",
+    "evidence_status": "source_documented",
+    "availability_status": "documented_not_live_confirmed",
+    "source_id": "SRC-KB-YP-OVERVIEW",
+    "source_section": "杨浦文旅—笔墨宫坊",
+    "fee_records": [
+      {
+        "fee_status": "no_fixed_fee_recorded",
+        "amount_cny": null,
+        "price_scope": "visit_and_activity",
+        "audience": "未限定",
+        "conditions": "所阅段落未公布入场及体验固定价，不据此判断免费或活动全包",
+        "source_id": "SRC-KB-YP-OVERVIEW",
+        "source_as_of": null
+      }
+    ],
+    "duration_fact": {
+      "duration_status": "visitor_discretion",
+      "fixed_minutes": null,
+      "basis": "planning_default_when_not_specified",
+      "source_id": "SRC-KB-YP-OVERVIEW",
+      "note": "资料未规定参观或课程时长；实际课程如有固定安排则以其为准"
+    },
+    "duration_recommendation": {
+      "recommended_minutes_min": 60,
+      "recommended_minutes_max": 90,
+      "basis": "planning_suggestion",
+      "user_editable": true,
+      "note": "初步参观与体验安排建议，不是已确认的课程时长"
+    },
+    "schedule_fact": {
+      "text": "来源记载周二至周日9:00—16:00，15:30停止入场",
+      "source_id": "SRC-KB-YP-OVERVIEW",
+      "source_as_of": null
+    },
+    "pending_checks": [
+      "当前体验菜单、预约与费用",
+      "传承人演示具体时段",
+      "课程人数与年龄限制",
+      "场外酒店活动合作未获证实"
+    ],
+    "document_id": "DOC-SEED-BM",
+    "chunk_id": "CHUNK-SEED-BM-01",
+    "rag_status": "fact_summary_candidate_not_indexed"
+  },
+  "rights": "concise factual paraphrase; no full-page mirror"
+}

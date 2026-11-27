@@ -1,0 +1,25 @@
+{
+  "row": 14,
+  "name": "长宁区非物质文化遗产传承体验中心",
+  "url": "http://sh.wenming.cn/cnwmw/cn_yw/202512/t20251205_6945763.htm",
+  "link_cell": "http://sh.wenming.cn/cnwmw/cn_yw/202512/t20251205_6945763.htm",
+  "note": "",
+  "venue_id": "SHV-3077B24DF0",
+  "canonical_name": "长宁区非物质文化遗产传承体验中心",
+  "status": "no_named_context",
+  "final_url": "http://sh.wenming.cn/cnwmw/cn_yw/202512/t20251205_6945763.htm",
+  "title": "",
+  "source_sha256": "5f9f9514b625574f117c7c95c9422e5eab91367d4f4fdc93b31c992d37f9d254",
+  "attempted_at": "2026-11-07T14:40:03.050206+00:00",
+  "context": "",
+  "retry_attempts": [
+    {
+      "status": "read",
+      "url": "http://sh.wenming.cn/cnwmw/cn_yw/202512/t20251205_6945763.htm",
+      "final_url": "http://sh.wenming.cn/cnwmw/cn_yw/202512/t20251205_6945763.htm",
+      "title": "",
+      "source_sha256": "5f9f9514b625574f117c7c95c9422e5eab91367d4f4fdc93b31c992d37f9d254",
+      "attempted_at": "2026-11-07T14:43:05.131352+00:00"
+    }
+  ]
+}

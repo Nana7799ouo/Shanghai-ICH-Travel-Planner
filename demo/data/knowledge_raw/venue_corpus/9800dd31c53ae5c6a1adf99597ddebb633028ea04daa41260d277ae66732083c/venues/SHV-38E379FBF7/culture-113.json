@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-38E379FBF7-4b18915bc5",
+    "venue_id": "SHV-38E379FBF7",
+    "project_id": "",
+    "title": "莘庄钩针编结STUDIO：文化背景资料",
+    "url": "https://www.163.com/dy/article/JQNOIRUE0552M20P.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.160047+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页记述，钩针编结于1916年随西方文化传入在莘庄地区生根发芽，后逐渐成为当地独具特色的文化名片。\n页面记载，展览区有一幅由钩针编结技艺传承人根据古老画作编结的作品，呈现古朴小镇风貌。",
+    "sha256": "ef4d1c73132fc93b0a807a3dbad0948b33dc6c16a45018371203497c8fe62226",
+    "source_sha256": "3502e2e3325380690d981436acfddee84e09239c4211e7bad83c5d7576c6d47a",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 113,
+      "original_url": "https://www.163.com/dy/article/JQNOIRUE0552M20P.html",
+      "content_url": "https://www.163.com/dy/article/JQNOIRUE0552M20P.html",
+      "original_title": "上海这个新去处火了！莘庄钩针编结 STUDIO 惊艳登场！|编织|针法|手工|上海市_网易订阅",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "早在1916年，钩针编结就随着西方文化的传入在莘庄地区生根发芽",
+        "一幅由钩针编结技艺传承人根据一幅古老画作编结而成的作品吸引了众多目光。这幅作品还原了原作中古朴的小镇风貌"
+      ],
+      "identity_evidence": "莘庄钩针编结 STUDIO 不仅仅是一个展示传统作品的地方，更是一个将传统与现代相结合的创新空间"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-38E379FBF7-4b18915bc5",
+    "venue_id": "SHV-38E379FBF7",
+    "project_id": "",
+    "title": "Cultural background: 莘庄钩针编结STUDIO",
+    "url": "https://www.163.com/dy/article/JQNOIRUE0552M20P.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.160047+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page states that in 1916 crochet took root in Xinzhuang with the introduction of Western culture and later became a distinctive local cultural card.\nThe page records an exhibition work crocheted by a tradition bearer from an old painting, showing the scene of an old town.",
+    "sha256": "ef4d1c73132fc93b0a807a3dbad0948b33dc6c16a45018371203497c8fe62226",
+    "source_sha256": "3502e2e3325380690d981436acfddee84e09239c4211e7bad83c5d7576c6d47a",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 113,
+      "original_url": "https://www.163.com/dy/article/JQNOIRUE0552M20P.html",
+      "content_url": "https://www.163.com/dy/article/JQNOIRUE0552M20P.html",
+      "original_title": "上海这个新去处火了！莘庄钩针编结 STUDIO 惊艳登场！|编织|针法|手工|上海市_网易订阅",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "早在1916年，钩针编结就随着西方文化的传入在莘庄地区生根发芽",
+        "一幅由钩针编结技艺传承人根据一幅古老画作编结而成的作品吸引了众多目光。这幅作品还原了原作中古朴的小镇风貌"
+      ],
+      "identity_evidence": "莘庄钩针编结 STUDIO 不仅仅是一个展示传统作品的地方，更是一个将传统与现代相结合的创新空间"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页记述，钩针编结于1916年随西方文化传入在莘庄地区生根发芽，后逐渐成为当地独具特色的文化名片。",
+      "en": "The page states that in 1916 crochet took root in Xinzhuang with the introduction of Western culture and later became a distinctive local cultural card.",
+      "support": "早在1916年，钩针编结就随着西方文化的传入在莘庄地区生根发芽"
+    },
+    {
+      "zh": "页面记载，展览区有一幅由钩针编结技艺传承人根据古老画作编结的作品，呈现古朴小镇风貌。",
+      "en": "The page records an exhibition work crocheted by a tradition bearer from an old painting, showing the scene of an old town.",
+      "support": "一幅由钩针编结技艺传承人根据一幅古老画作编结而成的作品吸引了众多目光。这幅作品还原了原作中古朴的小镇风貌"
+    }
+  ]
+}

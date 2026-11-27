@@ -1,0 +1,62 @@
+[
+  {
+    "id": "literature",
+    "name": "民间文学",
+    "order": 1,
+    "name_en": "Folk literature"
+  },
+  {
+    "id": "music",
+    "name": "传统音乐",
+    "order": 2,
+    "name_en": "Traditional music"
+  },
+  {
+    "id": "dance",
+    "name": "传统舞蹈",
+    "order": 3,
+    "name_en": "Traditional dance"
+  },
+  {
+    "id": "opera",
+    "name": "传统戏剧",
+    "order": 4,
+    "name_en": "Traditional theater"
+  },
+  {
+    "id": "quyi",
+    "name": "曲艺",
+    "order": 5,
+    "name_en": "Quyi (traditional performing arts)"
+  },
+  {
+    "id": "sports",
+    "name": "传统体育、游艺与杂技",
+    "order": 6,
+    "name_en": "Traditional sports, games, and acrobatics"
+  },
+  {
+    "id": "fine_arts",
+    "name": "传统美术",
+    "order": 7,
+    "name_en": "Traditional fine arts"
+  },
+  {
+    "id": "crafts",
+    "name": "传统技艺",
+    "order": 8,
+    "name_en": "Traditional craftsmanship"
+  },
+  {
+    "id": "medicine",
+    "name": "传统医药",
+    "order": 9,
+    "name_en": "Traditional medicine"
+  },
+  {
+    "id": "customs",
+    "name": "民俗",
+    "order": 10,
+    "name_en": "Folk customs"
+  }
+]

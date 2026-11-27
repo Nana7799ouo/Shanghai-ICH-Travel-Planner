@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-7CA42694A6-c2a87864ba",
+    "venue_id": "SHV-7CA42694A6",
+    "project_id": "",
+    "title": "白龙糕非遗工坊（建强糕点坊）：文化背景资料",
+    "url": "https://finance.sina.com.cn/jjxw/2022-09-22/doc-imqqsmrp0013846.shtml",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.174056+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页记载，吕巷白龙糕有100多年历史，曾是当地村民在重阳节舞龙社庆活动中舞龙队的食品，并与小白龙民俗舞蹈齐名。\n网页介绍，白龙糕制作有严格完整的工艺，需经过配米、泡米、磨粉、拌糖水、塑型、蒸锅等工序。",
+    "sha256": "4003bcdc1eaf6239d6674ea95406cc64871e7d18288c7e5b7dd7115a4fdb399d",
+    "source_sha256": "36da80f62b940ab2ec2ead83a6a8b5191dbb6265dc64e76fe5f7d32b34f48d9d",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 119,
+      "original_url": "https://finance.sina.com.cn/jjxw/2022-09-22/doc-imqqsmrp0013846.shtml",
+      "content_url": "https://finance.sina.com.cn/jjxw/2022-09-22/doc-imqqsmrp0013846.shtml",
+      "original_title": "匠心传承“舌尖上的非遗”|匠心_新浪财经_新浪网",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "拥有100多年历史的吕巷白龙糕，一直是当地村民在重阳节舞龙社庆活动中舞龙队的“御用”食品，与小白龙民俗舞蹈一起闻名遐迩。",
+        "白龙糕做法看似简单，其实有着一套严格而完整的制作工艺，要经过配米、泡米、磨粉、拌糖水、塑型、蒸锅等工序。"
+      ],
+      "identity_evidence": "金山吕巷镇，有一家面积不大但名气不小的“白龙糕坊”，上海市级非物质文化遗产吕巷白龙糕第四代传承人陆建强"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-7CA42694A6-c2a87864ba",
+    "venue_id": "SHV-7CA42694A6",
+    "project_id": "",
+    "title": "Cultural background: 白龙糕非遗工坊（建强糕点坊）",
+    "url": "https://finance.sina.com.cn/jjxw/2022-09-22/doc-imqqsmrp0013846.shtml",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.174056+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that Lüxiang Bailong rice cake has more than 100 years of history; it was once food for dragon-dance teams in local villagers’ Double Ninth Festival celebrations and was known alongside the Little White Dragon folk dance.\nThe page describes making Bailong rice cake as a strict, complete process involving steps such as mixing rice, soaking, grinding, mixing with sugar water, shaping and steaming.",
+    "sha256": "4003bcdc1eaf6239d6674ea95406cc64871e7d18288c7e5b7dd7115a4fdb399d",
+    "source_sha256": "36da80f62b940ab2ec2ead83a6a8b5191dbb6265dc64e76fe5f7d32b34f48d9d",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 119,
+      "original_url": "https://finance.sina.com.cn/jjxw/2022-09-22/doc-imqqsmrp0013846.shtml",
+      "content_url": "https://finance.sina.com.cn/jjxw/2022-09-22/doc-imqqsmrp0013846.shtml",
+      "original_title": "匠心传承“舌尖上的非遗”|匠心_新浪财经_新浪网",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "拥有100多年历史的吕巷白龙糕，一直是当地村民在重阳节舞龙社庆活动中舞龙队的“御用”食品，与小白龙民俗舞蹈一起闻名遐迩。",
+        "白龙糕做法看似简单，其实有着一套严格而完整的制作工艺，要经过配米、泡米、磨粉、拌糖水、塑型、蒸锅等工序。"
+      ],
+      "identity_evidence": "金山吕巷镇，有一家面积不大但名气不小的“白龙糕坊”，上海市级非物质文化遗产吕巷白龙糕第四代传承人陆建强"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页记载，吕巷白龙糕有100多年历史，曾是当地村民在重阳节舞龙社庆活动中舞龙队的食品，并与小白龙民俗舞蹈齐名。",
+      "en": "The page records that Lüxiang Bailong rice cake has more than 100 years of history; it was once food for dragon-dance teams in local villagers’ Double Ninth Festival celebrations and was known alongside the Little White Dragon folk dance.",
+      "support": "拥有100多年历史的吕巷白龙糕，一直是当地村民在重阳节舞龙社庆活动中舞龙队的“御用”食品，与小白龙民俗舞蹈一起闻名遐迩。"
+    },
+    {
+      "zh": "网页介绍，白龙糕制作有严格完整的工艺，需经过配米、泡米、磨粉、拌糖水、塑型、蒸锅等工序。",
+      "en": "The page describes making Bailong rice cake as a strict, complete process involving steps such as mixing rice, soaking, grinding, mixing with sugar water, shaping and steaming.",
+      "support": "白龙糕做法看似简单，其实有着一套严格而完整的制作工艺，要经过配米、泡米、磨粉、拌糖水、塑型、蒸锅等工序。"
+    }
+  ]
+}

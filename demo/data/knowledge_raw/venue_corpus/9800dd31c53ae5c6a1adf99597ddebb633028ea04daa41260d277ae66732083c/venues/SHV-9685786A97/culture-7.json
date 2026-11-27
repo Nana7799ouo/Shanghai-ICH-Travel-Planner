@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-9685786A97-d8e4d65d8e",
+    "venue_id": "SHV-9685786A97",
+    "project_id": "",
+    "title": "上海市中医文献馆：文化背景资料",
+    "url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E4%B8%AD%E5%8C%BB%E6%96%87%E7%8C%AE%E9%A6%86/8065397",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.965396+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "该馆前身为1956年成立的上海市中医文献研究馆；1968年开设继承名老中医经验的门诊部，页面称其为全国首家。\n网页记载，该馆曾组织陈苏生、董廷瑶等名老中医校勘《医林绳墨》《神灸经论》等古籍。",
+    "sha256": "91d8ca74ef48564e1dda395fc3269cb6d98ff0e65fa93f40698d214592640f9d",
+    "source_sha256": "73c974139d2d084594a214840d0b6154a8fe3252b1b14760c744a6d69fae8f2a",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 7,
+      "original_url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E4%B8%AD%E5%8C%BB%E6%96%87%E7%8C%AE%E9%A6%86/8065397",
+      "content_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E4%B8%AD%E5%8C%BB%E6%96%87%E7%8C%AE%E9%A6%86/8065397",
+      "original_title": "上海市中医文献馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "该馆前身为1956年成立的上海市中医文献研究馆，1968年开设全国首家继承名老中医经验的门诊部 [1]。",
+        "由陈苏生、董廷瑶等名老中医组成学术继承小组，完成了《医林绳墨》、《神灸经论》等5种中医古籍的校勘"
+      ],
+      "identity_evidence": "上海市中医文献馆，成立于1956年7月 [18]，直属于上海市卫生健康委员会"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-9685786A97-d8e4d65d8e",
+    "venue_id": "SHV-9685786A97",
+    "project_id": "",
+    "title": "Cultural background: 上海市中医文献馆",
+    "url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E4%B8%AD%E5%8C%BB%E6%96%87%E7%8C%AE%E9%A6%86/8065397",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:37.965396+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The institute traces its origins to the Shanghai TCM Literature Research Institute founded in 1956; in 1968 it opened an outpatient department for inheriting senior physicians’ experience, described by the page as the first of its kind nationwide.\nThe page records that the institute organized senior physicians such as Chen Susheng and Dong Tingyao to collate ancient medical texts including Yilin Shengmo and Shenjiu Jinglun.",
+    "sha256": "91d8ca74ef48564e1dda395fc3269cb6d98ff0e65fa93f40698d214592640f9d",
+    "source_sha256": "73c974139d2d084594a214840d0b6154a8fe3252b1b14760c744a6d69fae8f2a",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 7,
+      "original_url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E4%B8%AD%E5%8C%BB%E6%96%87%E7%8C%AE%E9%A6%86/8065397",
+      "content_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B8%82%E4%B8%AD%E5%8C%BB%E6%96%87%E7%8C%AE%E9%A6%86/8065397",
+      "original_title": "上海市中医文献馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "该馆前身为1956年成立的上海市中医文献研究馆，1968年开设全国首家继承名老中医经验的门诊部 [1]。",
+        "由陈苏生、董廷瑶等名老中医组成学术继承小组，完成了《医林绳墨》、《神灸经论》等5种中医古籍的校勘"
+      ],
+      "identity_evidence": "上海市中医文献馆，成立于1956年7月 [18]，直属于上海市卫生健康委员会"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "该馆前身为1956年成立的上海市中医文献研究馆；1968年开设继承名老中医经验的门诊部，页面称其为全国首家。",
+      "en": "The institute traces its origins to the Shanghai TCM Literature Research Institute founded in 1956; in 1968 it opened an outpatient department for inheriting senior physicians’ experience, described by the page as the first of its kind nationwide.",
+      "support": "该馆前身为1956年成立的上海市中医文献研究馆，1968年开设全国首家继承名老中医经验的门诊部 [1]。"
+    },
+    {
+      "zh": "网页记载，该馆曾组织陈苏生、董廷瑶等名老中医校勘《医林绳墨》《神灸经论》等古籍。",
+      "en": "The page records that the institute organized senior physicians such as Chen Susheng and Dong Tingyao to collate ancient medical texts including Yilin Shengmo and Shenjiu Jinglun.",
+      "support": "由陈苏生、董廷瑶等名老中医组成学术继承小组，完成了《医林绳墨》、《神灸经论》等5种中医古籍的校勘"
+    }
+  ]
+}

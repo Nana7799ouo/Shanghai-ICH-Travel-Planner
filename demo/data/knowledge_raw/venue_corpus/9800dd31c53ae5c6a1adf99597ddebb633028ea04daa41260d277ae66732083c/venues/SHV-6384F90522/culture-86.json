@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-6384F90522-0c0e8756d3",
+    "venue_id": "SHV-6384F90522",
+    "project_id": "",
+    "title": "上海京剧传习馆：文化背景资料",
+    "url": "https://www.thepaper.cn/newsDetail_forward_5592747",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.116175+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页报道，岳阳路168号上海京剧传习馆开门迎客，周信芳全新雕塑揭幕。\n网页记载，3号楼1层展示厅曾举办“纪念周信芳诞辰125周年珍贵影像展”，展出未公开照片、影音资料及生前用品。",
+    "sha256": "a063b1b1d83c6a58fff61a260f143d629a7e5cc68201e79546291b372af1fa85",
+    "source_sha256": "f1f63f0aa3acdc779cbaec3bf68907960261c804f8e597744053d558cb3ea7a8",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 86,
+      "original_url": "https://www.thepaper.cn/newsDetail_forward_5592747",
+      "content_url": "https://www.thepaper.cn/newsDetail_forward_5592747",
+      "original_title": "百年文化历史建筑！上海京剧传习馆全新亮相，开始免费预约→_澎湃号·政务_澎湃新闻-The Paper",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "伴随周信芳全新雕塑拉开覆盖红布，1月19日，岳阳路168号上海京剧传习馆开门迎客。",
+        "“纪念周信芳诞辰125周年珍贵影像展”率先在展示厅开幕，展览分为舞台和生活两个板块，一半以上是从未公开发表过的珍贵照片，辅以周信芳的影音资料及生前所用物品"
+      ],
+      "identity_evidence": "1月19日，岳阳路168号上海京剧传习馆开门迎客。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-6384F90522-0c0e8756d3",
+    "venue_id": "SHV-6384F90522",
+    "project_id": "",
+    "title": "Cultural background: 上海京剧传习馆",
+    "url": "https://www.thepaper.cn/newsDetail_forward_5592747",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.116175+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The webpage reported that Shanghai Jingju Chuanxi Guan at 168 Yueyang Road opened, with a new sculpture of Zhou Xinfang unveiled.\nThe webpage records that the first-floor exhibition hall of Building 3 once hosted the Zhou Xinfang 125th Birth Anniversary Rare Image Exhibition, displaying unpublished photos, audiovisual materials, and items he used in life.",
+    "sha256": "a063b1b1d83c6a58fff61a260f143d629a7e5cc68201e79546291b372af1fa85",
+    "source_sha256": "f1f63f0aa3acdc779cbaec3bf68907960261c804f8e597744053d558cb3ea7a8",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 86,
+      "original_url": "https://www.thepaper.cn/newsDetail_forward_5592747",
+      "content_url": "https://www.thepaper.cn/newsDetail_forward_5592747",
+      "original_title": "百年文化历史建筑！上海京剧传习馆全新亮相，开始免费预约→_澎湃号·政务_澎湃新闻-The Paper",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "伴随周信芳全新雕塑拉开覆盖红布，1月19日，岳阳路168号上海京剧传习馆开门迎客。",
+        "“纪念周信芳诞辰125周年珍贵影像展”率先在展示厅开幕，展览分为舞台和生活两个板块，一半以上是从未公开发表过的珍贵照片，辅以周信芳的影音资料及生前所用物品"
+      ],
+      "identity_evidence": "1月19日，岳阳路168号上海京剧传习馆开门迎客。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页报道，岳阳路168号上海京剧传习馆开门迎客，周信芳全新雕塑揭幕。",
+      "en": "The webpage reported that Shanghai Jingju Chuanxi Guan at 168 Yueyang Road opened, with a new sculpture of Zhou Xinfang unveiled.",
+      "support": "伴随周信芳全新雕塑拉开覆盖红布，1月19日，岳阳路168号上海京剧传习馆开门迎客。"
+    },
+    {
+      "zh": "网页记载，3号楼1层展示厅曾举办“纪念周信芳诞辰125周年珍贵影像展”，展出未公开照片、影音资料及生前用品。",
+      "en": "The webpage records that the first-floor exhibition hall of Building 3 once hosted the Zhou Xinfang 125th Birth Anniversary Rare Image Exhibition, displaying unpublished photos, audiovisual materials, and items he used in life.",
+      "support": "“纪念周信芳诞辰125周年珍贵影像展”率先在展示厅开幕，展览分为舞台和生活两个板块，一半以上是从未公开发表过的珍贵照片，辅以周信芳的影音资料及生前所用物品"
+    }
+  ]
+}

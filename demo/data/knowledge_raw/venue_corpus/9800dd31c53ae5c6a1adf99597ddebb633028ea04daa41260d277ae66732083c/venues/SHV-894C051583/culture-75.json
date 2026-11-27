@@ -1,0 +1,79 @@
+{
+  "document": {
+    "id": "VCORP-SHV-894C051583-9bc3439f0e",
+    "venue_id": "SHV-894C051583",
+    "project_id": "",
+    "title": "吕巷水果公园土布馆：文化背景资料",
+    "url": "https://www.sohu.com/a/645643984_121124659",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.092644+00:00",
+    "kind": "venue_culture",
+    "scope": "general_project_background",
+    "text": "关联技艺一般文化背景，不证明该场馆历史或现有服务。\n吕巷土布纺织技艺传承元代黄道婆棉纺织工艺，2015年被列入上海市非物质文化遗产代表性项目。\n网页记载近年来吕巷结合乡贤文化开展土布文创，包括土布贴画、土布工艺品和土布时装，深受百姓喜爱。",
+    "sha256": "a645330d157e79e0ecb8b8c61d95ce23f47f868b3d8e3dbfa3fae5116d34cc8c",
+    "source_sha256": "fa0dee3c7841c9d917a153694db435c717f0874490693096ed5c1119d2d3c3a3",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "source_table_recorded",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 75,
+      "original_url": "https://www.sohu.com/a/645643984_121124659",
+      "content_url": "https://www.sohu.com/a/645643984_121124659",
+      "original_title": "群包荟萃|“布”能说的宠爱只属于你_吕巷_土布_包包",
+      "summary_scope": "general_project_background",
+      "source_witnesses": [
+        "吕巷土布纺织技艺是元代黄道婆棉纺织工艺在本土传统文化的发展和传承。2015年被列入上海市非物质文化遗产代表性项目。",
+        "近年来，吕巷结合乡贤文化、开展了一系列的土布文创产品、如土布贴画、土布工艺品、土布时装等，深受百姓喜爱。"
+      ],
+      "identity_evidence": "吕巷土布纺织技艺是元代黄道婆棉纺织工艺在本土传统文化的发展和传承"
+    },
+    "related_venue_id": "SHV-894C051583"
+  },
+  "english": {
+    "id": "VCORP-SHV-894C051583-9bc3439f0e",
+    "venue_id": "SHV-894C051583",
+    "project_id": "",
+    "title": "Cultural background: 吕巷水果公园土布馆",
+    "url": "https://www.sohu.com/a/645643984_121124659",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.092644+00:00",
+    "kind": "venue_culture",
+    "scope": "general_project_background",
+    "text": "Related craft background; not evidence of this venue history or current services.\nLüxiang homespun weaving carries on the Yuan-dynasty Huang Daopo cotton textile craft and was listed as a Shanghai municipal intangible cultural heritage item in 2015.\nThe page records that in recent years Lüxiang has combined local worthy culture with homespun cultural products including cloth patchwork, crafts, and fashion, which are well received.",
+    "sha256": "a645330d157e79e0ecb8b8c61d95ce23f47f868b3d8e3dbfa3fae5116d34cc8c",
+    "source_sha256": "fa0dee3c7841c9d917a153694db435c717f0874490693096ed5c1119d2d3c3a3",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "source_table_recorded",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 75,
+      "original_url": "https://www.sohu.com/a/645643984_121124659",
+      "content_url": "https://www.sohu.com/a/645643984_121124659",
+      "original_title": "群包荟萃|“布”能说的宠爱只属于你_吕巷_土布_包包",
+      "summary_scope": "general_project_background",
+      "source_witnesses": [
+        "吕巷土布纺织技艺是元代黄道婆棉纺织工艺在本土传统文化的发展和传承。2015年被列入上海市非物质文化遗产代表性项目。",
+        "近年来，吕巷结合乡贤文化、开展了一系列的土布文创产品、如土布贴画、土布工艺品、土布时装等，深受百姓喜爱。"
+      ],
+      "identity_evidence": "吕巷土布纺织技艺是元代黄道婆棉纺织工艺在本土传统文化的发展和传承"
+    },
+    "related_venue_id": "SHV-894C051583",
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "吕巷土布纺织技艺传承元代黄道婆棉纺织工艺，2015年被列入上海市非物质文化遗产代表性项目。",
+      "en": "Lüxiang homespun weaving carries on the Yuan-dynasty Huang Daopo cotton textile craft and was listed as a Shanghai municipal intangible cultural heritage item in 2015.",
+      "support": "吕巷土布纺织技艺是元代黄道婆棉纺织工艺在本土传统文化的发展和传承。2015年被列入上海市非物质文化遗产代表性项目。"
+    },
+    {
+      "zh": "网页记载近年来吕巷结合乡贤文化开展土布文创，包括土布贴画、土布工艺品和土布时装，深受百姓喜爱。",
+      "en": "The page records that in recent years Lüxiang has combined local worthy culture with homespun cultural products including cloth patchwork, crafts, and fashion, which are well received.",
+      "support": "近年来，吕巷结合乡贤文化、开展了一系列的土布文创产品、如土布贴画、土布工艺品、土布时装等，深受百姓喜爱。"
+    }
+  ]
+}

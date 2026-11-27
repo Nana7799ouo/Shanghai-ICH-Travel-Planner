@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-AEE2619567-f2a6c57f70",
+    "venue_id": "SHV-AEE2619567",
+    "project_id": "",
+    "title": "海上贤韵非遗活态馆：文化背景资料",
+    "url": "https://www.ipwq.cn/ipwqnew/show-10146.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.010940+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面记载，馆内集中展示奉贤区10项非遗，涵盖滚灯、乡土纸艺、皮影戏、风筝及织带等技艺。\n页面记载，调研人员通过实物、宣传资料和负责人介绍，了解馆内非遗技艺的历史渊源、工艺流程与文化价值。",
+    "sha256": "b813200bee81a468c9b85fadf16ecb38546dbbb06af25df378b3b45fbfa3a684",
+    "source_sha256": "e13ebb4f447c49a498199b097182447b0145a92ee86e984d411ff32ae7a1c464",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 31,
+      "original_url": "https://www.toutiao.com/article/7480466663431750159/?wid=1794047275472",
+      "content_url": "https://www.ipwq.cn/ipwqnew/show-10146.html",
+      "original_title": "强化知识产权保护，护航非物质文化遗产传承发展——奉贤快速维权中心开展非遗知识产权保护工作",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "快维中心一行首先参观了馆内奉贤区10项非遗，包括滚灯、奉贤乡土纸艺、皮影戏、风筝制作技艺、织带技艺、竹器制作技艺、庄行小青龙、金银细工、描金彩绘、传统布鞋制作技艺和非遗土布课堂。",
+        "通过实物展示、宣传资料和负责人现场介绍，深入了解非遗技艺的历史渊源、工艺流程及文化价值。"
+      ],
+      "identity_evidence": "上海市奉贤区庄行镇“海上贤韵”非遗活态馆"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-AEE2619567-f2a6c57f70",
+    "venue_id": "SHV-AEE2619567",
+    "project_id": "",
+    "title": "Cultural background: 海上贤韵非遗活态馆",
+    "url": "https://www.ipwq.cn/ipwqnew/show-10146.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.010940+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that the venue displays 10 intangible cultural heritage items from Fengxian, including rolling lanterns, local paper art, shadow puppetry, kites and woven ribbons.\nAccording to the page, visitors learned about the historical origins, craft processes and cultural value of the venue's heritage skills through objects, promotional materials and on-site introductions.",
+    "sha256": "b813200bee81a468c9b85fadf16ecb38546dbbb06af25df378b3b45fbfa3a684",
+    "source_sha256": "e13ebb4f447c49a498199b097182447b0145a92ee86e984d411ff32ae7a1c464",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 31,
+      "original_url": "https://www.toutiao.com/article/7480466663431750159/?wid=1794047275472",
+      "content_url": "https://www.ipwq.cn/ipwqnew/show-10146.html",
+      "original_title": "强化知识产权保护，护航非物质文化遗产传承发展——奉贤快速维权中心开展非遗知识产权保护工作",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "快维中心一行首先参观了馆内奉贤区10项非遗，包括滚灯、奉贤乡土纸艺、皮影戏、风筝制作技艺、织带技艺、竹器制作技艺、庄行小青龙、金银细工、描金彩绘、传统布鞋制作技艺和非遗土布课堂。",
+        "通过实物展示、宣传资料和负责人现场介绍，深入了解非遗技艺的历史渊源、工艺流程及文化价值。"
+      ],
+      "identity_evidence": "上海市奉贤区庄行镇“海上贤韵”非遗活态馆"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面记载，馆内集中展示奉贤区10项非遗，涵盖滚灯、乡土纸艺、皮影戏、风筝及织带等技艺。",
+      "en": "The page records that the venue displays 10 intangible cultural heritage items from Fengxian, including rolling lanterns, local paper art, shadow puppetry, kites and woven ribbons.",
+      "support": "快维中心一行首先参观了馆内奉贤区10项非遗，包括滚灯、奉贤乡土纸艺、皮影戏、风筝制作技艺、织带技艺、竹器制作技艺、庄行小青龙、金银细工、描金彩绘、传统布鞋制作技艺和非遗土布课堂。"
+    },
+    {
+      "zh": "页面记载，调研人员通过实物、宣传资料和负责人介绍，了解馆内非遗技艺的历史渊源、工艺流程与文化价值。",
+      "en": "According to the page, visitors learned about the historical origins, craft processes and cultural value of the venue's heritage skills through objects, promotional materials and on-site introductions.",
+      "support": "通过实物展示、宣传资料和负责人现场介绍，深入了解非遗技艺的历史渊源、工艺流程及文化价值。"
+    }
+  ]
+}

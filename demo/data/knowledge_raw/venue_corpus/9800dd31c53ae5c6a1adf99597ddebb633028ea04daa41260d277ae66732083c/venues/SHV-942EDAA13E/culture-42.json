@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-942EDAA13E-149134cb1e",
+    "venue_id": "SHV-942EDAA13E",
+    "project_id": "",
+    "title": "上海木文化博物馆：文化背景资料",
+    "url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B0%8A%E6%9C%A8%E6%B1%87%E6%9C%A8%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86/62884030",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.034003+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页记载，尊木汇木文化博物馆于2014年12月正式对外开放。\n页面记载，该馆由木文明展览馆、红木科普基地、古木文化馆、台湾桧木博物馆、国家工艺美术大师馆及精品展厅六大板块构成。",
+    "sha256": "fa8fe5223e729766aafc401b664de007888d783ace402364f99e0524c462c9f4",
+    "source_sha256": "a0e266330ad98a4aba64418fc41132f8a614aedd52ee6b208c90e842f067d7dc",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 42,
+      "original_url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B0%8A%E6%9C%A8%E6%B1%87%E6%9C%A8%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86/62884030",
+      "content_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B0%8A%E6%9C%A8%E6%B1%87%E6%9C%A8%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86/62884030",
+      "original_title": "上海尊木汇木文化博物馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2014年12月，尊木汇木文化博物馆正式对外开放",
+        "由木文明展览馆、红木科普基地、古木文化馆、台湾桧木博物馆、国家工艺美术大师馆及精品展厅六大板块构成"
+      ],
+      "identity_evidence": "上海尊木汇木文化博物馆是由上海市民政局登记管理的非国有博物馆"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-942EDAA13E-149134cb1e",
+    "venue_id": "SHV-942EDAA13E",
+    "project_id": "",
+    "title": "Cultural background: 上海木文化博物馆",
+    "url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B0%8A%E6%9C%A8%E6%B1%87%E6%9C%A8%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86/62884030",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.034003+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that Zunmuhui Wood Culture Museum officially opened to the public in December 2014, marking a recorded milestone in its institutional history.\nThe page records that the museum comprises six sections: Wood Civilization Exhibition Hall, Redwood Science Base, Ancient Wood Culture Hall, Taiwan Cypress Museum, National Arts and Crafts Masters Hall, and a fine exhibits hall.",
+    "sha256": "fa8fe5223e729766aafc401b664de007888d783ace402364f99e0524c462c9f4",
+    "source_sha256": "a0e266330ad98a4aba64418fc41132f8a614aedd52ee6b208c90e842f067d7dc",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 42,
+      "original_url": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B0%8A%E6%9C%A8%E6%B1%87%E6%9C%A8%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86/62884030",
+      "content_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B0%8A%E6%9C%A8%E6%B1%87%E6%9C%A8%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86/62884030",
+      "original_title": "上海尊木汇木文化博物馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "2014年12月，尊木汇木文化博物馆正式对外开放",
+        "由木文明展览馆、红木科普基地、古木文化馆、台湾桧木博物馆、国家工艺美术大师馆及精品展厅六大板块构成"
+      ],
+      "identity_evidence": "上海尊木汇木文化博物馆是由上海市民政局登记管理的非国有博物馆"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页记载，尊木汇木文化博物馆于2014年12月正式对外开放。",
+      "en": "The page records that Zunmuhui Wood Culture Museum officially opened to the public in December 2014, marking a recorded milestone in its institutional history.",
+      "support": "2014年12月，尊木汇木文化博物馆正式对外开放"
+    },
+    {
+      "zh": "页面记载，该馆由木文明展览馆、红木科普基地、古木文化馆、台湾桧木博物馆、国家工艺美术大师馆及精品展厅六大板块构成。",
+      "en": "The page records that the museum comprises six sections: Wood Civilization Exhibition Hall, Redwood Science Base, Ancient Wood Culture Hall, Taiwan Cypress Museum, National Arts and Crafts Masters Hall, and a fine exhibits hall.",
+      "support": "由木文明展览馆、红木科普基地、古木文化馆、台湾桧木博物馆、国家工艺美术大师馆及精品展厅六大板块构成"
+    }
+  ]
+}

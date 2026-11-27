@@ -1,0 +1,79 @@
+{
+  "document": {
+    "id": "VCORP-SHV-5853F31175-69f58ca396",
+    "venue_id": "SHV-5853F31175",
+    "project_id": "",
+    "title": "上海丝绣艺术非遗工坊：文化背景资料",
+    "url": "https://www.sohu.com/a/880132116_121123706",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.126175+00:00",
+    "kind": "venue_culture",
+    "scope": "general_project_background",
+    "text": "关联技艺一般文化背景，不证明该场馆历史或现有服务。\n网页曾报道，“非·长传习工坊”首期活动在长宁非物质文化遗产保护中心非遗之家开展，聚焦上海丝绣并强调体验与传承。\n网页记载，体验者学习上海丝绣“三理合一”技艺，即画理、线理、色理。",
+    "sha256": "f63697989ac3ecf1312ca4c6117ee184e93b6084febca20deb61693711f41ef3",
+    "source_sha256": "7089da8292e3099ba3a1c9ffdd22e049eeca9e58ccf5f54c17471119daa99730",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "source_table_recorded",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 92,
+      "original_url": "https://www.sohu.com/a/880132116_121123706",
+      "content_url": "https://www.sohu.com/a/880132116_121123706",
+      "original_title": "【长宁非遗】“非·长传习工坊”首期回顾，触摸上海丝绣里的繁华绚丽_活动_技艺_市民",
+      "summary_scope": "general_project_background",
+      "source_witnesses": [
+        "3月29日，“非·长传习工坊”首期活动在长宁非物质文化遗产保护中心非遗之家火热开展，活动聚焦上海丝绣，以“体验+传承”为核心",
+        "体验者系统学习上海丝绣 “三理合一”（画理、线理、色理）技艺"
+      ],
+      "identity_evidence": "活动聚焦上海丝绣"
+    },
+    "related_venue_id": "SHV-5853F31175"
+  },
+  "english": {
+    "id": "VCORP-SHV-5853F31175-69f58ca396",
+    "venue_id": "SHV-5853F31175",
+    "project_id": "",
+    "title": "Cultural background: 上海丝绣艺术非遗工坊",
+    "url": "https://www.sohu.com/a/880132116_121123706",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.126175+00:00",
+    "kind": "venue_culture",
+    "scope": "general_project_background",
+    "text": "Related craft background; not evidence of this venue history or current services.\nA webpage reported that the first 'Fei Chang' workshop was held at the Changning intangible cultural heritage center's heritage home, focusing on Shanghai silk embroidery and emphasizing experience and transmission.\nThe page records that participants learned Shanghai silk embroidery's 'three principles in one' technique, namely painting, thread and color principles.",
+    "sha256": "f63697989ac3ecf1312ca4c6117ee184e93b6084febca20deb61693711f41ef3",
+    "source_sha256": "7089da8292e3099ba3a1c9ffdd22e049eeca9e58ccf5f54c17471119daa99730",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "source_table_recorded",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 92,
+      "original_url": "https://www.sohu.com/a/880132116_121123706",
+      "content_url": "https://www.sohu.com/a/880132116_121123706",
+      "original_title": "【长宁非遗】“非·长传习工坊”首期回顾，触摸上海丝绣里的繁华绚丽_活动_技艺_市民",
+      "summary_scope": "general_project_background",
+      "source_witnesses": [
+        "3月29日，“非·长传习工坊”首期活动在长宁非物质文化遗产保护中心非遗之家火热开展，活动聚焦上海丝绣，以“体验+传承”为核心",
+        "体验者系统学习上海丝绣 “三理合一”（画理、线理、色理）技艺"
+      ],
+      "identity_evidence": "活动聚焦上海丝绣"
+    },
+    "related_venue_id": "SHV-5853F31175",
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页曾报道，“非·长传习工坊”首期活动在长宁非物质文化遗产保护中心非遗之家开展，聚焦上海丝绣并强调体验与传承。",
+      "en": "A webpage reported that the first 'Fei Chang' workshop was held at the Changning intangible cultural heritage center's heritage home, focusing on Shanghai silk embroidery and emphasizing experience and transmission.",
+      "support": "3月29日，“非·长传习工坊”首期活动在长宁非物质文化遗产保护中心非遗之家火热开展，活动聚焦上海丝绣，以“体验+传承”为核心"
+    },
+    {
+      "zh": "网页记载，体验者学习上海丝绣“三理合一”技艺，即画理、线理、色理。",
+      "en": "The page records that participants learned Shanghai silk embroidery's 'three principles in one' technique, namely painting, thread and color principles.",
+      "support": "体验者系统学习上海丝绣 “三理合一”（画理、线理、色理）技艺"
+    }
+  ]
+}

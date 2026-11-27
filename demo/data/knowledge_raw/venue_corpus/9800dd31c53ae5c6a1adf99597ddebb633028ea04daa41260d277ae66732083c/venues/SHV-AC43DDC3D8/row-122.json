@@ -1,0 +1,25 @@
+{
+  "row": 122,
+  "name": "国潮非遗文创馆",
+  "url": "https://www.zhujiajiao.com/cn/shop/16_1227_331.html",
+  "link_cell": "http://dpurl.cn/HdE9q9rz",
+  "note": "",
+  "venue_id": "SHV-AC43DDC3D8",
+  "canonical_name": "国潮非遗文创馆",
+  "status": "candidate",
+  "final_url": "https://www.zhujiajiao.com/cn/shop/16_1227_331.html",
+  "title": "国潮非遗文创馆 - 朱家角古镇旅游区 【官网】 | Zhujiajiao Ancient Town Zhujiajiao, Shanghai, China",
+  "attempted_at": "2026-11-07T14:51:11.089102+00:00",
+  "context": "﻿ 国潮非遗文创馆 - 朱家角古镇旅游区 【官网】 | Zhujiajiao Ancient Town Zhujiajiao, Shanghai, China\n中文CN 【简 | 繁】| 英文EN | 日文JP\n上海朱家角古镇旅游发展有限公司\n2012-12-27 来源：朱家角",
+  "alternative_attempt": {
+    "status": "read",
+    "url": "https://www.zhujiajiao.com/cn/shop/16_1227_331.html",
+    "final_url": "https://www.zhujiajiao.com/cn/shop/16_1227_331.html",
+    "title": "国潮非遗文创馆 - 朱家角古镇旅游区 【官网】 | Zhujiajiao Ancient Town Zhujiajiao, Shanghai, China",
+    "source_sha256": "aaf56960dd9d0f7be8bf10823bde4dc7d342399bcbd9cbed1a6511e0d6ba4aff",
+    "attempted_at": "2026-11-07T14:51:11.089102+00:00"
+  },
+  "original_url": "http://dpurl.cn/HdE9q9rz",
+  "source_sha256": "aaf56960dd9d0f7be8bf10823bde4dc7d342399bcbd9cbed1a6511e0d6ba4aff",
+  "alternative_reason": "Original page inaccessible; substitute reviewed public cultural source"
+}

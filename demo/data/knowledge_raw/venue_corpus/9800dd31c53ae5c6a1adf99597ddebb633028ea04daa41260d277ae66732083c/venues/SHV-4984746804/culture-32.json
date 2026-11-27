@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-4984746804-3067974ba4",
+    "venue_id": "SHV-4984746804",
+    "project_id": "",
+    "title": "东兴楼：文化背景资料",
+    "url": "https://www.fengxian.gov.cn/gzms/20240304/64429.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.013938+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "东兴楼又名望月楼，是一栋有150多年历史的古老茶楼，历来有“一座东兴楼、半部庄行史”的说法。\n网页曾报道，2023年1月清音志愿班在东兴楼登台，每周一次表演清音、沪剧等地方戏曲。",
+    "sha256": "6248886b54702888f5bd2c10db4b3505a612d393d61e6174d18b324c84131ff7",
+    "source_sha256": "abaa951e4c118f810f44190c81d1e3eb172eb9a198d1c336c6be2290fcfe31b1",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 32,
+      "original_url": "https://baike.baidu.com/item/%E4%B8%9C%E5%85%B4%E6%A5%BC/6205135",
+      "content_url": "https://www.fengxian.gov.cn/gzms/20240304/64429.html",
+      "original_title": "奉贤清音唱响东兴楼！_关注民生",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "东兴楼，又名望月楼，是一栋有着150多年历史的古老茶楼，历来就有“一座东兴楼、半部庄行史”的说法",
+        "2023年1月，清音志愿班在东兴楼登台亮相，每周一次，表演清音、沪剧等地方戏曲。"
+      ],
+      "identity_evidence": "东兴楼，又名望月楼，是一栋有着150多年历史的古老茶楼"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-4984746804-3067974ba4",
+    "venue_id": "SHV-4984746804",
+    "project_id": "",
+    "title": "Cultural background: 东兴楼",
+    "url": "https://www.fengxian.gov.cn/gzms/20240304/64429.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.013938+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "Dongxinglou, also known as Wangyue Lou, is an old teahouse with more than 150 years of history; locals say that one Dongxinglou holds half of Zhuanghang’s history.\nThe page reported that in January 2023, a Qingyin volunteer troupe performed at Dongxinglou once a week, presenting local operas such as Qingyin and Shanghai opera.",
+    "sha256": "6248886b54702888f5bd2c10db4b3505a612d393d61e6174d18b324c84131ff7",
+    "source_sha256": "abaa951e4c118f810f44190c81d1e3eb172eb9a198d1c336c6be2290fcfe31b1",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 32,
+      "original_url": "https://baike.baidu.com/item/%E4%B8%9C%E5%85%B4%E6%A5%BC/6205135",
+      "content_url": "https://www.fengxian.gov.cn/gzms/20240304/64429.html",
+      "original_title": "奉贤清音唱响东兴楼！_关注民生",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "东兴楼，又名望月楼，是一栋有着150多年历史的古老茶楼，历来就有“一座东兴楼、半部庄行史”的说法",
+        "2023年1月，清音志愿班在东兴楼登台亮相，每周一次，表演清音、沪剧等地方戏曲。"
+      ],
+      "identity_evidence": "东兴楼，又名望月楼，是一栋有着150多年历史的古老茶楼"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "东兴楼又名望月楼，是一栋有150多年历史的古老茶楼，历来有“一座东兴楼、半部庄行史”的说法。",
+      "en": "Dongxinglou, also known as Wangyue Lou, is an old teahouse with more than 150 years of history; locals say that one Dongxinglou holds half of Zhuanghang’s history.",
+      "support": "东兴楼，又名望月楼，是一栋有着150多年历史的古老茶楼，历来就有“一座东兴楼、半部庄行史”的说法"
+    },
+    {
+      "zh": "网页曾报道，2023年1月清音志愿班在东兴楼登台，每周一次表演清音、沪剧等地方戏曲。",
+      "en": "The page reported that in January 2023, a Qingyin volunteer troupe performed at Dongxinglou once a week, presenting local operas such as Qingyin and Shanghai opera.",
+      "support": "2023年1月，清音志愿班在东兴楼登台亮相，每周一次，表演清音、沪剧等地方戏曲。"
+    }
+  ]
+}

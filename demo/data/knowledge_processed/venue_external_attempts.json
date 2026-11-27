@@ -1,0 +1,1034 @@
+[
+  {
+    "venue_id": "SHV-193419E40C",
+    "name": "川沙戏曲艺术展示中心",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.sohu.com/a/904448769_121124749",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-F09FCF2E46",
+    "name": "高桥绒绣馆",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.meet-in-shanghai.net/cn/news/these-treasure-venues-the-main-focus-is-a-knowledge--a-new-experience-of-intangible-cultural-heritage-424069/",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-89A0F32DF1",
+    "name": "浦东非遗体验馆",
+    "status": "catalogue_or_itinerary_only",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-E58F562167",
+    "name": "上海大世界传艺中心（黄浦区非物质文化遗产保护中心）",
+    "status": "catalogue_or_itinerary_only",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-E360D92864",
+    "name": "上海皓古文化艺术馆",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/gqfc/20250609/51d2b48e73df4a5f82f55f5a3308d59f.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-9685786A97",
+    "name": "上海市中医文献馆",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-FF56161693",
+    "name": "静安非遗会客厅",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260727/914bb8373be9470cba60fc9359097ab3.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-C39A20C371",
+    "name": "国际传媒港非遗街区",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-CE4E5F23A3",
+    "name": "黄道婆纪念公园",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.sohu.com/a/904448769_121124749",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-F7493CCDE0",
+    "name": "上海工艺美术有限公司工艺美术研究所",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/wbzx/20240423/dae4a800256a410bbe7e6c19bdf32f15.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-BB0887A7E2",
+    "name": "上海市徐汇区土山湾博物馆",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-5EC3EBB954",
+    "name": "朵云轩艺术中心木版水印展厅",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/cmsres/7b/7bd1abea0c974303ab6060e60f21572a/2cf9205f6a86ca69da849d9415b8a23f.pdf",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-3077B24DF0",
+    "name": "长宁区非物质文化遗产传承体验中心",
+    "status": "catalogue_or_itinerary_only",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260921/33dc15b0b5824c0dafd7e80100fd7c71.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-BA80F592AF",
+    "name": "上海市普陀区文化馆",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shpt.gov.cn/bm-ms/20260907/972751.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-48728C1716",
+    "name": "孙佳沐容古今传承非遗技艺馆",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-8762613D4E",
+    "name": "笔墨宫坊",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/cmsres/7b/7bd1abea0c974303ab6060e60f21572a/2cf9205f6a86ca69da849d9415b8a23f.pdf",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-AC391F2E75",
+    "name": "杨浦文化艺术中心",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://zjj.wenhuayun.cn/frontVenue/venueDetail.do?venueId=235756a944654f14b8fd1e1e22e8d866",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-B93B3E8A24",
+    "name": "上海宝山国际民间艺术博览馆",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-6BC1DBB1E7",
+    "name": "上海民族乐器一厂有限公司民族乐器陈列馆",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.meet-in-shanghai.net/cn/museums/shanghai-museum-of-ethnic-musical-instruments-993770/",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-18F73AE9D5",
+    "name": "锦囊妙馆",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.jfdaily.com/sgh/detail?id=4041017",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-72D4DED885",
+    "name": "草编文创馆",
+    "status": "catalogue_or_itinerary_only",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.meet-in-shanghai.net/cn/news/these-treasure-venues-the-main-focus-is-a-knowledge--a-new-experience-of-intangible-cultural-heritage-424069/",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-5FD7C76918",
+    "name": "嘉定工业区娄塘塌饼非遗传承馆",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://news.xinmin.cn/2023/10/04/32488210.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-84FA31C879",
+    "name": "正缘红木非遗艺术馆",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-90FE1A0693",
+    "name": "金山嘴渔村",
+    "status": "catalogue_or_itinerary_only",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.meet-in-shanghai.net/cn/star-rated-park/jinshanzui-fishing-village-889006/",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-11F2A7F666",
+    "name": "上海美华丝毯创意工作室",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/wbzx/20240423/dae4a800256a410bbe7e6c19bdf32f15.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-3672CB913D",
+    "name": "上海市金山区非物质文化遗产保护中心",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-ADB1400B15",
+    "name": "松江非物质文化遗产传习基地",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-994330BB76",
+    "name": "上海中华印刷博物馆",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shzhysmuseum.com/",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-CC17088CED",
+    "name": "上海真静传统木作博物馆",
+    "status": "catalogue_or_itinerary_only",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.meet-in-shanghai.net/cn/museum/shanghai-zhenjing-traditional-wood-museum-586966/",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-AEE2619567",
+    "name": "海上贤韵非遗活态馆",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/wbzx/20250807/447da7666dd849f3a524c4fce970b33d.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-4984746804",
+    "name": "东兴楼",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.sohu.com/a/904448769_121124749",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-4ADA4DB7B6",
+    "name": "布布瀛非遗传承基地",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.sohu.com/a/904448769_121124749",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-95400FACA7",
+    "name": "普陀区非物质文化遗产馆",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shpt.gov.cn/bm-ms/20260907/972751.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-1487FDD02A",
+    "name": "三林非遗体验馆",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.meet-in-shanghai.net/cn/news/these-treasure-venues-the-main-focus-is-a-knowledge--a-new-experience-of-intangible-cultural-heritage-424069/",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-9984F6F644",
+    "name": "上海枫泾艺术体验中心",
+    "status": "catalogue_or_itinerary_only",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.meet-in-shanghai.net/cn/news/these-treasure-venues-the-main-focus-is-a-knowledge--a-new-experience-of-intangible-cultural-heritage-424069/",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-009963E5F0",
+    "name": "丁蹄非遗文化展示馆",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.meet-in-shanghai.net/cn/news/these-treasure-venues-the-main-focus-is-a-knowledge--a-new-experience-of-intangible-cultural-heritage-424069/",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-A285862389",
+    "name": "新场海派中医文化基地",
+    "status": "catalogue_or_itinerary_only",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.meet-in-shanghai.net/cn/news/these-treasure-venues-the-main-focus-is-a-knowledge--a-new-experience-of-intangible-cultural-heritage-424069/",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-083F0DB65D",
+    "name": "叶榭镇非物质文化遗产体验馆",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.meet-in-shanghai.net/cn/news/these-treasure-venues-the-main-focus-is-a-knowledge--a-new-experience-of-intangible-cultural-heritage-424069/",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-302A3337DD",
+    "name": "林曦明现代剪纸艺术馆",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.meet-in-shanghai.net/cn/news/these-treasure-venues-the-main-focus-is-a-knowledge--a-new-experience-of-intangible-cultural-heritage-424069/",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-5B0EBC476F",
+    "name": "上海陶瓷科技艺术馆",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-942EDAA13E",
+    "name": "上海木文化博物馆",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-7CAAC0C899",
+    "name": "顾村结艺非遗工坊",
+    "status": "catalogue_or_itinerary_only",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-D145522A96",
+    "name": "大场非物质文化遗产传习所",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-B145793786",
+    "name": "宝山有礼文创集合店",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260813/58edef2f62f941bc88f78f5c2d8c0bde.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-6037D81621",
+    "name": "华山263老字号品牌馆",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260727/914bb8373be9470cba60fc9359097ab3.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-9FBEA099AC",
+    "name": "雷允上药城医药健康馆",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260727/914bb8373be9470cba60fc9359097ab3.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-BBBC935FAE",
+    "name": "新页书房·非遗主题馆",
+    "status": "catalogue_or_itinerary_only",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260921/33dc15b0b5824c0dafd7e80100fd7c71.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-63BBD48D6D",
+    "name": "上海金山丝毯织造技艺体验坊",
+    "status": "catalogue_or_itinerary_only",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260430/ac1c9a5190f74f2694f8e199c3a29cbe.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-70CC66123B",
+    "name": "长宁区非遗保护中心博乐展堂",
+    "status": "catalogue_or_itinerary_only",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260921/33dc15b0b5824c0dafd7e80100fd7c71.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-BE63CF9BB6",
+    "name": "上海市非物质文化遗产保护中心",
+    "status": "fetch_failed",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/wenhuaguan/20230628/007e0731cfda46d184c465284cdc4d6e.html",
+    "error_type": "HTTPError"
+  },
+  {
+    "venue_id": "SHV-DC2625B281",
+    "name": "上海市群众艺术馆非遗会客厅",
+    "status": "fetch_failed",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/wenhuaguan/20230628/007e0731cfda46d184c465284cdc4d6e.html",
+    "error_type": "HTTPError"
+  },
+  {
+    "venue_id": "SHV-2525E4E371",
+    "name": "上海大世界",
+    "status": "catalogue_or_itinerary_only",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.meet-in-shanghai.net/cn/guide/the-new-years-bell-is-about-to-ring-and-the-yearend-event-is-going-away-are-you-ready-939279/",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-D1A2C074A7",
+    "name": "南翔小笼馒头文化体验馆",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.meet-in-shanghai.net/tc/news/meet-shanghai-ancient-townnanxiang-ancient-town-753878/",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-0D6B61A0FC",
+    "name": "八分园·中国百年搪瓷展览馆",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=f43f7fb0675a4cf08dade3398d42e7e4",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-21E9ECB575",
+    "name": "嘉定苏绣非遗实践基地",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.jfdaily.com/sgh/detail?id=1711591",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-93185FC6DD",
+    "name": "上海阳刚民间音乐馆",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/cmsres/0a/0a407bb0ac1340dc84f0a88759c7ad2a/15057a322a2cdcb92bf5149fc722fb7e.pdf",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-93A0F326D4",
+    "name": "米丈堂木作透明工坊和传习所",
+    "status": "catalogue_or_itinerary_only",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://sghexport.shobserver.com/html/baijiahao/2024/02/05/1249854.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-BFACA0BD96",
+    "name": "金山嘴渔村渔民老宅渔具馆",
+    "status": "catalogue_or_itinerary_only",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://sghexport.shobserver.com/html/baijiahao/2023/07/10/1070943.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-67542788F8",
+    "name": "国宝鲁庵印泥制作技艺传习所",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.jingan.gov.cn/rmtzx/003008/003008006/20230609/0bf2976e-b6e0-45aa-976e-b89f122dcdb4.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-244D32AC98",
+    "name": "华新镇文化体育服务中心（非遗传承点）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shqp.gov.cn/tv/wlzwgk/fwzwh/sfdxm/20221209/1062943.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-C4E4836C6C",
+    "name": "练塘镇社区文化活动中心（吴歌传承点）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shqp.gov.cn/tv/wlzwgk/fwzwh/sfdxm/20221209/1062943.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-95F5D0A68B",
+    "name": "夏阳街道社区文化活动中心（烙画传承点）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shqp.gov.cn/tv/wlzwgk/fwzwh/sfdxm/20221209/1062943.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-C5498A124A",
+    "name": "徐泾社区文化活动中心（非遗传承点）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shqp.gov.cn/tv/wlzwgk/fwzwh/sfdxm/20221209/1062943.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-BB0F28D3D0",
+    "name": "赵巷镇社区文化活动中心（吴歌传承点）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shqp.gov.cn/tv/wlzwgk/fwzwh/sfdxm/20221209/1062943.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-B68F0E7C9D",
+    "name": "朱家角镇社区文化活动中心（船拳传承点）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shqp.gov.cn/tv/wlzwgk/fwzwh/sfdxm/20221209/1062943.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-AF9E849BE2",
+    "name": "金泽镇社区文化活动中心（宣卷传承点）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shqp.gov.cn/tv/wlzwgk/fwzwh/sfdxm/20221209/1062943.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-B7C06EA17C",
+    "name": "宜川社区文化活动中心（非遗工作室）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://zjj.wenhuayun.cn/frontVenue/venueDetail.do?venueId=46313674e45a4b29b0e9e0e564362324",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-B0202D9066",
+    "name": "曹杨社区文化活动中心（卢氏心意拳传承点）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shpt.gov.cn/zhengwu/jyta-cyxcjdzhzw/2026/91/202952/86c6014c76fc40bba9564bb6c57a6653.pdf",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-2B9E6F8B9F",
+    "name": "崇明区文化馆非遗展厅",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/cmsres/4a/4a7d26177d1247b981b1c8cb1a2cf2db/36de251995ec8bac1342cc62fdf305a0.pdf",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-CA4DF9A6BE",
+    "name": "静朴坊古琴斫制非遗传承基地",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.sohu.com/a/790386296_121286085",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-E81F5661FC",
+    "name": "安亭药斑布非遗传承基地（安亭农业生态园）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.cnr.cn/shanghai/qqlb/20220201/t20220201_525731989.shtml",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-8474884EC6",
+    "name": "嘉定竹刻博物馆",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/bwg/20260106/265b828de4394054bdc2e61e1599ed4c.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-427D1AD3E9",
+    "name": "上海市金山农民画院",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/cmsres/0a/0a407bb0ac1340dc84f0a88759c7ad2a/15057a322a2cdcb92bf5149fc722fb7e.pdf",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-894C051583",
+    "name": "吕巷水果公园土布馆",
+    "status": "catalogue_or_itinerary_only",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260728/5ae7f27adac549be9ecd6aaec8b07f23.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-89A358D7C1",
+    "name": "上海松江布艺馆",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/cmsres/fc/fc3eaf97a9784e588e24fb8d64cee960/c271cdd34a5e0e8cb32cec5909978088.pdf",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-E5B91FE100",
+    "name": "上海松江区云辰文化艺术交流中心（素园古琴）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/cmsres/fc/fc3eaf97a9784e588e24fb8d64cee960/c271cdd34a5e0e8cb32cec5909978088.pdf",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-F777FE324A",
+    "name": "上海港码头号子非遗展示区（秦皇岛路码头）",
+    "status": "fetch_failed",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://sh.people.com.cn/n2/2022/0228/c134768-35152806.html",
+    "error_type": "URLError"
+  },
+  {
+    "venue_id": "SHV-EA643AE368",
+    "name": "虹桥香事馆",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shcn.gov.cn/col7982/20250428/1284397.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-0CDF7C35A5",
+    "name": "长宁文化艺术中心民间美术项目展示基地",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shcn.gov.cn/col7982/20250428/1284400.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-C2BE98A17D",
+    "name": "江南三民文化村崇明土布馆",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/cmsres/2c/2c00d2133659495295073707ad540ff1/99ba8a49d95de307baa8fe575cc717e3.pdf",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-3EE92C9AB1",
+    "name": "中国锣鼓书艺术馆",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.meet-in-shanghai.net/cn/news/the-first-batch-of-7-innovative-experiential-and-immersive-red-landmarks-in-pudong-will-be-open-from-march-16-428858/",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-320FACE189",
+    "name": "印象大理（新场非遗展示体验空间）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.meet-in-shanghai.net/cn/news/the-first-batch-of-7-innovative-experiential-and-immersive-red-landmarks-in-pudong-will-be-open-from-march-16-428858/",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-26E4CAB78A",
+    "name": "虹馆·虹桥手作人基地",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.meet-in-shanghai.net/cn/guide/small-but-full-aesthetic-space-come-and-experience-it-146938/",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-73B3B6B160",
+    "name": "北站京昆文化体验馆",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.jingan.gov.cn/main/20cd1058-1d5b-415c-8c52-5c3d494f8f7c/bbcbd46f-d43d-4157-b409-eddbe7716ab2/2024%E5%B9%B4%E9%9D%99%E5%AE%89%E5%8C%BA%E6%9C%AA%E6%88%90%E5%B9%B4%E4%BA%BA%E6%9A%91%E6%9C%9F%E6%B4%BB%E5%8A%A8%E9%A1%B9%E7%9B%AE%E6%B1%87%E6%80%BB.pdf",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-6384F90522",
+    "name": "上海京剧传习馆",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/gqfc/20260417/60c0fdc9b9f8481ab6be378451285604.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-88EFCDB6D1",
+    "name": "上海沪剧传习馆（白公馆）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shobserver.com/wx/detail.do?id=875564",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-D58F4FB263",
+    "name": "香花桥街道朝阳村（非遗传承点）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shqp.gov.cn/tv/wlzwgk/fwzwh/sfdxm/20221209/1062943.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-1FC3B7EE56",
+    "name": "华新镇嵩山村（非遗传承点）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shqp.gov.cn/tv/wlzwgk/fwzwh/sfdxm/20221209/1062943.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-FE0636D891",
+    "name": "盈浦街道绿舟社区（非遗传承点）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shqp.gov.cn/tv/wlzwgk/fwzwh/sfdxm/20221209/1062943.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-E716FEB6E6",
+    "name": "清禄书院香事非遗工坊",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shcn.gov.cn/col7966/20260907/1317713.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-5853F31175",
+    "name": "上海丝绣艺术非遗工坊",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shcn.gov.cn/col7966/20260907/1317713.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-0AB4CA4AAA",
+    "name": "新泾镇社区文化事务中心（非遗在社区示范点）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/sqwhhdzx/20260818/c50581fd2b7541fb81824a485f3a368b.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-F35497D4C3",
+    "name": "彩虹里（非遗手作空间）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shhk.gov.cn/xwzx/002014/20260724/ff9777be-708a-4f5a-8418-308484f3347f.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-A8DF31DA0C",
+    "name": "广中路街道社区文化活动中心（非遗在社区示范点）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/sqwhhdzx/20260818/c50581fd2b7541fb81824a485f3a368b.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-CBBAE61B90",
+    "name": "墨涟居",
+    "status": "catalogue_or_itinerary_only",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shanghai.gov.cn/nw17239/20251205/90ceb96d4ac249cc9742ebbea5e27a6c.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-CCDED2D3CF",
+    "name": "柘邻坊（非遗手作研习空间）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shanghai.gov.cn/nw17239/20251205/90ceb96d4ac249cc9742ebbea5e27a6c.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-AEAC697BD6",
+    "name": "新海镇非遗工坊",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shcm.gov.cn/xwzx/002003/20250526/8968a6de-3ff8-46c7-8958-75324300f400.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-0E4D24C309",
+    "name": "金山二姐米糕工坊",
+    "status": "catalogue_or_itinerary_only",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260126/1fd90798a58c45fba8dad664963ce049.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-3392A171EB",
+    "name": "卯时酒体验馆",
+    "status": "catalogue_or_itinerary_only",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260126/1fd90798a58c45fba8dad664963ce049.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-75D2902143",
+    "name": "张堰镇社区文化活动中心（农民画传习点）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260728/5ae7f27adac549be9ecd6aaec8b07f23.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-9C50FFF73A",
+    "name": "金山卫镇社区党群服务中心三楼非遗室",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/sqwhhdzx/20260818/c50581fd2b7541fb81824a485f3a368b.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-5310D04678",
+    "name": "上海市沧海盐田盐文化博物馆",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/bwg/20260106/265b828de4394054bdc2e61e1599ed4c.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-7254EC8F4D",
+    "name": "泗泾镇非遗传习基地（马家厅）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.songjiang.gov.cn/xwzx/001001/20210909/e47c023e-b401-4293-a932-45e6b3c9b9a9.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-7407AA3BF0",
+    "name": "丁娘子布艺馆非遗传习基地",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.jfdaily.com/sgh/detail?id=1727811",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-ADB152CA18",
+    "name": "余天成中医药文化展示馆",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://static.zhoudaosh.com/files/cnews/2019/20190627/9939854A19999C332792731AD38CA43BC304102A171E755B11062A2005A4A249/1.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-8F58001B64",
+    "name": "乔家栅体验中心（乔家栅非遗工坊）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.xuhui.gov.cn/xhda/xhda/xhbl/xhnj/2021/01/26/9f8086927641192c01773df1aa373491.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-AB43C5F88E",
+    "name": "海派连环画传承馆",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.meet-in-shanghai.net/cn/guide/its-super-good-to-stroll-come-to-wutong-district-to-walk-the-road-and-see-the-houses-840704/",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-AD79F714E1",
+    "name": "上海印刷字体展示馆（非遗馆）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/wbzx/20201016/169969826cbd4c05a49e3d4d28f330e1.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-72F30D9D3E",
+    "name": "嘉有好店·马陆葡萄艺术村店",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shanghai.gov.cn/nw17239/20250618/8f90a8e6ef3e4177b0309a73784b14cc.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-198F728771",
+    "name": "嘉有好店·江南书局疁城之瞳店",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shanghai.gov.cn/nw17239/20250618/8f90a8e6ef3e4177b0309a73784b14cc.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-8784A7970A",
+    "name": "宝山区新时代文明实践中心（宝韵非遗手工坊教学点）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260728/50628b9c9a394609b634ae3bf8a1c3c5.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-38E379FBF7",
+    "name": "莘庄钩针编结STUDIO",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.sohu.com/a/871012245_121124436",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-41027B2CBD",
+    "name": "新江湾城社区文化活动中心（面塑非遗传承点）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shanghai.gov.cn/nw17239/20250804/4f79c704a0c64fa6a726d4df43b02164.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-C042C48CBB",
+    "name": "程家祠堂（蟠龙天地非遗展陈空间）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shqp.gov.cn/shqp/jzdt/20230529/1119572.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-AF6D6075B6",
+    "name": "荣庆堂中医药文化基地暨香囊制作技艺传承基地",
+    "status": "cultural_excerpt",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://news.xinmin.cn/2024/07/16/32694656.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-8202BDA671",
+    "name": "上海海派漆器艺术馆（海派漆器非遗工坊）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://finance.sina.cn/2021-04-09/detail-ikmxzfmk5917374.d.html?wm=3049_0015",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-3D2AAF721E",
+    "name": "丝韵非遗工坊（海上丝韵旗舰店）",
+    "status": "fetch_failed",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://m.thepaper.cn/newsDetail_forward_9887418",
+    "error_type": "TimeoutError"
+  },
+  {
+    "venue_id": "SHV-7CA42694A6",
+    "name": "白龙糕非遗工坊（建强糕点坊）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.sohu.com/a/826486707_121124406",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-056F9AF42B",
+    "name": "香艺非遗工坊",
+    "status": "fetch_failed",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://news.10jqka.com.cn/20260909/c679748392.shtml",
+    "error_type": "HTTPError"
+  },
+  {
+    "venue_id": "SHV-8E3F7DB077",
+    "name": "玉修文化香品非遗工坊",
+    "status": "fetch_failed",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://news.10jqka.com.cn/20260909/c679748392.shtml",
+    "error_type": "HTTPError"
+  },
+  {
+    "venue_id": "SHV-AC43DDC3D8",
+    "name": "国潮非遗文创馆",
+    "status": "catalogue_or_itinerary_only",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.zhujiajiao.com/cn/shop/16_1227_331.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-F5EA209521",
+    "name": "上海崇明向化灶文化博物馆",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/bwg/20260106/265b828de4394054bdc2e61e1599ed4c.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-187B2DBB31",
+    "name": "宝山区工人文化活动中心（罗泾十字挑花教学点）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shanghai.gov.cn/nw17239/20260826/09d5fbadfc384fff82108efe6e54b3d7.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-EE98297061",
+    "name": "上海市青浦区商榻小学（阿婆茶非遗传承点）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.shqp.gov.cn/edu/eduzwgk/jcjy/ywjy/20250415/1277354.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-72AB56789E",
+    "name": "上海市陆行中学南校（江南丝竹非遗传承点）",
+    "status": "fetch_failed",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.pudong.gov.cn/zwgk/ywjy/2026/97/354041/fe47231966f24561a86ea2ab21a624c0.pdf",
+    "error_type": "TimeoutError"
+  },
+  {
+    "venue_id": "SHV-07B5D8DF4E",
+    "name": "重固镇图书馆儿童友好阅读新空间（非遗体验点）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://whlyj.sh.gov.cn/wlyw/20250928/ce1d49046cb445d3b8463627ca94fc64.html",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-778389AD4A",
+    "name": "明珠湖公园麦秸秆画体验点",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=025d1fb56e9e4641ac83bba9643c69fd",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-9779FC63F5",
+    "name": "瀛洲宴崇明羊肉馆（新市苑宴会中心店）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.jfdaily.com/sgh/detail?id=1620763",
+    "error_type": null
+  },
+  {
+    "venue_id": "SHV-C075BD05BE",
+    "name": "瀛洲宴崇明羊肉馆（堡镇店）",
+    "status": "no_named_cultural_paragraph",
+    "attempted_at": "2026-10-22T14:44:53.502348+00:00",
+    "url": "https://www.jfdaily.com/sgh/detail?id=1620763",
+    "error_type": null
+  }
+]

@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-89A358D7C1-9868eef9cd",
+    "venue_id": "SHV-89A358D7C1",
+    "project_id": "",
+    "title": "上海松江布艺馆：文化背景资料",
+    "url": "https://baike.baidu.com/item/%E6%9D%BE%E6%B1%9F%E5%B8%83%E5%B1%95%E7%A4%BA%E9%A6%86/68813762",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.094643+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "网页称该馆是松江棉布纺织技艺的区级非遗保护单位，集收藏、展览、体验于一体。\n网页介绍，第三展厅陈列黄道婆改良后的三锭棉纺车、手摇纺线机以及老式织布机等传统纺织工具。",
+    "sha256": "2efb0b5ca9a53fdaa6132a6954c695d08bf1805778528efde0223755bf003ccc",
+    "source_sha256": "83bf047c7dea8640dcf0728b79436ec77dc4196ac48319cd1c4d4de76aa9ce8e",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 76,
+      "original_url": "https://baike.baidu.com/item/%E6%9D%BE%E6%B1%9F%E5%B8%83%E5%B1%95%E7%A4%BA%E9%A6%86/68813762",
+      "content_url": "https://baike.baidu.com/item/%E6%9D%BE%E6%B1%9F%E5%B8%83%E5%B1%95%E7%A4%BA%E9%A6%86/68813762",
+      "original_title": "松江布展示馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "该馆是松江棉布纺织技艺的区级非遗保护单位，集收藏、展览、体验于一体",
+        "三进展厅则陈列着黄道婆改良后的三锭棉纺车、手摇纺线机以及老式织布机等传统纺织工具。"
+      ],
+      "identity_evidence": "松江布展示馆是位于上海市松江区中山西路203号的一座展示馆"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-89A358D7C1-9868eef9cd",
+    "venue_id": "SHV-89A358D7C1",
+    "project_id": "",
+    "title": "Cultural background: 上海松江布艺馆",
+    "url": "https://baike.baidu.com/item/%E6%9D%BE%E6%B1%9F%E5%B8%83%E5%B1%95%E7%A4%BA%E9%A6%86/68813762",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.094643+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page states that the hall is a district-level intangible cultural heritage protection unit for Songjiang cotton cloth weaving, combining collection, exhibition, and hands-on experience.\nThe page introduces the third gallery, which displays traditional textile tools including the three-spindle cotton spinning wheel improved by Huang Daopo, a hand spinning machine, and an old-style loom.",
+    "sha256": "2efb0b5ca9a53fdaa6132a6954c695d08bf1805778528efde0223755bf003ccc",
+    "source_sha256": "83bf047c7dea8640dcf0728b79436ec77dc4196ac48319cd1c4d4de76aa9ce8e",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 76,
+      "original_url": "https://baike.baidu.com/item/%E6%9D%BE%E6%B1%9F%E5%B8%83%E5%B1%95%E7%A4%BA%E9%A6%86/68813762",
+      "content_url": "https://baike.baidu.com/item/%E6%9D%BE%E6%B1%9F%E5%B8%83%E5%B1%95%E7%A4%BA%E9%A6%86/68813762",
+      "original_title": "松江布展示馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "该馆是松江棉布纺织技艺的区级非遗保护单位，集收藏、展览、体验于一体",
+        "三进展厅则陈列着黄道婆改良后的三锭棉纺车、手摇纺线机以及老式织布机等传统纺织工具。"
+      ],
+      "identity_evidence": "松江布展示馆是位于上海市松江区中山西路203号的一座展示馆"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "网页称该馆是松江棉布纺织技艺的区级非遗保护单位，集收藏、展览、体验于一体。",
+      "en": "The page states that the hall is a district-level intangible cultural heritage protection unit for Songjiang cotton cloth weaving, combining collection, exhibition, and hands-on experience.",
+      "support": "该馆是松江棉布纺织技艺的区级非遗保护单位，集收藏、展览、体验于一体"
+    },
+    {
+      "zh": "网页介绍，第三展厅陈列黄道婆改良后的三锭棉纺车、手摇纺线机以及老式织布机等传统纺织工具。",
+      "en": "The page introduces the third gallery, which displays traditional textile tools including the three-spindle cotton spinning wheel improved by Huang Daopo, a hand spinning machine, and an old-style loom.",
+      "support": "三进展厅则陈列着黄道婆改良后的三锭棉纺车、手摇纺线机以及老式织布机等传统纺织工具。"
+    }
+  ]
+}

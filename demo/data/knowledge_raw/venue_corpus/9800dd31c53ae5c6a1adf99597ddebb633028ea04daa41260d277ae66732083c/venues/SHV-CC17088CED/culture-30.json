@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-CC17088CED-21df14e982",
+    "venue_id": "SHV-CC17088CED",
+    "project_id": "",
+    "title": "上海真静传统木作博物馆：文化背景资料",
+    "url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E7%9C%9F%E9%9D%99%E4%BC%A0%E7%BB%9F%E6%9C%A8%E4%BD%9C%E5%8D%9A%E7%89%A9%E9%A6%86/60823187?fromModule=lemma_inlink",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.008928+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "该馆收藏和展示新石器时代至近代中国传统木作工具及相关票据、契约、影像等文史物品。\n网页记载，馆内设木作工坊体验区，参观者可动手尝试木工技艺，并称该馆传承非物质文化遗产“榫卯技艺”，拥有传承人彭俊发。",
+    "sha256": "248e76f68d191ec8ddc4c244d715b59bfd7f0f7b9fc5fc2412ca85f65d260adb",
+    "source_sha256": "674470211d6a6ca31775cbd7c074cc16457bffa574ef489d3a11e11197165585",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 30,
+      "original_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E7%9C%9F%E9%9D%99%E4%BC%A0%E7%BB%9F%E6%9C%A8%E4%BD%9C%E5%8D%9A%E7%89%A9%E9%A6%86/60823187?fromModule=lemma_inlink",
+      "content_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E7%9C%9F%E9%9D%99%E4%BC%A0%E7%BB%9F%E6%9C%A8%E4%BD%9C%E5%8D%9A%E7%89%A9%E9%A6%86/60823187?fromModule=lemma_inlink",
+      "original_title": "上海真静传统木作博物馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "收藏和展示新石器时代至近代中国传统木作工具及相关票据、契约、影像等文史物品",
+        "设有木作工坊体验区，参观者可动手尝试木工技艺，传承非物质文化遗产“榫卯技艺”，拥有非遗传承人彭俊发"
+      ],
+      "identity_evidence": "上海真静传统木作博物馆是2020年6月16日设立于上海市奉贤区南桥路839号的非国有博物馆"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-CC17088CED-21df14e982",
+    "venue_id": "SHV-CC17088CED",
+    "project_id": "",
+    "title": "Cultural background: 上海真静传统木作博物馆",
+    "url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E7%9C%9F%E9%9D%99%E4%BC%A0%E7%BB%9F%E6%9C%A8%E4%BD%9C%E5%8D%9A%E7%89%A9%E9%A6%86/60823187?fromModule=lemma_inlink",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.008928+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The museum collects and displays traditional Chinese woodworking tools and related historical objects—such as receipts, contracts, and images—from the Neolithic period to modern times.\nThe page records a woodworking workshop where visitors can try woodworking skills, and states that the museum inherits mortise-and-tenon craftsmanship as intangible cultural heritage and has inheritor Peng Junfa.",
+    "sha256": "248e76f68d191ec8ddc4c244d715b59bfd7f0f7b9fc5fc2412ca85f65d260adb",
+    "source_sha256": "674470211d6a6ca31775cbd7c074cc16457bffa574ef489d3a11e11197165585",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 30,
+      "original_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E7%9C%9F%E9%9D%99%E4%BC%A0%E7%BB%9F%E6%9C%A8%E4%BD%9C%E5%8D%9A%E7%89%A9%E9%A6%86/60823187?fromModule=lemma_inlink",
+      "content_url": "https://bkso.baidu.com/item/%E4%B8%8A%E6%B5%B7%E7%9C%9F%E9%9D%99%E4%BC%A0%E7%BB%9F%E6%9C%A8%E4%BD%9C%E5%8D%9A%E7%89%A9%E9%A6%86/60823187?fromModule=lemma_inlink",
+      "original_title": "上海真静传统木作博物馆_百度百科",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "收藏和展示新石器时代至近代中国传统木作工具及相关票据、契约、影像等文史物品",
+        "设有木作工坊体验区，参观者可动手尝试木工技艺，传承非物质文化遗产“榫卯技艺”，拥有非遗传承人彭俊发"
+      ],
+      "identity_evidence": "上海真静传统木作博物馆是2020年6月16日设立于上海市奉贤区南桥路839号的非国有博物馆"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "该馆收藏和展示新石器时代至近代中国传统木作工具及相关票据、契约、影像等文史物品。",
+      "en": "The museum collects and displays traditional Chinese woodworking tools and related historical objects—such as receipts, contracts, and images—from the Neolithic period to modern times.",
+      "support": "收藏和展示新石器时代至近代中国传统木作工具及相关票据、契约、影像等文史物品"
+    },
+    {
+      "zh": "网页记载，馆内设木作工坊体验区，参观者可动手尝试木工技艺，并称该馆传承非物质文化遗产“榫卯技艺”，拥有传承人彭俊发。",
+      "en": "The page records a woodworking workshop where visitors can try woodworking skills, and states that the museum inherits mortise-and-tenon craftsmanship as intangible cultural heritage and has inheritor Peng Junfa.",
+      "support": "设有木作工坊体验区，参观者可动手尝试木工技艺，传承非物质文化遗产“榫卯技艺”，拥有非遗传承人彭俊发"
+    }
+  ]
+}

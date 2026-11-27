@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-C042C48CBB-bae7d6b6be",
+    "venue_id": "SHV-C042C48CBB",
+    "project_id": "",
+    "title": "程家祠堂（蟠龙天地非遗展陈空间）：文化背景资料",
+    "url": "https://sghexport.shobserver.com/html/baijiahao/2023/05/03/1018995.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.164055+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "程家祠堂曾是蟠龙望族的家族祠堂，网页将其作为当地历史祠堂介绍。\n网页记载，程家祠堂经保护性修缮后重获新生，成为延续当地祠堂空间的历史载体。",
+    "sha256": "47f0dcada4aea7ba590d70c972308b38c54adfd3bc4c00e2707b267f85dbde8a",
+    "source_sha256": "b050da4d189d344eb5f3c4c4485deafc625c34d2b7c826bcb7e31c1392da26c2",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 115,
+      "original_url": "https://sghexport.shobserver.com/html/baijiahao/2023/05/03/1018995.html",
+      "content_url": "https://sghexport.shobserver.com/html/baijiahao/2023/05/03/1018995.html",
+      "original_title": "蟠龙的许多建筑，链接起过去与未来",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "当年蟠龙望族的家族祠堂——程家祠堂深藏于此。",
+        "如今，程家祠堂在保护性修缮下重获新生。"
+      ],
+      "identity_evidence": "程家祠堂位于蟠龙镇西，始建于清朝乾隆年间。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-C042C48CBB-bae7d6b6be",
+    "venue_id": "SHV-C042C48CBB",
+    "project_id": "",
+    "title": "Cultural background: 程家祠堂（蟠龙天地非遗展陈空间）",
+    "url": "https://sghexport.shobserver.com/html/baijiahao/2023/05/03/1018995.html",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.164055+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The Cheng Family Ancestral Hall was once the ancestral hall of a prominent Panlong family, and the page presents it as a local historic hall.\nThe page records that the Cheng Family Ancestral Hall was revived through protective restoration, continuing the historic life of the local ancestral-hall space.",
+    "sha256": "47f0dcada4aea7ba590d70c972308b38c54adfd3bc4c00e2707b267f85dbde8a",
+    "source_sha256": "b050da4d189d344eb5f3c4c4485deafc625c34d2b7c826bcb7e31c1392da26c2",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 115,
+      "original_url": "https://sghexport.shobserver.com/html/baijiahao/2023/05/03/1018995.html",
+      "content_url": "https://sghexport.shobserver.com/html/baijiahao/2023/05/03/1018995.html",
+      "original_title": "蟠龙的许多建筑，链接起过去与未来",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "当年蟠龙望族的家族祠堂——程家祠堂深藏于此。",
+        "如今，程家祠堂在保护性修缮下重获新生。"
+      ],
+      "identity_evidence": "程家祠堂位于蟠龙镇西，始建于清朝乾隆年间。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "程家祠堂曾是蟠龙望族的家族祠堂，网页将其作为当地历史祠堂介绍。",
+      "en": "The Cheng Family Ancestral Hall was once the ancestral hall of a prominent Panlong family, and the page presents it as a local historic hall.",
+      "support": "当年蟠龙望族的家族祠堂——程家祠堂深藏于此。"
+    },
+    {
+      "zh": "网页记载，程家祠堂经保护性修缮后重获新生，成为延续当地祠堂空间的历史载体。",
+      "en": "The page records that the Cheng Family Ancestral Hall was revived through protective restoration, continuing the historic life of the local ancestral-hall space.",
+      "support": "如今，程家祠堂在保护性修缮下重获新生。"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-7407AA3BF0-f7fef07b76",
+    "venue_id": "SHV-7407AA3BF0",
+    "project_id": "",
+    "title": "丁娘子布艺馆非遗传习基地：文化背景资料",
+    "url": "https://www.jfdaily.com/sgh/detail?id=1727811",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.146692+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "页面记载，丁娘子是明代车墩华阳的织布名匠，其弹棉技艺出众，所织布称飞花布，又称丁娘子布。\n报道介绍，丁娘子布艺馆内陈列老纺车、老织机、文献与布样，复原明代织造场景，并展示蓝印花布、土布服饰和手作荷包。",
+    "sha256": "0c7282125dc8899acff742d91e8fafb81508ea9c309b8ccc818a505c0174ea1a",
+    "source_sha256": "989f813dccd3386e70585d6682597c8d4480fa153fb9d9ee86f42aaee2702b8d",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 105,
+      "original_url": "https://www.jfdaily.com/sgh/detail?id=1727811",
+      "content_url": "https://www.jfdaily.com/sgh/detail?id=1727811",
+      "original_title": "车墩镇｜一布藏古今 一街阅江南——车墩华阳老街与丁娘子的千年织韵_上观新闻",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "她是明代车墩华阳的织布名匠，家住华阳东门双庙桥一带，正史未留其全名，只以“丁娘子”被世代铭记 。她的弹棉技艺出神入化，木棉在她手中翻飞如雪，故而她织出的布，得名飞花布，又称丁娘子布。",
+        "老纺车、老织机静静伫立，复原着明代织造场景；泛黄的文献、古朴的布样，诉说着贡布的前世今生；蓝印花布、土布服饰、手作荷包，让传统与时尚撞个满怀。"
+      ],
+      "identity_evidence": "如今在车墩镇长溇村，丁娘子布艺馆静静隐于稻田之间，白色小楼藏着江南布艺的时空长廊，成为车墩土布非遗传习基地。"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-7407AA3BF0-f7fef07b76",
+    "venue_id": "SHV-7407AA3BF0",
+    "project_id": "",
+    "title": "Cultural background: 丁娘子布艺馆非遗传习基地",
+    "url": "https://www.jfdaily.com/sgh/detail?id=1727811",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.146692+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "The page records that Ding Niangzi was a famed Ming-dynasty weaver in Huayang, Chedun; her cotton-fluffing skill produced Feihua cloth, also called Ding Niangzi cloth.\nThe report introduces the Ding Niangzi Cloth Art Hall as displaying old spinning wheels, looms, documents and cloth samples, re-creating Ming weaving scenes, along with blue calico, homespun clothing and handmade pouches.",
+    "sha256": "0c7282125dc8899acff742d91e8fafb81508ea9c309b8ccc818a505c0174ea1a",
+    "source_sha256": "989f813dccd3386e70585d6682597c8d4480fa153fb9d9ee86f42aaee2702b8d",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 105,
+      "original_url": "https://www.jfdaily.com/sgh/detail?id=1727811",
+      "content_url": "https://www.jfdaily.com/sgh/detail?id=1727811",
+      "original_title": "车墩镇｜一布藏古今 一街阅江南——车墩华阳老街与丁娘子的千年织韵_上观新闻",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "她是明代车墩华阳的织布名匠，家住华阳东门双庙桥一带，正史未留其全名，只以“丁娘子”被世代铭记 。她的弹棉技艺出神入化，木棉在她手中翻飞如雪，故而她织出的布，得名飞花布，又称丁娘子布。",
+        "老纺车、老织机静静伫立，复原着明代织造场景；泛黄的文献、古朴的布样，诉说着贡布的前世今生；蓝印花布、土布服饰、手作荷包，让传统与时尚撞个满怀。"
+      ],
+      "identity_evidence": "如今在车墩镇长溇村，丁娘子布艺馆静静隐于稻田之间，白色小楼藏着江南布艺的时空长廊，成为车墩土布非遗传习基地。"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "页面记载，丁娘子是明代车墩华阳的织布名匠，其弹棉技艺出众，所织布称飞花布，又称丁娘子布。",
+      "en": "The page records that Ding Niangzi was a famed Ming-dynasty weaver in Huayang, Chedun; her cotton-fluffing skill produced Feihua cloth, also called Ding Niangzi cloth.",
+      "support": "她是明代车墩华阳的织布名匠，家住华阳东门双庙桥一带，正史未留其全名，只以“丁娘子”被世代铭记 。她的弹棉技艺出神入化，木棉在她手中翻飞如雪，故而她织出的布，得名飞花布，又称丁娘子布。"
+    },
+    {
+      "zh": "报道介绍，丁娘子布艺馆内陈列老纺车、老织机、文献与布样，复原明代织造场景，并展示蓝印花布、土布服饰和手作荷包。",
+      "en": "The report introduces the Ding Niangzi Cloth Art Hall as displaying old spinning wheels, looms, documents and cloth samples, re-creating Ming weaving scenes, along with blue calico, homespun clothing and handmade pouches.",
+      "support": "老纺车、老织机静静伫立，复原着明代织造场景；泛黄的文献、古朴的布样，诉说着贡布的前世今生；蓝印花布、土布服饰、手作荷包，让传统与时尚撞个满怀。"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "row": 11,
+  "name": "上海工艺美术有限公司工艺美术研究所",
+  "url": "https://whlyj.sh.gov.cn/wbzx/20240423/dae4a800256a410bbe7e6c19bdf32f15.html",
+  "link_cell": "https://zhuanlan.zhihu.com/p/614948054",
+  "note": "",
+  "venue_id": "SHV-F7493CCDE0",
+  "canonical_name": "上海工艺美术有限公司工艺美术研究所",
+  "status": "candidate",
+  "error_type": "HTTPError",
+  "attempted_at": "2026-11-07T14:51:11.089102+00:00",
+  "context": "地址：上海市黄浦区重庆南路308号\n上海工艺美术有限公司工艺美术研究所\n上海工艺美术有限公司工艺美术研究所建立于1956年，是全国率先成立的省市级工艺美术研究机构，在国内外享有盛誉。研究所现有的面塑、灯彩、剪纸和黄杨木雕是国家级非物质文化遗产保护项目，还有绒绣和绒线编结、砚刻为上海市级的非物质文化遗产保护项目。在展示上相对突出作者传承关系、制作流程、材料及工具的介绍，并配以操作表演，将“以人为本”作为展示主导思想。\n目前上海工艺美术研究所共有展示、收藏品500余件，其中有100多件展品是上海工艺美术研究所第一代工艺家于上世纪五、六十年代留下的绝世精品。上海工艺美术研究所是上海乃至全国少有的既有物质文化遗产展陈（传统工艺美术精品和珍品和所使用的文物保护建筑），又有非物质文化遗产（优秀传统工艺美术技艺）展示的“双遗产”特色的地方。\n参与方式：关注“上海工艺美术博物馆”微信公众号推文",
+  "alternative_attempt": {
+    "status": "read",
+    "url": "https://whlyj.sh.gov.cn/wbzx/20240423/dae4a800256a410bbe7e6c19bdf32f15.html",
+    "final_url": "https://whlyj.sh.gov.cn/wbzx/20240423/dae4a800256a410bbe7e6c19bdf32f15.html",
+    "title": "四月下旬，非遗展馆学子行还有这些活动可以参加_文博资讯_上海市文化和旅游局",
+    "source_sha256": "579f6a451222ec43bc5dbd56bf2afec26d3bbaac277438adcfc0d6c459373c89",
+    "attempted_at": "2026-11-07T14:51:11.089102+00:00"
+  },
+  "original_url": "https://zhuanlan.zhihu.com/p/614948054",
+  "final_url": "https://whlyj.sh.gov.cn/wbzx/20240423/dae4a800256a410bbe7e6c19bdf32f15.html",
+  "title": "四月下旬，非遗展馆学子行还有这些活动可以参加_文博资讯_上海市文化和旅游局",
+  "source_sha256": "579f6a451222ec43bc5dbd56bf2afec26d3bbaac277438adcfc0d6c459373c89",
+  "alternative_reason": "Original page inaccessible; substitute reviewed public cultural source"
+}

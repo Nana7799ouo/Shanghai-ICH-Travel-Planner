@@ -1,0 +1,77 @@
+{
+  "document": {
+    "id": "VCORP-SHV-7CAAC0C899-5fbcdc8aee",
+    "venue_id": "SHV-7CAAC0C899",
+    "project_id": "",
+    "title": "顾村结艺非遗工坊：文化背景资料",
+    "url": "https://news.qq.com/rain/a/20260831A0C4Y500",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.036003+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "顾村结艺制作技艺以传统绳结编织为核心并融合缂丝，是宝山区非物质文化遗产代表性项目。\n网页介绍，顾村结艺非遗工坊集技艺传承、产品研发、展示体验于一体，由区级非遗传承人长期带教，并建立“师带徒”机制。",
+    "sha256": "a7e4f8d4e34e759e093f20657be5c007c7cdd29b697f42e4e69dacb4f20956bd",
+    "source_sha256": "7e5de05a725ad60834ce853c0a0336e7856ea3df1295dbceddc9f2a31548e0f4",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 43,
+      "original_url": "https://news.qq.com/rain/a/20260831A0C4Y500",
+      "content_url": "https://news.qq.com/rain/a/20260831A0C4Y500",
+      "original_title": "宝山两家非遗工坊获评上海市级非遗工坊！_腾讯新闻",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "顾村结艺制作技艺是宝山区非物质文化遗产代表性项目，以传统绳结编织技艺为核心，融合缂丝工艺",
+        "顾村结艺非遗工坊集技艺传承、产品研发、展示体验于一体，由区级非遗传承人长期带教，建立“师带徒”传承机制"
+      ],
+      "identity_evidence": "宝山两家非遗工坊：顾村结艺非遗工坊、香艺非遗工坊获评上海市级非遗工坊！"
+    }
+  },
+  "english": {
+    "id": "VCORP-SHV-7CAAC0C899-5fbcdc8aee",
+    "venue_id": "SHV-7CAAC0C899",
+    "project_id": "",
+    "title": "Cultural background: 顾村结艺非遗工坊",
+    "url": "https://news.qq.com/rain/a/20260831A0C4Y500",
+    "publisher": "原网页发布方，详见存档",
+    "published_on": null,
+    "acquired_at": "2026-11-07T15:12:38.036003+00:00",
+    "kind": "venue_culture",
+    "scope": "venue_direct",
+    "text": "Gu Village knot art uses traditional cord knotting as its core and incorporates kesi weaving; it is a representative intangible cultural heritage project in Baoshan District.\nThe workshop combines skill transmission, product development and exhibition experience, with long-term teaching by a district-level inheritor and a master-apprentice mechanism.",
+    "sha256": "a7e4f8d4e34e759e093f20657be5c007c7cdd29b697f42e4e69dacb4f20956bd",
+    "source_sha256": "7e5de05a725ad60834ce853c0a0336e7856ea3df1295dbceddc9f2a31548e0f4",
+    "rights": "Short factual paraphrases with bounded source witnesses; no full-page mirror",
+    "association_basis": "user_supplied_reference_exact_venue",
+    "provenance": {
+      "user_supplied_corpus": true,
+      "workbook_sha256": "9800dd31c53ae5c6a1adf99597ddebb633028ea04daa41260d277ae66732083c",
+      "workbook_row": 43,
+      "original_url": "https://news.qq.com/rain/a/20260831A0C4Y500",
+      "content_url": "https://news.qq.com/rain/a/20260831A0C4Y500",
+      "original_title": "宝山两家非遗工坊获评上海市级非遗工坊！_腾讯新闻",
+      "summary_scope": "venue_direct",
+      "source_witnesses": [
+        "顾村结艺制作技艺是宝山区非物质文化遗产代表性项目，以传统绳结编织技艺为核心，融合缂丝工艺",
+        "顾村结艺非遗工坊集技艺传承、产品研发、展示体验于一体，由区级非遗传承人长期带教，建立“师带徒”传承机制"
+      ],
+      "identity_evidence": "宝山两家非遗工坊：顾村结艺非遗工坊、香艺非遗工坊获评上海市级非遗工坊！"
+    },
+    "translation_status": "source_grounded_bilingual_paraphrase"
+  },
+  "facts": [
+    {
+      "zh": "顾村结艺制作技艺以传统绳结编织为核心并融合缂丝，是宝山区非物质文化遗产代表性项目。",
+      "en": "Gu Village knot art uses traditional cord knotting as its core and incorporates kesi weaving; it is a representative intangible cultural heritage project in Baoshan District.",
+      "support": "顾村结艺制作技艺是宝山区非物质文化遗产代表性项目，以传统绳结编织技艺为核心，融合缂丝工艺"
+    },
+    {
+      "zh": "网页介绍，顾村结艺非遗工坊集技艺传承、产品研发、展示体验于一体，由区级非遗传承人长期带教，并建立“师带徒”机制。",
+      "en": "The workshop combines skill transmission, product development and exhibition experience, with long-term teaching by a district-level inheritor and a master-apprentice mechanism.",
+      "support": "顾村结艺非遗工坊集技艺传承、产品研发、展示体验于一体，由区级非遗传承人长期带教，建立“师带徒”传承机制"
+    }
+  ]
+}
