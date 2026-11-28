@@ -1,5 +1,23 @@
 # Release validation
 
+## Local assessment and ngrok reproduction update — 28 November 2026
+
+The assessment entry is now a download-and-run installation. README and USER_GUIDE document both assessment logins, and NGROK_SETUP describes an assessor-owned tunnel to the compiled local gateway. No team-hosted service is required.
+
+Checked on Windows with Python 3.12 and Node 24:
+
+- Production frontend build: passed. Existing Vite large-chunk advisories remain.
+- Assessment-account suite: **4 tests passed**, covering the documented passwords, guest/admin role isolation, repeat setup, explicit password reset/session invalidation and username collision handling.
+- Business suite: **9 tests passed**; compiled sharing-gateway suite: **6 tests passed**; saved-plan revision test: **1 passed**; user/admin assistance round trip: **1 passed**. External-provider calls in these suites use fixtures.
+- Actual `run.py --setup-assessment` and a repeated setup succeeded against a disposable local SQLite database. Both documented accounts authenticated through the running compiled gateway.
+- Actual `run.py --share --share-port <unused-local-port>` started the compiled UI and API. Homepage, login, planner, plans, administrator deep links, both health routes and an ngrok-style Host header were checked over HTTP.
+- The running gateway returned **234 hotels, 125 active venues and 283 spatial links**. Anonymous account access returned 401, guest access to the administrator API returned 403, and private/source paths returned 404.
+- Validation stopped only its own application processes and retained the original application database and services.
+
+The ngrok instructions follow the official agent CLI. This update checked the local tunnel upstream; it did not open a public tunnel or repeat live paid AI/provider calls. Use the remote checklist in NGROK_SETUP to record a separate real-device tunnel or independent assessor check.
+
+## Original standalone release — 27 November 2026
+
 Checked on 2026-11-27 (Asia/Shanghai) in an isolated release directory on Windows, using Python 3.12 and Node 24.22.0. The original application and coursework workspace were retained.
 
 - Official PyPI dependency resolution with `--ignore-installed --dry-run`: successful. The complete resolved set is recorded in `demo/backend/requirements-lock.txt`. This is dependency resolution, not a completed clean-machine installation.
